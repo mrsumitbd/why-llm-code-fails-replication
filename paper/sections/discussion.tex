@@ -1,0 +1,82 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{Known but not used.}
+The central finding of \rqii{} is a gap between what an LLM represents and what it
+does. Mid-network, every model encodes whether the attribute it is about to write exists,
+at least as well as its own output confidence does and in three models better, yet the default computation does not route
+that information to the output: removing it barely changes the output. Failures of this kind are not
+a lack of knowledge that more training data would supply, but a failure to use knowledge
+the model already has. This is what makes repair from the inside plausible
+(\Cref{sec:rq4}).
+
+\paragraph{Different models, different routes.}
+Weak late-MLP support for the failing token is the effect shared by all five models.
+CodeLlama, the oldest architecture in the study, deviates consistently: it decides names in
+the middle of the network, its wrong tokens lack attention support, and pushing along the
+existence direction has no effect. StarCoder2 attends more, not less, to its wrong tokens.
+Mechanistic findings on one model should therefore not be assumed to transfer, and a
+repair tuned to one route may miss another.
+
+\paragraph{Reading LLMs faithfully when they generate code.}
+The logit lens placed commitment 17--39\% of depth too late and understated the
+difference between wrong and correct tokens; it also misattributed a ``late decision'' to
+the models in our own pilot. Studies of code generation that read intermediate layers should
+use a lens trained for the model, or report both.
+
+\paragraph{Wrong behaviour is decided earlier.}
+Code that runs but behaves wrongly, about a quarter of all generations, leaves no signature
+at the token where it diverges from the original, neither in attribution (\rqi) nor in
+settle depth (\rqii). Its cause lies before the visible divergence, plausibly in the plan
+the model commits to, and the pre-generation signal we find is shared task difficulty rather
+than a model's knowledge of its own failure. Explaining these failures needs tools that
+look at plans rather than tokens.
+
+\paragraph{A group difference is not a detector.}
+Wrong tokens settle later as a group, but the lens trajectory adds nothing to output
+confidence as a token-level error flag. Population-level mechanistic differences and
+practically usable signals must be tested separately; in our data, only the
+attribute-exists probe clears that bar, and only in some models (+0.05 to +0.17 AUROC
+over confidence in DeepSeek, Llama and StarCoder2).
+
+\paragraph{More context is not more knowledge.}
+Practitioners add repository context to prevent wrong identifiers. \rqiii{} shows why its
+benefit is small and unreliable: the model already lacks support for the wrong token
+rather than lacking the name, and added context is read indirectly in the middle of the
+network while the file and the model's own code keep anchoring the late layers. Most
+changes it causes start at tokens the model was nearly indifferent between, which any extra
+code can tip, so a context condition that raises the pass rate also breaks code that
+passed. Retrieval is worth adding for its coverage (RAG holds the answer most often), but
+its gains should be measured as fixes and breaks, not as a net pass rate, and against a
+matched-noise control.
+
+\paragraph{Knowing is not steering.}
+A representation that separates missing from existing attributes at AUROC 0.9 is not
+thereby a lever. In \rqiv{}, moving the state along it changes the emitted name about five
+times as often as at random positions, yet fixes no code: the direction marks a doubtful name
+without encoding which member is right. Removing it harms exactly the two models whose
+name decision sits at its layer. Interventions built on probe directions should be
+evaluated against matched controls at the level of the program, not of the token.
+
+\paragraph{Localisation does not buy repair.}
+\rqii{} located the correcting information in the last third of the network, but
+fine-tuning that band repairs no more than fine-tuning a random earlier band with the same
+number of parameters. The replays explain why: any band changes what the late layers read,
+and every variant lowers confidence in wrong and correct tokens alike, the same ``doubt,
+not answer'' effect that context has in \rqiii. A mechanistic account that says where a
+failure becomes visible does not imply that the failure can be fixed there.
+
+\paragraph{When to add context.}
+For practitioners and tool builders the useful outcome is a trigger. Giving every target
+the full repository context fixes many targets but breaks many others (196 fixes, 141
+breaks on the confirmation sample); giving it only where the attribute-exists probe fires
+fixes fewer and breaks far fewer (73 fixes, 26 breaks), and for KAG it is the only way
+context helps at all. Which to prefer depends on the cost of a break. The
+probe reads the model's own state during generation, so it costs one linear layer, works
+before any test is run, and can decide when an agent should retrieve, ask, or regenerate.
+The \rqv{} probes work the same way: one linear read of the generating model's state
+flags an import name it composed rather than recalled, code it reproduced from its
+training data, and, for a model reading someone else's code, code that another LLM wrote.
+None needs tests, a package index lookup or a second model, so an agent or an IDE could
+check them while the code is being written. They are proofs of concept: each needs a
+threshold and a cost model before it can be deployed, as the attribute probe did in \rqiv.

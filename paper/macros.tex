@@ -1,0 +1,17 @@
+% Shared macros for the RG5 papers.
+\usepackage{xcolor}
+% named colours, with upper-case aliases because acmsmall upper-cases running heads
+\definecolor{todored}{rgb}{0.7,0,0}\definecolor{TODORED}{rgb}{0.7,0,0}
+\definecolor{todobg}{rgb}{1,0.88,0.88}\definecolor{TODOBG}{rgb}{1,0.88,0.88}
+\definecolor{pilotblue}{rgb}{0,0,0.7}\definecolor{PILOTBLUE}{rgb}{0,0,0.7}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[capitalise,nameinlink]{cleveref}
+\newcommand{\todo}[1]{\leavevmode\par\noindent\colorbox{todobg}{\parbox{\dimexpr\linewidth-2\fboxsep}{\footnotesize\textcolor{todored}{\textbf{TODO:} #1}}}\par}  % own paragraph; \leavevmode first flushes a run-in \paragraph heading
+\newcommand{\todoin}[1]{\textcolor{todored}{[\textbf{TODO:} #1]}}
+\newcommand{\pilot}[1]{\textcolor{pilotblue}{#1}}
+\newcommand{\rqi}{\textbf{RQ1}}
+\newcommand{\rqii}{\textbf{RQ2}}
+\newcommand{\rqiii}{\textbf{RQ3}}
+\newcommand{\rqiv}{\textbf{RQ4}}
+\newcommand{\rqv}{\textbf{RQ5}}

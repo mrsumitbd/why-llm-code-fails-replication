@@ -1,0 +1,63 @@
+{
+ "contrast": {
+  "pos": "rq5:memorised",
+  "neg": "rq5:composed",
+  "kind": []
+ },
+ "models": {
+  "starcoder2-7b": {
+   "n": 526,
+   "n_pos": 265,
+   "n_repos": 37,
+   "n_repos_with_pos": 37,
+   "replay_agrees": 0.9981,
+   "logprob_auroc": 0.5047,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.7969,
+     "neg_mean": 0.8029,
+     "diff": -0.006,
+     "ci95": [
+      -0.0348,
+      0.0159
+     ],
+     "p_two_sided": 0.6238,
+     "n_boot": 20000
+    },
+    "attn_late": {
+     "pos_mean": 6.1963,
+     "neg_mean": 8.3879,
+     "diff": -2.1916,
+     "ci95": [
+      -3.3465,
+      -1.2712
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "mlp_late": {
+     "pos_mean": 14.2287,
+     "neg_mean": 11.4531,
+     "diff": 2.7756,
+     "ci95": [
+      1.8376,
+      3.9003
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "final_logprob": {
+     "pos_mean": -0.0914,
+     "neg_mean": -0.1746,
+     "diff": 0.0832,
+     "ci95": [
+      0.0219,
+      0.1578
+     ],
+     "p_two_sided": 0.0071,
+     "n_boot": 20000
+    }
+   }
+  }
+ }
+}

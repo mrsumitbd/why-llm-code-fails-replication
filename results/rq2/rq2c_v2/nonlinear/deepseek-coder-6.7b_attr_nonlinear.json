@@ -1,0 +1,26 @@
+{
+ "model": "deepseek-coder-6.7b",
+ "n": 3695,
+ "n_missing": 57,
+ "layers": [
+  22,
+  28,
+  24,
+  28,
+  30
+ ],
+ "linear_auroc": 0.9253,
+ "mlp_auroc": 0.8633,
+ "mlp_minus_linear": {
+  "diff": -0.0619,
+  "ci95": [
+   -0.1058,
+   -0.0254
+  ],
+  "p_one_sided": 0.999
+ },
+ "linear_shuffled_auroc": 0.5342,
+ "mlp_shuffled_auroc": 0.5189,
+ "linear_selectivity": 0.3911,
+ "mlp_selectivity": 0.3444
+}

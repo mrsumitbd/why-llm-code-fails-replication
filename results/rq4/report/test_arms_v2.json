@@ -1,0 +1,3205 @@
+{
+ "control": "rq4_detect_v2",
+ "arms": {
+  "rq4_abliterate": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.2107,
+    "fixes": 30,
+    "breaks": 68,
+    "mcnemar_p": 0.0002,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0393,
+     "ci95": [
+      -0.0604,
+      -0.0194
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 137,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 845,
+    "touched": {
+     "n": 0
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.2965,
+    "fixes": 39,
+    "breaks": 43,
+    "mcnemar_p": 0.7407,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0041,
+     "ci95": [
+      -0.0218,
+      0.0142
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 126,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 846,
+    "touched": {
+     "n": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2469,
+    "fixes": 29,
+    "breaks": 58,
+    "mcnemar_p": 0.0025,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.03,
+     "ci95": [
+      -0.0486,
+      -0.0129
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 146,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 907,
+    "touched": {
+     "n": 0
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.314,
+    "fixes": 22,
+    "breaks": 15,
+    "mcnemar_p": 0.324,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0072,
+     "ci95": [
+      -0.0072,
+      0.0211
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 133,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 644,
+    "touched": {
+     "n": 0
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2407,
+    "fixes": 19,
+    "breaks": 25,
+    "mcnemar_p": 0.4514,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0062,
+     "ci95": [
+      -0.0204,
+      0.0073
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 135,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 638,
+    "touched": {
+     "n": 0
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2618,
+    "fixes": 139,
+    "breaks": 209,
+    "mcnemar_p": 0.0002,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.0145,
+     "ci95": [
+      -0.0228,
+      -0.0063
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 677,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 3880,
+    "touched": {
+     "n": 0
+    }
+   }
+  },
+  "rq4_abliterate_v2": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.2159,
+    "fixes": 32,
+    "breaks": 65,
+    "mcnemar_p": 0.001,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0341,
+     "ci95": [
+      -0.0539,
+      -0.0154
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 123,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 862,
+    "touched": {
+     "n": 0
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.2924,
+    "fixes": 33,
+    "breaks": 41,
+    "mcnemar_p": 0.416,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0083,
+     "ci95": [
+      -0.0256,
+      0.0092
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 125,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 832,
+    "touched": {
+     "n": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2417,
+    "fixes": 28,
+    "breaks": 62,
+    "mcnemar_p": 0.0004,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0351,
+     "ci95": [
+      -0.0564,
+      -0.0141
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 147,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 919,
+    "touched": {
+     "n": 0
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3017,
+    "fixes": 24,
+    "breaks": 29,
+    "mcnemar_p": 0.5831,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0052,
+     "ci95": [
+      -0.0203,
+      0.0089
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 129,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 755,
+    "touched": {
+     "n": 0
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2428,
+    "fixes": 17,
+    "breaks": 21,
+    "mcnemar_p": 0.6271,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0041,
+     "ci95": [
+      -0.0167,
+      0.0078
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 134,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 646,
+    "touched": {
+     "n": 0
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2589,
+    "fixes": 134,
+    "breaks": 218,
+    "mcnemar_p": 0.0,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.0174,
+     "ci95": [
+      -0.0265,
+      -0.0089
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 658,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 4014,
+    "touched": {
+     "n": 0
+    }
+   }
+  },
+  "rq4_detect": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.25,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 148,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 0
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.2996,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 114,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2769,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 127,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 0
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3058,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 135,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 0
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2469,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 139,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 0
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2758,
+    "fixes": 0,
+    "breaks": 2,
+    "mcnemar_p": 0.5,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.0004,
+     "ci95": [
+      -0.0013,
+      0.0
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 663,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 0
+    }
+   }
+  },
+  "rq4_gated_a2_t0.47": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.25,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 149,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 68,
+    "touched": {
+     "n": 0
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.2996,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 115,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 34,
+    "touched": {
+     "n": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2748,
+    "fixes": 0,
+    "breaks": 2,
+    "mcnemar_p": 0.5,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0021,
+     "ci95": [
+      -0.0053,
+      0.0
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 127,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 36,
+    "touched": {
+     "n": 0
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3058,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 132,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 42,
+    "touched": {
+     "n": 0
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2479,
+    "fixes": 2,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.001,
+     "ci95": [
+      -0.0022,
+      0.0045
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 137,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 68,
+    "touched": {
+     "n": 0
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2756,
+    "fixes": 2,
+    "breaks": 5,
+    "mcnemar_p": 0.4531,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.0006,
+     "ci95": [
+      -0.002,
+      0.0004
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 660,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 248,
+    "touched": {
+     "n": 0
+    }
+   }
+  },
+  "rq4_gated_v2": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.25,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 152,
+    "decision_points": 20139,
+    "fired": 976,
+    "changed": 102,
+    "targets_touched": 78,
+    "untouched_differs": 78,
+    "touched": {
+     "n": 78,
+     "pass_control": 0.0769,
+     "pass_arm": 0.0769,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 78,
+      "repos": 49,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 32,
+     "attributeerror_arm": 35
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.3017,
+    "fixes": 1,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.001,
+     "ci95": [
+      0.0,
+      0.0032
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 111,
+    "decision_points": 13832,
+    "fired": 362,
+    "changed": 55,
+    "targets_touched": 48,
+    "untouched_differs": 26,
+    "touched": {
+     "n": 48,
+     "pass_control": 0.0208,
+     "pass_arm": 0.0417,
+     "fixes": 1,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 48,
+      "repos": 33,
+      "mean": 0.0208,
+      "ci95": [
+       0.0,
+       0.0732
+      ]
+     },
+     "attributeerror_control": 21,
+     "attributeerror_arm": 19
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2758,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 128,
+    "decision_points": 18769,
+    "fired": 484,
+    "changed": 67,
+    "targets_touched": 52,
+    "untouched_differs": 53,
+    "touched": {
+     "n": 52,
+     "pass_control": 0.1346,
+     "pass_arm": 0.1346,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 52,
+      "repos": 34,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 18,
+     "attributeerror_arm": 18
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3068,
+    "fixes": 1,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      -0.0029,
+      0.003
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 129,
+    "decision_points": 14224,
+    "fired": 458,
+    "changed": 92,
+    "targets_touched": 72,
+    "untouched_differs": 26,
+    "touched": {
+     "n": 72,
+     "pass_control": 0.0972,
+     "pass_arm": 0.0972,
+     "fixes": 1,
+     "breaks": 1,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 72,
+      "repos": 40,
+      "mean": 0.0,
+      "ci95": [
+       -0.0395,
+       0.0423
+      ]
+     },
+     "attributeerror_control": 32,
+     "attributeerror_arm": 28
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2459,
+    "fixes": 3,
+    "breaks": 4,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0062,
+      0.0041
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 128,
+    "decision_points": 38252,
+    "fired": 1194,
+    "changed": 227,
+    "targets_touched": 147,
+    "untouched_differs": 17,
+    "touched": {
+     "n": 147,
+     "pass_control": 0.1224,
+     "pass_arm": 0.1156,
+     "fixes": 3,
+     "breaks": 4,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 147,
+      "repos": 66,
+      "mean": -0.0068,
+      "ci95": [
+       -0.0429,
+       0.0263
+      ]
+     },
+     "attributeerror_control": 45,
+     "attributeerror_arm": 35
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.276,
+    "fixes": 5,
+    "breaks": 6,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.0002,
+     "ci95": [
+      -0.0015,
+      0.0009
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 648,
+    "decision_points": 105216,
+    "fired": 3474,
+    "changed": 543,
+    "targets_touched": 397,
+    "untouched_differs": 200,
+    "touched": {
+     "n": 397,
+     "pass_control": 0.0982,
+     "pass_arm": 0.0982,
+     "fixes": 5,
+     "breaks": 5,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 397,
+      "repos": 87,
+      "mean": 0.0,
+      "ci95": [
+       -0.0133,
+       0.0147
+      ]
+     },
+     "attributeerror_control": 148,
+     "attributeerror_arm": 135
+    }
+   }
+  },
+  "rq4_hint_t0.47": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.25,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 144,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 15,
+    "touched": {
+     "n": 0
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.2996,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 113,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 9,
+    "touched": {
+     "n": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2758,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 127,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 8,
+    "touched": {
+     "n": 0
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3058,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 135,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 10,
+    "touched": {
+     "n": 0
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2448,
+    "fixes": 0,
+    "breaks": 2,
+    "mcnemar_p": 0.5,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0021,
+     "ci95": [
+      -0.0052,
+      0.0
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 136,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 10,
+    "touched": {
+     "n": 0
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2752,
+    "fixes": 0,
+    "breaks": 5,
+    "mcnemar_p": 0.0625,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0022,
+      -0.0002
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 655,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 52,
+    "touched": {
+     "n": 0
+    }
+   }
+  },
+  "rq4_hint_v2": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.25,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 145,
+    "decision_points": 17934,
+    "fired": 953,
+    "changed": 10,
+    "targets_touched": 9,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 9,
+     "pass_control": 0.2222,
+     "pass_arm": 0.2222,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 9,
+      "repos": 8,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 5,
+     "attributeerror_arm": 2
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.3006,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 113,
+    "decision_points": 14061,
+    "fired": 360,
+    "changed": 9,
+    "targets_touched": 9,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 9,
+     "pass_control": 0.1111,
+     "pass_arm": 0.1111,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 9,
+      "repos": 8,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 2,
+     "attributeerror_arm": 1
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2769,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 127,
+    "decision_points": 21717,
+    "fired": 740,
+    "changed": 7,
+    "targets_touched": 7,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 7,
+     "pass_control": 0.2857,
+     "pass_arm": 0.2857,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 7,
+      "repos": 7,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 1,
+     "attributeerror_arm": 1
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3068,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 134,
+    "decision_points": 14334,
+    "fired": 440,
+    "changed": 10,
+    "targets_touched": 10,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 10,
+     "pass_control": 0.2,
+     "pass_arm": 0.2,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 10,
+      "repos": 9,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 5,
+     "attributeerror_arm": 4
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2448,
+    "fixes": 0,
+    "breaks": 2,
+    "mcnemar_p": 0.5,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0021,
+     "ci95": [
+      -0.0052,
+      0.0
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 135,
+    "decision_points": 37398,
+    "fired": 1234,
+    "changed": 18,
+    "targets_touched": 17,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 17,
+     "pass_control": 0.1176,
+     "pass_arm": 0.0,
+     "fixes": 0,
+     "breaks": 2,
+     "mcnemar_p": 0.5,
+     "diff": {
+      "n": 17,
+      "repos": 11,
+      "mean": -0.1176,
+      "ci95": [
+       -0.2857,
+       0.0
+      ]
+     },
+     "attributeerror_control": 7,
+     "attributeerror_arm": 3
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2758,
+    "fixes": 0,
+    "breaks": 2,
+    "mcnemar_p": 0.5,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.0004,
+     "ci95": [
+      -0.001,
+      0.0
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 654,
+    "decision_points": 105444,
+    "fired": 3727,
+    "changed": 54,
+    "targets_touched": 52,
+    "untouched_differs": 0,
+    "touched": {
+     "n": 52,
+     "pass_control": 0.1731,
+     "pass_arm": 0.1346,
+     "fixes": 0,
+     "breaks": 2,
+     "mcnemar_p": 0.5,
+     "diff": {
+      "n": 52,
+      "repos": 15,
+      "mean": -0.0385,
+      "ci95": [
+       -0.0984,
+       0.0
+      ]
+     },
+     "attributeerror_control": 20,
+     "attributeerror_arm": 11
+    }
+   }
+  },
+  "rq4_logprobgate_v2": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.2479,
+    "fixes": 2,
+    "breaks": 4,
+    "mcnemar_p": 0.6875,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0021,
+     "ci95": [
+      -0.0068,
+      0.003
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 148,
+    "decision_points": 22385,
+    "fired": 887,
+    "changed": 312,
+    "targets_touched": 202,
+    "untouched_differs": 41,
+    "touched": {
+     "n": 202,
+     "pass_control": 0.1634,
+     "pass_arm": 0.1535,
+     "fixes": 2,
+     "breaks": 4,
+     "mcnemar_p": 0.6875,
+     "diff": {
+      "n": 202,
+      "repos": 85,
+      "mean": -0.0099,
+      "ci95": [
+       -0.035,
+       0.0141
+      ]
+     },
+     "attributeerror_control": 57,
+     "attributeerror_arm": 57
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.2996,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 109,
+    "decision_points": 13690,
+    "fired": 214,
+    "changed": 121,
+    "targets_touched": 86,
+    "untouched_differs": 18,
+    "touched": {
+     "n": 86,
+     "pass_control": 0.1279,
+     "pass_arm": 0.1279,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 86,
+      "repos": 45,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 29,
+     "attributeerror_arm": 24
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2789,
+    "fixes": 2,
+    "breaks": 0,
+    "mcnemar_p": 0.5,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0021,
+     "ci95": [
+      0.0,
+      0.0053
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 131,
+    "decision_points": 17692,
+    "fired": 477,
+    "changed": 212,
+    "targets_touched": 143,
+    "untouched_differs": 32,
+    "touched": {
+     "n": 143,
+     "pass_control": 0.0979,
+     "pass_arm": 0.1119,
+     "fixes": 2,
+     "breaks": 0,
+     "mcnemar_p": 0.5,
+     "diff": {
+      "n": 143,
+      "repos": 70,
+      "mean": 0.014,
+      "ci95": [
+       0.0,
+       0.0345
+      ]
+     },
+     "attributeerror_control": 33,
+     "attributeerror_arm": 37
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3058,
+    "fixes": 3,
+    "breaks": 4,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0063,
+      0.0043
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 137,
+    "decision_points": 15262,
+    "fired": 490,
+    "changed": 255,
+    "targets_touched": 181,
+    "untouched_differs": 16,
+    "touched": {
+     "n": 181,
+     "pass_control": 0.1105,
+     "pass_arm": 0.1105,
+     "fixes": 3,
+     "breaks": 3,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 181,
+      "repos": 80,
+      "mean": 0.0,
+      "ci95": [
+       -0.0256,
+       0.0269
+      ]
+     },
+     "attributeerror_control": 53,
+     "attributeerror_arm": 56
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2448,
+    "fixes": 3,
+    "breaks": 5,
+    "mcnemar_p": 0.7266,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0021,
+     "ci95": [
+      -0.0077,
+      0.0031
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 140,
+    "decision_points": 43639,
+    "fired": 1624,
+    "changed": 436,
+    "targets_touched": 255,
+    "untouched_differs": 17,
+    "touched": {
+     "n": 255,
+     "pass_control": 0.1843,
+     "pass_arm": 0.1804,
+     "fixes": 3,
+     "breaks": 4,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 255,
+      "repos": 97,
+      "mean": -0.0039,
+      "ci95": [
+       -0.0249,
+       0.0156
+      ]
+     },
+     "attributeerror_control": 64,
+     "attributeerror_arm": 66
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2754,
+    "fixes": 10,
+    "breaks": 14,
+    "mcnemar_p": 0.5413,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.0008,
+     "ci95": [
+      -0.003,
+      0.0012
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 665,
+    "decision_points": 112668,
+    "fired": 3692,
+    "changed": 1336,
+    "targets_touched": 867,
+    "untouched_differs": 124,
+    "touched": {
+     "n": 867,
+     "pass_control": 0.1442,
+     "pass_arm": 0.143,
+     "fixes": 10,
+     "breaks": 11,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 867,
+      "repos": 116,
+      "mean": -0.0012,
+      "ci95": [
+       -0.0122,
+       0.0093
+      ]
+     },
+     "attributeerror_control": 236,
+     "attributeerror_arm": 240
+    }
+   }
+  },
+  "rq4_lora_all": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.2913,
+    "fixes": 67,
+    "breaks": 27,
+    "mcnemar_p": 0.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0413,
+     "ci95": [
+      0.0218,
+      0.0616
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 134,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 902,
+    "touched": {
+     "n": 0
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.3151,
+    "fixes": 52,
+    "breaks": 38,
+    "mcnemar_p": 0.1702,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0145,
+     "ci95": [
+      -0.0044,
+      0.0338
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 129,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 909,
+    "touched": {
+     "n": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2707,
+    "fixes": 47,
+    "breaks": 53,
+    "mcnemar_p": 0.6173,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0062,
+     "ci95": [
+      -0.0301,
+      0.0164
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 134,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 933,
+    "touched": {
+     "n": 0
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3182,
+    "fixes": 50,
+    "breaks": 39,
+    "mcnemar_p": 0.2891,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0114,
+     "ci95": [
+      -0.0069,
+      0.0301
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 120,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 909,
+    "touched": {
+     "n": 0
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.251,
+    "fixes": 42,
+    "breaks": 38,
+    "mcnemar_p": 0.7376,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0041,
+     "ci95": [
+      -0.0144,
+      0.0227
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 137,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 850,
+    "touched": {
+     "n": 0
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2893,
+    "fixes": 258,
+    "breaks": 195,
+    "mcnemar_p": 0.0035,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": 0.013,
+     "ci95": [
+      0.0022,
+      0.0239
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 654,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 4503,
+    "touched": {
+     "n": 0
+    }
+   }
+  },
+  "rq4_lora_random": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.2913,
+    "fixes": 71,
+    "breaks": 31,
+    "mcnemar_p": 0.0001,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0413,
+     "ci95": [
+      0.0223,
+      0.0617
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 119,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 898,
+    "touched": {
+     "n": 0
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.3182,
+    "fixes": 54,
+    "breaks": 37,
+    "mcnemar_p": 0.0929,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0176,
+     "ci95": [
+      0.0,
+      0.0353
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 118,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 906,
+    "touched": {
+     "n": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2634,
+    "fixes": 51,
+    "breaks": 64,
+    "mcnemar_p": 0.2631,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0134,
+     "ci95": [
+      -0.0359,
+      0.0079
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 118,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 935,
+    "touched": {
+     "n": 0
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3295,
+    "fixes": 60,
+    "breaks": 38,
+    "mcnemar_p": 0.0334,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0227,
+     "ci95": [
+      0.0011,
+      0.044
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 127,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 909,
+    "touched": {
+     "n": 0
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2562,
+    "fixes": 43,
+    "breaks": 34,
+    "mcnemar_p": 0.362,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0093,
+     "ci95": [
+      -0.0105,
+      0.0297
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 148,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 837,
+    "touched": {
+     "n": 0
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2917,
+    "fixes": 279,
+    "breaks": 204,
+    "mcnemar_p": 0.0007,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": 0.0155,
+     "ci95": [
+      0.0053,
+      0.0261
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 630,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 4485,
+    "touched": {
+     "n": 0
+    }
+   }
+  },
+  "rq4_lora_targeted": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.282,
+    "fixes": 69,
+    "breaks": 38,
+    "mcnemar_p": 0.0035,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.032,
+     "ci95": [
+      0.0117,
+      0.0538
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 137,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 902,
+    "touched": {
+     "n": 0
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.3202,
+    "fixes": 43,
+    "breaks": 24,
+    "mcnemar_p": 0.0271,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0196,
+     "ci95": [
+      0.0031,
+      0.0362
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 115,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 860,
+    "touched": {
+     "n": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2696,
+    "fixes": 31,
+    "breaks": 38,
+    "mcnemar_p": 0.4704,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0072,
+     "ci95": [
+      -0.0252,
+      0.01
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 135,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 879,
+    "touched": {
+     "n": 0
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3068,
+    "fixes": 36,
+    "breaks": 36,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      -0.0188,
+      0.0194
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 125,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 872,
+    "touched": {
+     "n": 0
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2479,
+    "fixes": 26,
+    "breaks": 25,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.001,
+     "ci95": [
+      -0.0142,
+      0.0169
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 130,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 756,
+    "touched": {
+     "n": 0
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2853,
+    "fixes": 205,
+    "breaks": 161,
+    "mcnemar_p": 0.0245,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": 0.0091,
+     "ci95": [
+      -0.0,
+      0.018
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 642,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 4269,
+    "touched": {
+     "n": 0
+    }
+   }
+  },
+  "rq4_randomdir_v2": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.251,
+    "fixes": 1,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.001,
+     "ci95": [
+      0.0,
+      0.0033
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 149,
+    "decision_points": 17008,
+    "fired": 886,
+    "changed": 53,
+    "targets_touched": 49,
+    "untouched_differs": 72,
+    "touched": {
+     "n": 49,
+     "pass_control": 0.1224,
+     "pass_arm": 0.1224,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 49,
+      "repos": 36,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 21,
+     "attributeerror_arm": 23
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.3006,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 115,
+    "decision_points": 13778,
+    "fired": 366,
+    "changed": 33,
+    "targets_touched": 29,
+    "untouched_differs": 28,
+    "touched": {
+     "n": 29,
+     "pass_control": 0.069,
+     "pass_arm": 0.069,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 29,
+      "repos": 25,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 13,
+     "attributeerror_arm": 16
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2769,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 127,
+    "decision_points": 21878,
+    "fired": 624,
+    "changed": 35,
+    "targets_touched": 30,
+    "untouched_differs": 54,
+    "touched": {
+     "n": 30,
+     "pass_control": 0.1,
+     "pass_arm": 0.1,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 30,
+      "repos": 22,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 8,
+     "attributeerror_arm": 8
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3068,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 131,
+    "decision_points": 14205,
+    "fired": 445,
+    "changed": 38,
+    "targets_touched": 33,
+    "untouched_differs": 32,
+    "touched": {
+     "n": 33,
+     "pass_control": 0.0606,
+     "pass_arm": 0.0606,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 33,
+      "repos": 23,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 11,
+     "attributeerror_arm": 8
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2459,
+    "fixes": 1,
+    "breaks": 2,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.005,
+      0.0021
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 137,
+    "decision_points": 39240,
+    "fired": 1232,
+    "changed": 73,
+    "targets_touched": 54,
+    "untouched_differs": 34,
+    "touched": {
+     "n": 54,
+     "pass_control": 0.0926,
+     "pass_arm": 0.0741,
+     "fixes": 1,
+     "breaks": 2,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 54,
+      "repos": 37,
+      "mean": -0.0185,
+      "ci95": [
+       -0.0847,
+       0.0417
+      ]
+     },
+     "attributeerror_control": 14,
+     "attributeerror_arm": 13
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2762,
+    "fixes": 2,
+    "breaks": 2,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      -0.0008,
+      0.0008
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 659,
+    "decision_points": 106109,
+    "fired": 3553,
+    "changed": 232,
+    "targets_touched": 195,
+    "untouched_differs": 220,
+    "touched": {
+     "n": 195,
+     "pass_control": 0.0923,
+     "pass_arm": 0.0872,
+     "fixes": 1,
+     "breaks": 2,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 195,
+      "repos": 70,
+      "mean": -0.0051,
+      "ci95": [
+       -0.0215,
+       0.0113
+      ]
+     },
+     "attributeerror_control": 67,
+     "attributeerror_arm": 68
+    }
+   }
+  },
+  "rq4_randomgate_a2_matched": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.25,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 149,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 38,
+    "touched": {
+     "n": 0
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.2996,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 115,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 23,
+    "touched": {
+     "n": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2769,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 128,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 27,
+    "touched": {
+     "n": 0
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3058,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 135,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 35,
+    "touched": {
+     "n": 0
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2459,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 137,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 31,
+    "touched": {
+     "n": 0
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2756,
+    "fixes": 0,
+    "breaks": 3,
+    "mcnemar_p": 0.25,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.0006,
+     "ci95": [
+      -0.0017,
+      0.0
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 664,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 154,
+    "touched": {
+     "n": 0
+    }
+   }
+  },
+  "rq4_randomgate_v2": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.249,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0032,
+      0.0
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 146,
+    "decision_points": 17915,
+    "fired": 701,
+    "changed": 17,
+    "targets_touched": 17,
+    "untouched_differs": 76,
+    "touched": {
+     "n": 17,
+     "pass_control": 0.1765,
+     "pass_arm": 0.1765,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 17,
+      "repos": 14,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 2,
+     "attributeerror_arm": 2
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.2986,
+    "fixes": 0,
+    "breaks": 2,
+    "mcnemar_p": 0.5,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0021,
+     "ci95": [
+      -0.0055,
+      0.0
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 114,
+    "decision_points": 13760,
+    "fired": 246,
+    "changed": 5,
+    "targets_touched": 5,
+    "untouched_differs": 33,
+    "touched": {
+     "n": 5,
+     "pass_control": 0.4,
+     "pass_arm": 0.2,
+     "fixes": 0,
+     "breaks": 1,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 5,
+      "repos": 5,
+      "mean": -0.2,
+      "ci95": [
+       -0.6,
+       0.0
+      ]
+     },
+     "attributeerror_control": 0,
+     "attributeerror_arm": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2738,
+    "fixes": 0,
+    "breaks": 3,
+    "mcnemar_p": 0.25,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0031,
+     "ci95": [
+      -0.007,
+      0.0
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 127,
+    "decision_points": 19495,
+    "fired": 528,
+    "changed": 17,
+    "targets_touched": 17,
+    "untouched_differs": 59,
+    "touched": {
+     "n": 17,
+     "pass_control": 0.2941,
+     "pass_arm": 0.1176,
+     "fixes": 0,
+     "breaks": 3,
+     "mcnemar_p": 0.25,
+     "diff": {
+      "n": 17,
+      "repos": 16,
+      "mean": -0.1765,
+      "ci95": [
+       -0.375,
+       0.0
+      ]
+     },
+     "attributeerror_control": 5,
+     "attributeerror_arm": 6
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3068,
+    "fixes": 1,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      -0.0031,
+      0.0029
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 135,
+    "decision_points": 14381,
+    "fired": 497,
+    "changed": 15,
+    "targets_touched": 15,
+    "untouched_differs": 42,
+    "touched": {
+     "n": 15,
+     "pass_control": 0.0,
+     "pass_arm": 0.0,
+     "fixes": 0,
+     "breaks": 0,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 15,
+      "repos": 13,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "attributeerror_control": 4,
+     "attributeerror_arm": 3
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2438,
+    "fixes": 0,
+    "breaks": 3,
+    "mcnemar_p": 0.25,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0031,
+     "ci95": [
+      -0.0071,
+      0.0
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 138,
+    "decision_points": 37189,
+    "fired": 1807,
+    "changed": 74,
+    "targets_touched": 51,
+    "untouched_differs": 32,
+    "touched": {
+     "n": 51,
+     "pass_control": 0.1569,
+     "pass_arm": 0.098,
+     "fixes": 0,
+     "breaks": 3,
+     "mcnemar_p": 0.25,
+     "diff": {
+      "n": 51,
+      "repos": 40,
+      "mean": -0.0588,
+      "ci95": [
+       -0.1305,
+       0.0
+      ]
+     },
+     "attributeerror_control": 10,
+     "attributeerror_arm": 9
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2744,
+    "fixes": 1,
+    "breaks": 10,
+    "mcnemar_p": 0.0117,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.0019,
+     "ci95": [
+      -0.0034,
+      -0.0006
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 660,
+    "decision_points": 102740,
+    "fired": 3779,
+    "changed": 128,
+    "targets_touched": 105,
+    "untouched_differs": 242,
+    "touched": {
+     "n": 105,
+     "pass_control": 0.1714,
+     "pass_arm": 0.1048,
+     "fixes": 0,
+     "breaks": 7,
+     "mcnemar_p": 0.0156,
+     "diff": {
+      "n": 105,
+      "repos": 64,
+      "mean": -0.0667,
+      "ci95": [
+       -0.1224,
+       -0.022
+      ]
+     },
+     "attributeerror_control": 21,
+     "attributeerror_arm": 20
+    }
+   }
+  },
+  "rq4_static": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.249,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 145,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 18,
+    "touched": {
+     "n": 0
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.2996,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 112,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 8,
+    "touched": {
+     "n": 0
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2769,
+    "fixes": 0,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 126,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 11,
+    "touched": {
+     "n": 0
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3058,
+    "fixes": 0,
+    "breaks": 1,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0033,
+      0.0
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 132,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 7,
+    "touched": {
+     "n": 0
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2479,
+    "fixes": 1,
+    "breaks": 0,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.001,
+     "ci95": [
+      0.0,
+      0.0032
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 136,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 12,
+    "touched": {
+     "n": 0
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2758,
+    "fixes": 1,
+    "breaks": 3,
+    "mcnemar_p": 0.625,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.0004,
+     "ci95": [
+      -0.0015,
+      0.0004
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 651,
+    "decision_points": 0,
+    "fired": 0,
+    "changed": 0,
+    "targets_touched": 0,
+    "untouched_differs": 56,
+    "touched": {
+     "n": 0
+    }
+   }
+  },
+  "rq4_ungated_v2": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.25,
+    "pass_arm": 0.249,
+    "fixes": 7,
+    "breaks": 8,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0085,
+      0.0059
+     ]
+    },
+    "attributeerror_control": 148,
+    "attributeerror_arm": 155,
+    "decision_points": 21739,
+    "fired": 21739,
+    "changed": 460,
+    "targets_touched": 266,
+    "untouched_differs": 244,
+    "touched": {
+     "n": 266,
+     "pass_control": 0.1353,
+     "pass_arm": 0.1203,
+     "fixes": 1,
+     "breaks": 5,
+     "mcnemar_p": 0.2188,
+     "diff": {
+      "n": 266,
+      "repos": 96,
+      "mean": -0.015,
+      "ci95": [
+       -0.0342,
+       0.0
+      ]
+     },
+     "attributeerror_control": 73,
+     "attributeerror_arm": 83
+    }
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.3006,
+    "pass_arm": 0.2986,
+    "fixes": 9,
+    "breaks": 11,
+    "mcnemar_p": 0.8238,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0021,
+     "ci95": [
+      -0.0117,
+      0.0073
+     ]
+    },
+    "attributeerror_control": 114,
+    "attributeerror_arm": 112,
+    "decision_points": 13892,
+    "fired": 13892,
+    "changed": 520,
+    "targets_touched": 262,
+    "untouched_differs": 148,
+    "touched": {
+     "n": 262,
+     "pass_control": 0.1412,
+     "pass_arm": 0.1298,
+     "fixes": 3,
+     "breaks": 6,
+     "mcnemar_p": 0.5078,
+     "diff": {
+      "n": 262,
+      "repos": 88,
+      "mean": -0.0115,
+      "ci95": [
+       -0.0332,
+       0.0115
+      ]
+     },
+     "attributeerror_control": 62,
+     "attributeerror_arm": 59
+    }
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2769,
+    "pass_arm": 0.2748,
+    "fixes": 5,
+    "breaks": 7,
+    "mcnemar_p": 0.7744,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0021,
+     "ci95": [
+      -0.0083,
+      0.0042
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 132,
+    "decision_points": 19787,
+    "fired": 19787,
+    "changed": 685,
+    "targets_touched": 332,
+    "untouched_differs": 142,
+    "touched": {
+     "n": 332,
+     "pass_control": 0.1476,
+     "pass_arm": 0.1416,
+     "fixes": 3,
+     "breaks": 5,
+     "mcnemar_p": 0.7266,
+     "diff": {
+      "n": 332,
+      "repos": 102,
+      "mean": -0.006,
+      "ci95": [
+       -0.0206,
+       0.0088
+      ]
+     },
+     "attributeerror_control": 66,
+     "attributeerror_arm": 72
+    }
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.3068,
+    "pass_arm": 0.3068,
+    "fixes": 8,
+    "breaks": 8,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0,
+     "ci95": [
+      -0.0082,
+      0.0082
+     ]
+    },
+    "attributeerror_control": 135,
+    "attributeerror_arm": 132,
+    "decision_points": 15478,
+    "fired": 15478,
+    "changed": 563,
+    "targets_touched": 321,
+    "untouched_differs": 130,
+    "touched": {
+     "n": 321,
+     "pass_control": 0.1745,
+     "pass_arm": 0.1745,
+     "fixes": 7,
+     "breaks": 7,
+     "mcnemar_p": 1.0,
+     "diff": {
+      "n": 321,
+      "repos": 96,
+      "mean": 0.0,
+      "ci95": [
+       -0.0237,
+       0.023
+      ]
+     },
+     "attributeerror_control": 85,
+     "attributeerror_arm": 82
+    }
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2469,
+    "pass_arm": 0.2273,
+    "fixes": 4,
+    "breaks": 23,
+    "mcnemar_p": 0.0003,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0196,
+     "ci95": [
+      -0.0318,
+      -0.0098
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 134,
+    "decision_points": 53651,
+    "fired": 53651,
+    "changed": 1166,
+    "targets_touched": 396,
+    "untouched_differs": 82,
+    "touched": {
+     "n": 396,
+     "pass_control": 0.1894,
+     "pass_arm": 0.149,
+     "fixes": 4,
+     "breaks": 20,
+     "mcnemar_p": 0.0015,
+     "diff": {
+      "n": 396,
+      "repos": 108,
+      "mean": -0.0404,
+      "ci95": [
+       -0.0683,
+       -0.0167
+      ]
+     },
+     "attributeerror_control": 87,
+     "attributeerror_arm": 82
+    }
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2762,
+    "pass_arm": 0.2713,
+    "fixes": 33,
+    "breaks": 57,
+    "mcnemar_p": 0.0149,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": -0.005,
+     "ci95": [
+      -0.0091,
+      -0.0006
+     ]
+    },
+    "attributeerror_control": 663,
+    "attributeerror_arm": 665,
+    "decision_points": 124547,
+    "fired": 124547,
+    "changed": 3394,
+    "targets_touched": 1577,
+    "untouched_differs": 746,
+    "touched": {
+     "n": 1577,
+     "pass_control": 0.1604,
+     "pass_arm": 0.1446,
+     "fixes": 18,
+     "breaks": 43,
+     "mcnemar_p": 0.0019,
+     "diff": {
+      "n": 1577,
+      "repos": 120,
+      "mean": -0.0159,
+      "ci95": [
+       -0.0272,
+       -0.0051
+      ]
+     },
+     "attributeerror_control": 373,
+     "attributeerror_arm": 378
+    }
+   }
+  }
+ }
+}

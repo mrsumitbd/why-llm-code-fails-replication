@@ -1,0 +1,111 @@
+{
+ "model": "llama31-8b",
+ "n": 3882,
+ "n_missing": 85,
+ "n_repos": 153,
+ "n_repos_with_missing": 43,
+ "first_occurrence_only": true,
+ "logprob_auroc": 0.784,
+ "layers_chosen": [
+  26,
+  14,
+  30,
+  26,
+  30
+ ],
+ "probe_auroc_nested": 0.8831,
+ "probe_plus_logprob_auroc_nested": 0.8844,
+ "probe_vs_logprob": {
+  "diff": 0.099,
+  "ci95": [
+   0.0205,
+   0.176
+  ],
+  "p_one_sided": 0.006
+ },
+ "probe_plus_logprob_vs_logprob": {
+  "diff": 0.1004,
+  "ci95": [
+   0.0233,
+   0.1761
+  ],
+  "p_one_sided": 0.0045
+ },
+ "metadata_auroc": 0.7804,
+ "probe_vs_metadata": {
+  "diff": 0.1026,
+  "ci95": [
+   0.0295,
+   0.1792
+  ],
+  "p_one_sided": 0.004
+ },
+ "excluded_repos": [],
+ "excluded_targets": [],
+ "per_layer": {
+  "0": {
+   "auroc": 0.5045,
+   "shuffled": 0.5274
+  },
+  "2": {
+   "auroc": 0.6095,
+   "shuffled": 0.49
+  },
+  "4": {
+   "auroc": 0.7163,
+   "shuffled": 0.4455
+  },
+  "6": {
+   "auroc": 0.703,
+   "shuffled": 0.4546
+  },
+  "8": {
+   "auroc": 0.719,
+   "shuffled": 0.4939
+  },
+  "10": {
+   "auroc": 0.7638,
+   "shuffled": 0.525
+  },
+  "12": {
+   "auroc": 0.8405,
+   "shuffled": 0.5233
+  },
+  "14": {
+   "auroc": 0.8904,
+   "shuffled": 0.552
+  },
+  "16": {
+   "auroc": 0.8798,
+   "shuffled": 0.5549
+  },
+  "18": {
+   "auroc": 0.8789,
+   "shuffled": 0.4762
+  },
+  "20": {
+   "auroc": 0.8697,
+   "shuffled": 0.4612
+  },
+  "22": {
+   "auroc": 0.8677,
+   "shuffled": 0.4827
+  },
+  "24": {
+   "auroc": 0.8806,
+   "shuffled": 0.4633
+  },
+  "26": {
+   "auroc": 0.893,
+   "shuffled": 0.461
+  },
+  "28": {
+   "auroc": 0.8957,
+   "shuffled": 0.469
+  },
+  "30": {
+   "auroc": 0.8996,
+   "shuffled": 0.4471
+  }
+ }
+}

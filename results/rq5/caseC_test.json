@@ -1,0 +1,470 @@
+{
+ "codellama-7b": {
+  "qwen25-coder-7b": {
+   "self": false,
+   "n_targets": 927,
+   "n_repos": 124,
+   "logprob_auroc": 0.8018,
+   "probe_auroc_nested": 0.9201,
+   "layers_chosen": [
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5172,
+   "probe_vs_logprob": {
+    "diff": 0.1183,
+    "ci95": [
+     0.0987,
+     0.1365
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "deepseek-coder-6.7b": {
+   "self": false,
+   "n_targets": 925,
+   "n_repos": 124,
+   "logprob_auroc": 0.797,
+   "probe_auroc_nested": 0.9044,
+   "layers_chosen": [
+    14,
+    10,
+    10,
+    12,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5199,
+   "probe_vs_logprob": {
+    "diff": 0.1074,
+    "ci95": [
+     0.0878,
+     0.1258
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "codellama-7b": {
+   "self": true,
+   "n_targets": 937,
+   "n_repos": 124,
+   "logprob_auroc": 0.8865,
+   "probe_auroc_nested": 0.9349,
+   "layers_chosen": [
+    12,
+    12,
+    12,
+    12,
+    14
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5004,
+   "probe_vs_logprob": {
+    "diff": 0.0484,
+    "ci95": [
+     0.0316,
+     0.0642
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "starcoder2-7b": {
+   "self": false,
+   "n_targets": 873,
+   "n_repos": 124,
+   "logprob_auroc": 0.7875,
+   "probe_auroc_nested": 0.928,
+   "layers_chosen": [
+    18,
+    14,
+    12,
+    12,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.4958,
+   "probe_vs_logprob": {
+    "diff": 0.1405,
+    "ci95": [
+     0.122,
+     0.1594
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "llama31-8b": {
+   "self": false,
+   "n_targets": 914,
+   "n_repos": 124,
+   "logprob_auroc": 0.7626,
+   "probe_auroc_nested": 0.9242,
+   "layers_chosen": [
+    12,
+    10,
+    12,
+    10,
+    10
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5201,
+   "probe_vs_logprob": {
+    "diff": 0.1616,
+    "ci95": [
+     0.1426,
+     0.179
+    ],
+    "p_one_sided": 0.0
+   }
+  }
+ },
+ "deepseek-coder-6.7b": {
+  "qwen25-coder-7b": {
+   "self": false,
+   "n_targets": 944,
+   "n_repos": 124,
+   "logprob_auroc": 0.8145,
+   "probe_auroc_nested": 0.9154,
+   "layers_chosen": [
+    10,
+    12,
+    12,
+    14,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.4832,
+   "probe_vs_logprob": {
+    "diff": 0.1009,
+    "ci95": [
+     0.0794,
+     0.1218
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "deepseek-coder-6.7b": {
+   "self": true,
+   "n_targets": 955,
+   "n_repos": 124,
+   "logprob_auroc": 0.9237,
+   "probe_auroc_nested": 0.9466,
+   "layers_chosen": [
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5168,
+   "probe_vs_logprob": {
+    "diff": 0.0229,
+    "ci95": [
+     0.0086,
+     0.0375
+    ],
+    "p_one_sided": 0.0005
+   }
+  },
+  "codellama-7b": {
+   "self": false,
+   "n_targets": 925,
+   "n_repos": 124,
+   "logprob_auroc": 0.7805,
+   "probe_auroc_nested": 0.9439,
+   "layers_chosen": [
+    18,
+    12,
+    12,
+    18,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5321,
+   "probe_vs_logprob": {
+    "diff": 0.1634,
+    "ci95": [
+     0.1427,
+     0.1827
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "starcoder2-7b": {
+   "self": false,
+   "n_targets": 886,
+   "n_repos": 124,
+   "logprob_auroc": 0.753,
+   "probe_auroc_nested": 0.9339,
+   "layers_chosen": [
+    12,
+    20,
+    12,
+    12,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.4823,
+   "probe_vs_logprob": {
+    "diff": 0.1809,
+    "ci95": [
+     0.1599,
+     0.2019
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "llama31-8b": {
+   "self": false,
+   "n_targets": 931,
+   "n_repos": 124,
+   "logprob_auroc": 0.7455,
+   "probe_auroc_nested": 0.9387,
+   "layers_chosen": [
+    12,
+    12,
+    18,
+    12,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.4999,
+   "probe_vs_logprob": {
+    "diff": 0.1932,
+    "ci95": [
+     0.171,
+     0.2136
+    ],
+    "p_one_sided": 0.0
+   }
+  }
+ },
+ "llama31-8b": {
+  "qwen25-coder-7b": {
+   "self": false,
+   "n_targets": 933,
+   "n_repos": 124,
+   "logprob_auroc": 0.8335,
+   "probe_auroc_nested": 0.9168,
+   "layers_chosen": [
+    12,
+    12,
+    12,
+    10,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.4993,
+   "probe_vs_logprob": {
+    "diff": 0.0832,
+    "ci95": [
+     0.0673,
+     0.0982
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "deepseek-coder-6.7b": {
+   "self": false,
+   "n_targets": 931,
+   "n_repos": 124,
+   "logprob_auroc": 0.804,
+   "probe_auroc_nested": 0.9127,
+   "layers_chosen": [
+    12,
+    12,
+    12,
+    10,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5028,
+   "probe_vs_logprob": {
+    "diff": 0.1086,
+    "ci95": [
+     0.0926,
+     0.1235
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "codellama-7b": {
+   "self": false,
+   "n_targets": 914,
+   "n_repos": 124,
+   "logprob_auroc": 0.8026,
+   "probe_auroc_nested": 0.938,
+   "layers_chosen": [
+    12,
+    14,
+    12,
+    12,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5157,
+   "probe_vs_logprob": {
+    "diff": 0.1354,
+    "ci95": [
+     0.118,
+     0.1512
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "starcoder2-7b": {
+   "self": false,
+   "n_targets": 877,
+   "n_repos": 124,
+   "logprob_auroc": 0.7781,
+   "probe_auroc_nested": 0.9255,
+   "layers_chosen": [
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "shuffled_auroc_at_modal_layer": 0.4981,
+   "probe_vs_logprob": {
+    "diff": 0.1474,
+    "ci95": [
+     0.1305,
+     0.1643
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "llama31-8b": {
+   "self": true,
+   "n_targets": 943,
+   "n_repos": 124,
+   "logprob_auroc": 0.9066,
+   "probe_auroc_nested": 0.9342,
+   "layers_chosen": [
+    12,
+    30,
+    30,
+    30,
+    30
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5087,
+   "probe_vs_logprob": {
+    "diff": 0.0276,
+    "ci95": [
+     0.0131,
+     0.0421
+    ],
+    "p_one_sided": 0.0
+   }
+  }
+ },
+ "qwen25-coder-7b": {
+  "qwen25-coder-7b": {
+   "self": true,
+   "n_targets": 957,
+   "n_repos": 124,
+   "logprob_auroc": 0.9374,
+   "probe_auroc_nested": 0.9547,
+   "layers_chosen": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5025,
+   "probe_vs_logprob": {
+    "diff": 0.0173,
+    "ci95": [
+     0.0054,
+     0.0287
+    ],
+    "p_one_sided": 0.0025
+   }
+  },
+  "deepseek-coder-6.7b": {
+   "self": false,
+   "n_targets": 944,
+   "n_repos": 124,
+   "logprob_auroc": 0.8136,
+   "probe_auroc_nested": 0.944,
+   "layers_chosen": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "shuffled_auroc_at_modal_layer": 0.4835,
+   "probe_vs_logprob": {
+    "diff": 0.1304,
+    "ci95": [
+     0.1136,
+     0.1456
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "codellama-7b": {
+   "self": false,
+   "n_targets": 927,
+   "n_repos": 124,
+   "logprob_auroc": 0.7851,
+   "probe_auroc_nested": 0.9624,
+   "layers_chosen": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "shuffled_auroc_at_modal_layer": 0.522,
+   "probe_vs_logprob": {
+    "diff": 0.1773,
+    "ci95": [
+     0.1579,
+     0.1957
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "starcoder2-7b": {
+   "self": false,
+   "n_targets": 886,
+   "n_repos": 124,
+   "logprob_auroc": 0.7616,
+   "probe_auroc_nested": 0.9474,
+   "layers_chosen": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "shuffled_auroc_at_modal_layer": 0.4948,
+   "probe_vs_logprob": {
+    "diff": 0.1859,
+    "ci95": [
+     0.1655,
+     0.206
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "llama31-8b": {
+   "self": false,
+   "n_targets": 933,
+   "n_repos": 124,
+   "logprob_auroc": 0.7815,
+   "probe_auroc_nested": 0.965,
+   "layers_chosen": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "shuffled_auroc_at_modal_layer": 0.5061,
+   "probe_vs_logprob": {
+    "diff": 0.1835,
+    "ci95": [
+     0.1626,
+     0.2041
+    ],
+    "p_one_sided": 0.0
+   }
+  }
+ }
+}

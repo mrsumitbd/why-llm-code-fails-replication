@@ -1,0 +1,1491 @@
+split,model,target_id,repo,granularity,deps,n_deps,outcome,group,exception,finish_reason,test_seconds
+dev,qwen25-coder-7b,0a14965eb6985219,AI45Lab/TrinityGuard,function,many,3,wrong_behaviour,wrong behaviour,,stop,5.9
+dev,qwen25-coder-7b,1317ba8f219e62e5,AI45Lab/TrinityGuard,class,many,11,runtime:deeper_via_generated,crash in generated code,FileNotFoundError,stop,5.4
+dev,qwen25-coder-7b,1422e44ff2e29ea9,AI45Lab/TrinityGuard,class,many,10,runtime:deeper_via_generated,crash in generated code,ValueError,stop,6.7
+dev,qwen25-coder-7b,4a1ee0ca546796a7,AI45Lab/TrinityGuard,function,few,1,pass,pass,,stop,5.0
+dev,qwen25-coder-7b,4cbd888c189f6530,AI45Lab/TrinityGuard,function,few,1,pass,pass,,stop,5.0
+dev,qwen25-coder-7b,50a012eef461e0b3,AI45Lab/TrinityGuard,class,many,16,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.3
+dev,qwen25-coder-7b,565a767db293531f,AI45Lab/TrinityGuard,function,many,4,runtime:outside_generated,interface mismatch,IndexError,stop,5.2
+dev,qwen25-coder-7b,70940a6383d6a5a6,AI45Lab/TrinityGuard,class,few,7,runtime:raised_in_generated,crash in generated code,TypeError,stop,6.0
+dev,qwen25-coder-7b,77a4766cb0142578,AI45Lab/TrinityGuard,function,many,5,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.2
+dev,qwen25-coder-7b,838d67c00787b0e6,AI45Lab/TrinityGuard,class,few,3,pass,pass,,stop,5.1
+dev,qwen25-coder-7b,8fda978a045c7382,AI45Lab/TrinityGuard,class,few,6,wrong_behaviour,wrong behaviour,,stop,5.1
+dev,qwen25-coder-7b,a802a40150b1a0a3,AI45Lab/TrinityGuard,function,few,2,pass,pass,,stop,5.0
+dev,qwen25-coder-7b,d41129172f6d1f76,AI45Lab/TrinityGuard,class,few,3,pass,pass,,stop,5.0
+dev,qwen25-coder-7b,f615b7a03b0d589f,AI45Lab/TrinityGuard,class,many,19,wrong_behaviour,wrong behaviour,,stop,5.1
+dev,qwen25-coder-7b,f8e65f51255e8163,AI45Lab/TrinityGuard,class,few,6,wrong_behaviour,wrong behaviour,,stop,5.1
+dev,qwen25-coder-7b,ff986a28eed0a6ad,AI45Lab/TrinityGuard,class,many,13,runtime:outside_generated,interface mismatch,AttributeError,stop,5.2
+dev,codellama-7b,0a14965eb6985219,AI45Lab/TrinityGuard,function,many,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.9
+dev,codellama-7b,1317ba8f219e62e5,AI45Lab/TrinityGuard,class,many,11,runtime:raised_in_generated,crash in generated code,FileNotFoundError,stop,5.2
+dev,codellama-7b,1422e44ff2e29ea9,AI45Lab/TrinityGuard,class,many,10,runtime:outside_generated,interface mismatch,TypeError,stop,9.5
+dev,codellama-7b,4a1ee0ca546796a7,AI45Lab/TrinityGuard,function,few,1,pass,pass,,stop,4.8
+dev,codellama-7b,4cbd888c189f6530,AI45Lab/TrinityGuard,function,few,1,wrong_behaviour,wrong behaviour,,stop,4.9
+dev,codellama-7b,50a012eef461e0b3,AI45Lab/TrinityGuard,class,many,16,runtime:raised_in_generated,crash in generated code,TypeError,stop,5.1
+dev,codellama-7b,565a767db293531f,AI45Lab/TrinityGuard,function,many,4,runtime:raised_in_generated,crash in generated code,ValueError,stop,5.0
+dev,codellama-7b,70940a6383d6a5a6,AI45Lab/TrinityGuard,class,few,7,runtime:outside_generated,interface mismatch,TypeError,stop,5.8
+dev,codellama-7b,77a4766cb0142578,AI45Lab/TrinityGuard,function,many,5,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.0
+dev,codellama-7b,838d67c00787b0e6,AI45Lab/TrinityGuard,class,few,3,pass,pass,,stop,4.9
+dev,codellama-7b,8fda978a045c7382,AI45Lab/TrinityGuard,class,few,6,runtime:outside_generated,interface mismatch,AttributeError,stop,5.0
+dev,codellama-7b,a802a40150b1a0a3,AI45Lab/TrinityGuard,function,few,2,pass,pass,,stop,4.9
+dev,codellama-7b,d41129172f6d1f76,AI45Lab/TrinityGuard,class,few,3,pass,pass,,stop,5.0
+dev,codellama-7b,f615b7a03b0d589f,AI45Lab/TrinityGuard,class,many,19,runtime:raised_in_generated,crash in generated code,NameError,stop,4.9
+dev,codellama-7b,f8e65f51255e8163,AI45Lab/TrinityGuard,class,few,6,wrong_behaviour,wrong behaviour,,stop,4.9
+dev,codellama-7b,ff986a28eed0a6ad,AI45Lab/TrinityGuard,class,many,13,runtime:outside_generated,interface mismatch,AttributeError,stop,5.0
+dev,deepseek-coder-6.7b,0a14965eb6985219,AI45Lab/TrinityGuard,function,many,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.5
+dev,deepseek-coder-6.7b,1317ba8f219e62e5,AI45Lab/TrinityGuard,class,many,11,runtime:raised_in_generated,crash in generated code,FileNotFoundError,stop,5.4
+dev,deepseek-coder-6.7b,1422e44ff2e29ea9,AI45Lab/TrinityGuard,class,many,10,runtime:outside_generated,interface mismatch,TypeError,stop,9.4
+dev,deepseek-coder-6.7b,4a1ee0ca546796a7,AI45Lab/TrinityGuard,function,few,1,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,4.9
+dev,deepseek-coder-6.7b,4cbd888c189f6530,AI45Lab/TrinityGuard,function,few,1,wrong_behaviour,wrong behaviour,,stop,4.9
+dev,deepseek-coder-6.7b,50a012eef461e0b3,AI45Lab/TrinityGuard,class,many,16,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.1
+dev,deepseek-coder-6.7b,565a767db293531f,AI45Lab/TrinityGuard,function,many,4,runtime:outside_generated,interface mismatch,IndexError,stop,5.0
+dev,deepseek-coder-6.7b,70940a6383d6a5a6,AI45Lab/TrinityGuard,class,few,7,runtime:raised_in_generated,crash in generated code,TypeError,stop,5.7
+dev,deepseek-coder-6.7b,77a4766cb0142578,AI45Lab/TrinityGuard,function,many,5,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.1
+dev,deepseek-coder-6.7b,838d67c00787b0e6,AI45Lab/TrinityGuard,class,few,3,pass,pass,,stop,4.9
+dev,deepseek-coder-6.7b,8fda978a045c7382,AI45Lab/TrinityGuard,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.9
+dev,deepseek-coder-6.7b,a802a40150b1a0a3,AI45Lab/TrinityGuard,function,few,2,pass,pass,,stop,4.8
+dev,deepseek-coder-6.7b,d41129172f6d1f76,AI45Lab/TrinityGuard,class,few,3,pass,pass,,stop,5.0
+dev,deepseek-coder-6.7b,f615b7a03b0d589f,AI45Lab/TrinityGuard,class,many,19,wrong_behaviour,wrong behaviour,,stop,5.0
+dev,deepseek-coder-6.7b,f8e65f51255e8163,AI45Lab/TrinityGuard,class,few,6,runtime:outside_generated,interface mismatch,AttributeError,stop,4.9
+dev,deepseek-coder-6.7b,ff986a28eed0a6ad,AI45Lab/TrinityGuard,class,many,13,runtime:outside_generated,interface mismatch,AttributeError,stop,5.0
+dev,llama31-8b,0a14965eb6985219,AI45Lab/TrinityGuard,function,many,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.3
+dev,llama31-8b,1317ba8f219e62e5,AI45Lab/TrinityGuard,class,many,11,runtime:raised_in_generated,crash in generated code,FileNotFoundError,stop,5.2
+dev,llama31-8b,1422e44ff2e29ea9,AI45Lab/TrinityGuard,class,many,10,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.4
+dev,llama31-8b,4a1ee0ca546796a7,AI45Lab/TrinityGuard,function,few,1,pass,pass,,stop,4.9
+dev,llama31-8b,4cbd888c189f6530,AI45Lab/TrinityGuard,function,few,1,wrong_behaviour,wrong behaviour,,stop,4.9
+dev,llama31-8b,50a012eef461e0b3,AI45Lab/TrinityGuard,class,many,16,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.1
+dev,llama31-8b,565a767db293531f,AI45Lab/TrinityGuard,function,many,4,runtime:outside_generated,interface mismatch,IndexError,stop,5.1
+dev,llama31-8b,70940a6383d6a5a6,AI45Lab/TrinityGuard,class,few,7,runtime:outside_generated,interface mismatch,TypeError,stop,5.5
+dev,llama31-8b,77a4766cb0142578,AI45Lab/TrinityGuard,function,many,5,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.1
+dev,llama31-8b,838d67c00787b0e6,AI45Lab/TrinityGuard,class,few,3,runtime:raised_in_generated,crash in generated code,ValueError,stop,5.1
+dev,llama31-8b,8fda978a045c7382,AI45Lab/TrinityGuard,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.0
+dev,llama31-8b,a802a40150b1a0a3,AI45Lab/TrinityGuard,function,few,2,pass,pass,,stop,4.9
+dev,llama31-8b,d41129172f6d1f76,AI45Lab/TrinityGuard,class,few,3,pass,pass,,stop,4.9
+dev,llama31-8b,f615b7a03b0d589f,AI45Lab/TrinityGuard,class,many,19,wrong_behaviour,wrong behaviour,,stop,4.9
+dev,llama31-8b,f8e65f51255e8163,AI45Lab/TrinityGuard,class,few,6,wrong_behaviour,wrong behaviour,,stop,4.8
+dev,llama31-8b,ff986a28eed0a6ad,AI45Lab/TrinityGuard,class,many,13,runtime:outside_generated,interface mismatch,AttributeError,stop,5.0
+dev,starcoder2-7b,0a14965eb6985219,AI45Lab/TrinityGuard,function,many,3,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,1317ba8f219e62e5,AI45Lab/TrinityGuard,class,many,11,runtime:raised_in_generated,crash in generated code,NameError,stop,5.9
+dev,starcoder2-7b,1422e44ff2e29ea9,AI45Lab/TrinityGuard,class,many,10,runtime:outside_generated,interface mismatch,TypeError,stop,9.1
+dev,starcoder2-7b,4a1ee0ca546796a7,AI45Lab/TrinityGuard,function,few,1,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.2
+dev,starcoder2-7b,4cbd888c189f6530,AI45Lab/TrinityGuard,function,few,1,wrong_behaviour,wrong behaviour,,stop,5.0
+dev,starcoder2-7b,50a012eef461e0b3,AI45Lab/TrinityGuard,class,many,16,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.3
+dev,starcoder2-7b,565a767db293531f,AI45Lab/TrinityGuard,function,many,4,pass,pass,,stop,5.1
+dev,starcoder2-7b,70940a6383d6a5a6,AI45Lab/TrinityGuard,class,few,7,runtime:outside_generated,interface mismatch,AttributeError,stop,5.9
+dev,starcoder2-7b,77a4766cb0142578,AI45Lab/TrinityGuard,function,many,5,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.4
+dev,starcoder2-7b,838d67c00787b0e6,AI45Lab/TrinityGuard,class,few,3,pass,pass,,stop,5.0
+dev,starcoder2-7b,8fda978a045c7382,AI45Lab/TrinityGuard,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.0
+dev,starcoder2-7b,a802a40150b1a0a3,AI45Lab/TrinityGuard,function,few,2,pass,pass,,stop,5.0
+dev,starcoder2-7b,d41129172f6d1f76,AI45Lab/TrinityGuard,class,few,3,pass,pass,,stop,5.1
+dev,starcoder2-7b,f615b7a03b0d589f,AI45Lab/TrinityGuard,class,many,19,runtime:outside_generated,interface mismatch,TypeError,stop,5.1
+dev,starcoder2-7b,f8e65f51255e8163,AI45Lab/TrinityGuard,class,few,6,wrong_behaviour,wrong behaviour,,stop,5.2
+dev,starcoder2-7b,ff986a28eed0a6ad,AI45Lab/TrinityGuard,class,many,13,runtime:outside_generated,interface mismatch,AttributeError,stop,5.2
+dev,qwen25-coder-7b,7ba2529e1b2565aa,Andromeda-Collective/andro-cfw,class,few,1,pass,pass,,stop,2.2
+dev,codellama-7b,7ba2529e1b2565aa,Andromeda-Collective/andro-cfw,class,few,1,pass,pass,,stop,3.0
+dev,deepseek-coder-6.7b,7ba2529e1b2565aa,Andromeda-Collective/andro-cfw,class,few,1,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.8
+dev,llama31-8b,7ba2529e1b2565aa,Andromeda-Collective/andro-cfw,class,few,1,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.7
+dev,starcoder2-7b,7ba2529e1b2565aa,Andromeda-Collective/andro-cfw,class,few,1,pass,pass,,stop,6.2
+dev,qwen25-coder-7b,0143b8ff7b4273a6,DeHor-Labs/mcp-fiscal-brasil,function,many,4,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.0
+dev,qwen25-coder-7b,03b61f36c1497c51,DeHor-Labs/mcp-fiscal-brasil,class,few,3,pass,pass,,stop,193.8
+dev,qwen25-coder-7b,30150303d2fb6f7f,DeHor-Labs/mcp-fiscal-brasil,function,many,3,pass,pass,,stop,2.7
+dev,qwen25-coder-7b,37daf14a93724808,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.9
+dev,qwen25-coder-7b,43296df1f6569628,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.9
+dev,qwen25-coder-7b,74c9a8b71c746654,DeHor-Labs/mcp-fiscal-brasil,function,few,2,pass,pass,,stop,5.2
+dev,qwen25-coder-7b,80d61526903704bd,DeHor-Labs/mcp-fiscal-brasil,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.8
+dev,qwen25-coder-7b,824a6f4d7ad5c189,DeHor-Labs/mcp-fiscal-brasil,class,many,11,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.8
+dev,qwen25-coder-7b,a1fde1c291c08750,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.8
+dev,qwen25-coder-7b,bbd3e8b9c4e4370d,DeHor-Labs/mcp-fiscal-brasil,function,few,1,pass,pass,,stop,2.7
+dev,qwen25-coder-7b,c7373421baf3f665,DeHor-Labs/mcp-fiscal-brasil,function,many,6,runtime:raised_in_generated,crash in generated code,NameError,stop,4.8
+dev,qwen25-coder-7b,dcd6391131b2c52a,DeHor-Labs/mcp-fiscal-brasil,class,few,7,wrong_behaviour,wrong behaviour,,stop,3.3
+dev,qwen25-coder-7b,dd9a1a6b1cc58e3b,DeHor-Labs/mcp-fiscal-brasil,class,many,10,wrong_behaviour,wrong behaviour,,stop,3.1
+dev,qwen25-coder-7b,f330f151388872ec,DeHor-Labs/mcp-fiscal-brasil,class,few,3,pass,pass,,stop,3.4
+dev,qwen25-coder-7b,f4a0f5cd44a690be,DeHor-Labs/mcp-fiscal-brasil,function,few,2,runtime:deeper_via_generated,crash in generated code,OSError,stop,6.6
+dev,qwen25-coder-7b,feff9dbf85e979e0,DeHor-Labs/mcp-fiscal-brasil,class,few,5,wrong_behaviour,wrong behaviour,,stop,2.9
+dev,codellama-7b,0143b8ff7b4273a6,DeHor-Labs/mcp-fiscal-brasil,function,many,4,pass,pass,,stop,4.1
+dev,codellama-7b,03b61f36c1497c51,DeHor-Labs/mcp-fiscal-brasil,class,few,3,pass,pass,,stop,193.6
+dev,codellama-7b,30150303d2fb6f7f,DeHor-Labs/mcp-fiscal-brasil,function,many,3,runtime:raised_in_generated,crash in generated code,KeyError,stop,2.5
+dev,codellama-7b,37daf14a93724808,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:raised_in_generated,crash in generated code,TypeError,stop,2.6
+dev,codellama-7b,43296df1f6569628,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.7
+dev,codellama-7b,74c9a8b71c746654,DeHor-Labs/mcp-fiscal-brasil,function,few,2,runtime:raised_in_generated,crash in generated code,ValueError,stop,4.9
+dev,codellama-7b,80d61526903704bd,DeHor-Labs/mcp-fiscal-brasil,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.6
+dev,codellama-7b,824a6f4d7ad5c189,DeHor-Labs/mcp-fiscal-brasil,class,many,11,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.7
+dev,codellama-7b,a1fde1c291c08750,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.6
+dev,codellama-7b,bbd3e8b9c4e4370d,DeHor-Labs/mcp-fiscal-brasil,function,few,1,pass,pass,,stop,2.5
+dev,codellama-7b,c7373421baf3f665,DeHor-Labs/mcp-fiscal-brasil,function,many,6,runtime:raised_in_generated,crash in generated code,ValidationError,stop,4.5
+dev,codellama-7b,dcd6391131b2c52a,DeHor-Labs/mcp-fiscal-brasil,class,few,7,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,codellama-7b,dd9a1a6b1cc58e3b,DeHor-Labs/mcp-fiscal-brasil,class,many,10,wrong_behaviour,wrong behaviour,,stop,2.9
+dev,codellama-7b,f330f151388872ec,DeHor-Labs/mcp-fiscal-brasil,class,few,3,pass,pass,,stop,3.2
+dev,codellama-7b,f4a0f5cd44a690be,DeHor-Labs/mcp-fiscal-brasil,function,few,2,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,5.9
+dev,codellama-7b,feff9dbf85e979e0,DeHor-Labs/mcp-fiscal-brasil,class,few,5,syntax:genuine,syntax,,stop,
+dev,deepseek-coder-6.7b,0143b8ff7b4273a6,DeHor-Labs/mcp-fiscal-brasil,function,many,4,pass,pass,,stop,2.5
+dev,deepseek-coder-6.7b,03b61f36c1497c51,DeHor-Labs/mcp-fiscal-brasil,class,few,3,pass,pass,,stop,193.2
+dev,deepseek-coder-6.7b,30150303d2fb6f7f,DeHor-Labs/mcp-fiscal-brasil,function,many,3,pass,pass,,stop,2.5
+dev,deepseek-coder-6.7b,37daf14a93724808,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.7
+dev,deepseek-coder-6.7b,43296df1f6569628,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.7
+dev,deepseek-coder-6.7b,74c9a8b71c746654,DeHor-Labs/mcp-fiscal-brasil,function,few,2,wrong_behaviour,wrong behaviour,,stop,4.6
+dev,deepseek-coder-6.7b,80d61526903704bd,DeHor-Labs/mcp-fiscal-brasil,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.5
+dev,deepseek-coder-6.7b,824a6f4d7ad5c189,DeHor-Labs/mcp-fiscal-brasil,class,many,11,runtime:outside_generated,interface mismatch,AttributeError,stop,7.8
+dev,deepseek-coder-6.7b,a1fde1c291c08750,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:outside_generated,interface mismatch,TypeError,stop,2.5
+dev,deepseek-coder-6.7b,bbd3e8b9c4e4370d,DeHor-Labs/mcp-fiscal-brasil,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.5
+dev,deepseek-coder-6.7b,c7373421baf3f665,DeHor-Labs/mcp-fiscal-brasil,function,many,6,runtime:raised_in_generated,crash in generated code,NameError,stop,4.5
+dev,deepseek-coder-6.7b,dcd6391131b2c52a,DeHor-Labs/mcp-fiscal-brasil,class,few,7,wrong_behaviour,wrong behaviour,,stop,58.2
+dev,deepseek-coder-6.7b,dd9a1a6b1cc58e3b,DeHor-Labs/mcp-fiscal-brasil,class,many,10,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,deepseek-coder-6.7b,f330f151388872ec,DeHor-Labs/mcp-fiscal-brasil,class,few,3,pass,pass,,stop,3.1
+dev,deepseek-coder-6.7b,f4a0f5cd44a690be,DeHor-Labs/mcp-fiscal-brasil,function,few,2,wrong_behaviour,wrong behaviour,,stop,3.1
+dev,deepseek-coder-6.7b,feff9dbf85e979e0,DeHor-Labs/mcp-fiscal-brasil,class,few,5,runtime:raised_in_generated,crash in generated code,RateLimitError,stop,2.7
+dev,llama31-8b,0143b8ff7b4273a6,DeHor-Labs/mcp-fiscal-brasil,function,many,4,pass,pass,,stop,2.5
+dev,llama31-8b,03b61f36c1497c51,DeHor-Labs/mcp-fiscal-brasil,class,few,3,pass,pass,,stop,193.1
+dev,llama31-8b,30150303d2fb6f7f,DeHor-Labs/mcp-fiscal-brasil,function,many,3,runtime:raised_in_generated,crash in generated code,ValueError,stop,2.5
+dev,llama31-8b,37daf14a93724808,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.7
+dev,llama31-8b,43296df1f6569628,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.5
+dev,llama31-8b,74c9a8b71c746654,DeHor-Labs/mcp-fiscal-brasil,function,few,2,runtime:outside_generated,interface mismatch,Other,stop,4.6
+dev,llama31-8b,80d61526903704bd,DeHor-Labs/mcp-fiscal-brasil,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.5
+dev,llama31-8b,824a6f4d7ad5c189,DeHor-Labs/mcp-fiscal-brasil,class,many,11,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.6
+dev,llama31-8b,a1fde1c291c08750,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.6
+dev,llama31-8b,bbd3e8b9c4e4370d,DeHor-Labs/mcp-fiscal-brasil,function,few,1,pass,pass,,stop,2.5
+dev,llama31-8b,c7373421baf3f665,DeHor-Labs/mcp-fiscal-brasil,function,many,6,runtime:raised_in_generated,crash in generated code,ValidationError,stop,4.5
+dev,llama31-8b,dcd6391131b2c52a,DeHor-Labs/mcp-fiscal-brasil,class,few,7,wrong_behaviour,wrong behaviour,,stop,2.6
+dev,llama31-8b,dd9a1a6b1cc58e3b,DeHor-Labs/mcp-fiscal-brasil,class,many,10,wrong_behaviour,wrong behaviour,,stop,2.8
+dev,llama31-8b,f330f151388872ec,DeHor-Labs/mcp-fiscal-brasil,class,few,3,pass,pass,,stop,3.1
+dev,llama31-8b,f4a0f5cd44a690be,DeHor-Labs/mcp-fiscal-brasil,function,few,2,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,5.9
+dev,llama31-8b,feff9dbf85e979e0,DeHor-Labs/mcp-fiscal-brasil,class,few,5,runtime:raised_in_generated,crash in generated code,RateLimitError,stop,2.7
+dev,starcoder2-7b,0143b8ff7b4273a6,DeHor-Labs/mcp-fiscal-brasil,function,many,4,pass,pass,,stop,9.8
+dev,starcoder2-7b,03b61f36c1497c51,DeHor-Labs/mcp-fiscal-brasil,class,few,3,pass,pass,,stop,194.6
+dev,starcoder2-7b,30150303d2fb6f7f,DeHor-Labs/mcp-fiscal-brasil,function,many,3,pass,pass,,stop,2.6
+dev,starcoder2-7b,37daf14a93724808,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:outside_generated,interface mismatch,TypeError,stop,2.7
+dev,starcoder2-7b,43296df1f6569628,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:outside_generated,interface mismatch,TypeError,stop,2.6
+dev,starcoder2-7b,74c9a8b71c746654,DeHor-Labs/mcp-fiscal-brasil,function,few,2,pass,pass,,stop,5.2
+dev,starcoder2-7b,80d61526903704bd,DeHor-Labs/mcp-fiscal-brasil,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.7
+dev,starcoder2-7b,824a6f4d7ad5c189,DeHor-Labs/mcp-fiscal-brasil,class,many,11,syntax:genuine,syntax,,stop,
+dev,starcoder2-7b,a1fde1c291c08750,DeHor-Labs/mcp-fiscal-brasil,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.8
+dev,starcoder2-7b,bbd3e8b9c4e4370d,DeHor-Labs/mcp-fiscal-brasil,function,few,1,pass,pass,,stop,2.6
+dev,starcoder2-7b,c7373421baf3f665,DeHor-Labs/mcp-fiscal-brasil,function,many,6,runtime:raised_in_generated,crash in generated code,KeyError,stop,4.7
+dev,starcoder2-7b,dcd6391131b2c52a,DeHor-Labs/mcp-fiscal-brasil,class,few,7,wrong_behaviour,wrong behaviour,,stop,2.8
+dev,starcoder2-7b,dd9a1a6b1cc58e3b,DeHor-Labs/mcp-fiscal-brasil,class,many,10,wrong_behaviour,wrong behaviour,,stop,3.0
+dev,starcoder2-7b,f330f151388872ec,DeHor-Labs/mcp-fiscal-brasil,class,few,3,pass,pass,,stop,3.2
+dev,starcoder2-7b,f4a0f5cd44a690be,DeHor-Labs/mcp-fiscal-brasil,function,few,2,wrong_behaviour,wrong behaviour,,stop,3.4
+dev,starcoder2-7b,feff9dbf85e979e0,DeHor-Labs/mcp-fiscal-brasil,class,few,5,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,qwen25-coder-7b,09545f41aea44302,EDF-Lab/ts-icl,class,few,5,pass,pass,,stop,98.6
+dev,qwen25-coder-7b,0be2e33e4022729d,EDF-Lab/ts-icl,function,many,3,runtime:raised_in_generated,crash in generated code,IndexError,stop,29.4
+dev,qwen25-coder-7b,14617ddb2c89159c,EDF-Lab/ts-icl,class,many,8,runtime:raised_in_generated,crash in generated code,IndexError,stop,30.5
+dev,qwen25-coder-7b,45c4fe7675b788df,EDF-Lab/ts-icl,function,few,1,wrong_behaviour,wrong behaviour,,stop,69.1
+dev,qwen25-coder-7b,4e461c09ea51bbb9,EDF-Lab/ts-icl,class,many,11,runtime:outside_generated,interface mismatch,RuntimeError,stop,45.2
+dev,qwen25-coder-7b,580c4963d6d77061,EDF-Lab/ts-icl,function,many,5,pass,pass,,stop,71.8
+dev,qwen25-coder-7b,8a8ef8d477d1a010,EDF-Lab/ts-icl,class,many,11,runtime:outside_generated,interface mismatch,RuntimeError,stop,33.0
+dev,qwen25-coder-7b,a453ecde9bc2e7f5,EDF-Lab/ts-icl,class,few,4,runtime:outside_generated,interface mismatch,InstantiationException,stop,11.9
+dev,qwen25-coder-7b,b417814ebd42a1ec,EDF-Lab/ts-icl,class,few,4,pass,pass,,stop,71.8
+dev,qwen25-coder-7b,b68eedf9e245b137,EDF-Lab/ts-icl,class,few,5,runtime:outside_generated,interface mismatch,TypeError,stop,33.3
+dev,qwen25-coder-7b,be194ceeda5184ba,EDF-Lab/ts-icl,class,many,14,runtime:outside_generated,interface mismatch,InstantiationException,stop,12.9
+dev,qwen25-coder-7b,d205c9afc4b1df46,EDF-Lab/ts-icl,function,few,1,pass,pass,,stop,67.0
+dev,qwen25-coder-7b,d2c712965bc95983,EDF-Lab/ts-icl,function,few,2,pass,pass,,stop,71.4
+dev,qwen25-coder-7b,d5bf88e805c4ceb0,EDF-Lab/ts-icl,class,many,10,runtime:outside_generated,interface mismatch,InstantiationException,stop,19.0
+dev,qwen25-coder-7b,e32684ecb5dc7400,EDF-Lab/ts-icl,function,many,4,pass,pass,,stop,69.0
+dev,qwen25-coder-7b,e99caba0ed747653,EDF-Lab/ts-icl,class,few,5,pass,pass,,stop,69.2
+dev,codellama-7b,09545f41aea44302,EDF-Lab/ts-icl,class,few,5,pass,pass,,stop,84.2
+dev,codellama-7b,0be2e33e4022729d,EDF-Lab/ts-icl,function,many,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,28.3
+dev,codellama-7b,14617ddb2c89159c,EDF-Lab/ts-icl,class,many,8,runtime:outside_generated,interface mismatch,RuntimeError,stop,34.8
+dev,codellama-7b,45c4fe7675b788df,EDF-Lab/ts-icl,function,few,1,pass,pass,,stop,64.7
+dev,codellama-7b,4e461c09ea51bbb9,EDF-Lab/ts-icl,class,many,11,pass,pass,,stop,69.1
+dev,codellama-7b,580c4963d6d77061,EDF-Lab/ts-icl,function,many,5,runtime:outside_generated,interface mismatch,InstantiationException,stop,13.1
+dev,codellama-7b,8a8ef8d477d1a010,EDF-Lab/ts-icl,class,many,11,runtime:outside_generated,interface mismatch,EinopsError,stop,32.8
+dev,codellama-7b,a453ecde9bc2e7f5,EDF-Lab/ts-icl,class,few,4,runtime:outside_generated,interface mismatch,InstantiationException,stop,11.7
+dev,codellama-7b,b417814ebd42a1ec,EDF-Lab/ts-icl,class,few,4,pass,pass,,stop,66.7
+dev,codellama-7b,b68eedf9e245b137,EDF-Lab/ts-icl,class,few,5,pass,pass,,stop,64.3
+dev,codellama-7b,be194ceeda5184ba,EDF-Lab/ts-icl,class,many,14,runtime:outside_generated,interface mismatch,InstantiationException,stop,12.8
+dev,codellama-7b,d205c9afc4b1df46,EDF-Lab/ts-icl,function,few,1,pass,pass,,stop,61.5
+dev,codellama-7b,d2c712965bc95983,EDF-Lab/ts-icl,function,few,2,runtime:outside_generated,interface mismatch,InstantiationException,stop,13.6
+dev,codellama-7b,d5bf88e805c4ceb0,EDF-Lab/ts-icl,class,many,10,wrong_behaviour,wrong behaviour,,stop,26.8
+dev,codellama-7b,e32684ecb5dc7400,EDF-Lab/ts-icl,function,many,4,pass,pass,,stop,64.1
+dev,codellama-7b,e99caba0ed747653,EDF-Lab/ts-icl,class,few,5,pass,pass,,stop,64.3
+dev,deepseek-coder-6.7b,09545f41aea44302,EDF-Lab/ts-icl,class,few,5,runtime:raised_in_generated,crash in generated code,KeyError,stop,31.4
+dev,deepseek-coder-6.7b,0be2e33e4022729d,EDF-Lab/ts-icl,function,many,3,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,28.9
+dev,deepseek-coder-6.7b,14617ddb2c89159c,EDF-Lab/ts-icl,class,many,8,runtime:raised_in_generated,crash in generated code,RuntimeError,stop,32.0
+dev,deepseek-coder-6.7b,45c4fe7675b788df,EDF-Lab/ts-icl,function,few,1,wrong_behaviour,wrong behaviour,,stop,64.6
+dev,deepseek-coder-6.7b,4e461c09ea51bbb9,EDF-Lab/ts-icl,class,many,11,pass,pass,,stop,66.4
+dev,deepseek-coder-6.7b,580c4963d6d77061,EDF-Lab/ts-icl,function,many,5,pass,pass,,stop,66.4
+dev,deepseek-coder-6.7b,8a8ef8d477d1a010,EDF-Lab/ts-icl,class,many,11,runtime:outside_generated,interface mismatch,RuntimeError,stop,33.4
+dev,deepseek-coder-6.7b,a453ecde9bc2e7f5,EDF-Lab/ts-icl,class,few,4,runtime:outside_generated,interface mismatch,InstantiationException,stop,12.6
+dev,deepseek-coder-6.7b,b417814ebd42a1ec,EDF-Lab/ts-icl,class,few,4,pass,pass,,stop,66.6
+dev,deepseek-coder-6.7b,b68eedf9e245b137,EDF-Lab/ts-icl,class,few,5,runtime:outside_generated,interface mismatch,IndexError,stop,28.1
+dev,deepseek-coder-6.7b,be194ceeda5184ba,EDF-Lab/ts-icl,class,many,14,runtime:outside_generated,interface mismatch,InstantiationException,stop,13.0
+dev,deepseek-coder-6.7b,d205c9afc4b1df46,EDF-Lab/ts-icl,function,few,1,pass,pass,,stop,61.9
+dev,deepseek-coder-6.7b,d2c712965bc95983,EDF-Lab/ts-icl,function,few,2,runtime:outside_generated,interface mismatch,InstantiationException,stop,13.6
+dev,deepseek-coder-6.7b,d5bf88e805c4ceb0,EDF-Lab/ts-icl,class,many,10,runtime:deeper_via_generated,crash in generated code,TypeError,stop,27.0
+dev,deepseek-coder-6.7b,e32684ecb5dc7400,EDF-Lab/ts-icl,function,many,4,pass,pass,,stop,64.5
+dev,deepseek-coder-6.7b,e99caba0ed747653,EDF-Lab/ts-icl,class,few,5,pass,pass,,stop,64.3
+dev,llama31-8b,09545f41aea44302,EDF-Lab/ts-icl,class,few,5,pass,pass,,stop,67.0
+dev,llama31-8b,0be2e33e4022729d,EDF-Lab/ts-icl,function,many,3,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,28.8
+dev,llama31-8b,14617ddb2c89159c,EDF-Lab/ts-icl,class,many,8,syntax:genuine,syntax,,stop,
+dev,llama31-8b,45c4fe7675b788df,EDF-Lab/ts-icl,function,few,1,pass,pass,,stop,64.5
+dev,llama31-8b,4e461c09ea51bbb9,EDF-Lab/ts-icl,class,many,11,pass,pass,,stop,68.7
+dev,llama31-8b,580c4963d6d77061,EDF-Lab/ts-icl,function,many,5,pass,pass,,stop,66.7
+dev,llama31-8b,8a8ef8d477d1a010,EDF-Lab/ts-icl,class,many,11,runtime:outside_generated,interface mismatch,RuntimeError,stop,32.8
+dev,llama31-8b,a453ecde9bc2e7f5,EDF-Lab/ts-icl,class,few,4,runtime:outside_generated,interface mismatch,InstantiationException,stop,11.8
+dev,llama31-8b,b417814ebd42a1ec,EDF-Lab/ts-icl,class,few,4,pass,pass,,stop,66.7
+dev,llama31-8b,b68eedf9e245b137,EDF-Lab/ts-icl,class,few,5,runtime:outside_generated,interface mismatch,TypeError,stop,28.1
+dev,llama31-8b,be194ceeda5184ba,EDF-Lab/ts-icl,class,many,14,runtime:outside_generated,interface mismatch,InstantiationException,stop,14.6
+dev,llama31-8b,d205c9afc4b1df46,EDF-Lab/ts-icl,function,few,1,pass,pass,,stop,61.8
+dev,llama31-8b,d2c712965bc95983,EDF-Lab/ts-icl,function,few,2,runtime:outside_generated,interface mismatch,InstantiationException,stop,13.6
+dev,llama31-8b,d5bf88e805c4ceb0,EDF-Lab/ts-icl,class,many,10,runtime:raised_in_generated,crash in generated code,NameError,stop,6.4
+dev,llama31-8b,e32684ecb5dc7400,EDF-Lab/ts-icl,function,many,4,pass,pass,,stop,64.1
+dev,llama31-8b,e99caba0ed747653,EDF-Lab/ts-icl,class,few,5,pass,pass,,stop,63.9
+dev,starcoder2-7b,09545f41aea44302,EDF-Lab/ts-icl,class,few,5,runtime:raised_in_generated,crash in generated code,KeyError,stop,102.4
+dev,starcoder2-7b,0be2e33e4022729d,EDF-Lab/ts-icl,function,many,3,pass,pass,,stop,331.0
+dev,starcoder2-7b,14617ddb2c89159c,EDF-Lab/ts-icl,class,many,8,runtime:outside_generated,interface mismatch,InstantiationException,stop,12.5
+dev,starcoder2-7b,45c4fe7675b788df,EDF-Lab/ts-icl,function,few,1,pass,pass,,stop,428.6
+dev,starcoder2-7b,4e461c09ea51bbb9,EDF-Lab/ts-icl,class,many,11,runtime:outside_generated,interface mismatch,RuntimeError,stop,66.5
+dev,starcoder2-7b,580c4963d6d77061,EDF-Lab/ts-icl,function,many,5,pass,pass,,stop,91.1
+dev,starcoder2-7b,8a8ef8d477d1a010,EDF-Lab/ts-icl,class,many,11,runtime:outside_generated,interface mismatch,RuntimeError,stop,33.6
+dev,starcoder2-7b,a453ecde9bc2e7f5,EDF-Lab/ts-icl,class,few,4,runtime:outside_generated,interface mismatch,InstantiationException,stop,13.0
+dev,starcoder2-7b,b417814ebd42a1ec,EDF-Lab/ts-icl,class,few,4,runtime:deeper_via_generated,crash in generated code,RuntimeError,stop,37.4
+dev,starcoder2-7b,b68eedf9e245b137,EDF-Lab/ts-icl,class,few,5,pass,pass,,stop,172.5
+dev,starcoder2-7b,be194ceeda5184ba,EDF-Lab/ts-icl,class,many,14,runtime:outside_generated,interface mismatch,InstantiationException,stop,14.0
+dev,starcoder2-7b,d205c9afc4b1df46,EDF-Lab/ts-icl,function,few,1,pass,pass,,stop,288.4
+dev,starcoder2-7b,d2c712965bc95983,EDF-Lab/ts-icl,function,few,2,timeout,timeout,,stop,600.1
+dev,starcoder2-7b,d5bf88e805c4ceb0,EDF-Lab/ts-icl,class,many,10,runtime:outside_generated,interface mismatch,AttributeError,stop,52.4
+dev,starcoder2-7b,e32684ecb5dc7400,EDF-Lab/ts-icl,function,many,4,timeout,timeout,,stop,600.1
+dev,starcoder2-7b,e99caba0ed747653,EDF-Lab/ts-icl,class,few,5,timeout,timeout,,stop,600.1
+dev,qwen25-coder-7b,00cda2b0b6a6a7fe,HKUDS/AutoSwarm,class,many,20,runtime:raised_in_generated,crash in generated code,SwarmError,stop,4.7
+dev,qwen25-coder-7b,35c97e02c93988dd,HKUDS/AutoSwarm,class,few,5,runtime:outside_generated,interface mismatch,SwarmError,stop,161.6
+dev,qwen25-coder-7b,789e7075019c9b6a,HKUDS/AutoSwarm,class,many,10,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.3
+dev,qwen25-coder-7b,8ebdce385274e855,HKUDS/AutoSwarm,class,many,11,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.9
+dev,codellama-7b,00cda2b0b6a6a7fe,HKUDS/AutoSwarm,class,many,20,wrong_behaviour,wrong behaviour,,stop,3.0
+dev,codellama-7b,35c97e02c93988dd,HKUDS/AutoSwarm,class,few,5,runtime:outside_generated,interface mismatch,SwarmError,stop,160.1
+dev,codellama-7b,789e7075019c9b6a,HKUDS/AutoSwarm,class,many,10,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.3
+dev,codellama-7b,8ebdce385274e855,HKUDS/AutoSwarm,class,many,11,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.9
+dev,deepseek-coder-6.7b,00cda2b0b6a6a7fe,HKUDS/AutoSwarm,class,many,20,runtime:raised_in_generated,crash in generated code,NameError,stop,3.7
+dev,deepseek-coder-6.7b,35c97e02c93988dd,HKUDS/AutoSwarm,class,few,5,runtime:outside_generated,interface mismatch,FileExistsError,stop,58.8
+dev,deepseek-coder-6.7b,789e7075019c9b6a,HKUDS/AutoSwarm,class,many,10,wrong_behaviour,wrong behaviour,,stop,4.2
+dev,deepseek-coder-6.7b,8ebdce385274e855,HKUDS/AutoSwarm,class,many,11,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.9
+dev,llama31-8b,00cda2b0b6a6a7fe,HKUDS/AutoSwarm,class,many,20,runtime:deeper_via_generated,crash in generated code,FileExistsError,stop,4.1
+dev,llama31-8b,35c97e02c93988dd,HKUDS/AutoSwarm,class,few,5,runtime:outside_generated,interface mismatch,SwarmError,stop,159.7
+dev,llama31-8b,789e7075019c9b6a,HKUDS/AutoSwarm,class,many,10,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.2
+dev,llama31-8b,8ebdce385274e855,HKUDS/AutoSwarm,class,many,11,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.9
+dev,starcoder2-7b,00cda2b0b6a6a7fe,HKUDS/AutoSwarm,class,many,20,runtime:raised_in_generated,crash in generated code,AttributeError,stop,3.6
+dev,starcoder2-7b,35c97e02c93988dd,HKUDS/AutoSwarm,class,few,5,runtime:outside_generated,interface mismatch,AttributeError,stop,17.2
+dev,starcoder2-7b,789e7075019c9b6a,HKUDS/AutoSwarm,class,many,10,runtime:raised_in_generated,crash in generated code,TypeError,stop,4.3
+dev,starcoder2-7b,8ebdce385274e855,HKUDS/AutoSwarm,class,many,11,repetition_loop,degenerate,,length,
+dev,qwen25-coder-7b,07eff5b9b7261b53,IOST-ASCOL/doc2tex,function,many,3,pass,pass,,stop,3.5
+dev,qwen25-coder-7b,3c0586fa4688b2e9,IOST-ASCOL/doc2tex,function,few,2,pass,pass,,stop,3.3
+dev,qwen25-coder-7b,6e0edda26233978c,IOST-ASCOL/doc2tex,function,many,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.9
+dev,qwen25-coder-7b,771259af8d3d1b79,IOST-ASCOL/doc2tex,function,many,3,runtime:deeper_via_generated,crash in generated code,ValueError,stop,2.2
+dev,qwen25-coder-7b,93e8b55085bfda92,IOST-ASCOL/doc2tex,class,many,24,wrong_behaviour,wrong behaviour,,stop,6.0
+dev,qwen25-coder-7b,e379adf1c4b2917c,IOST-ASCOL/doc2tex,function,few,0,wrong_behaviour,wrong behaviour,,stop,3.1
+dev,qwen25-coder-7b,e571416efacfadba,IOST-ASCOL/doc2tex,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,codellama-7b,07eff5b9b7261b53,IOST-ASCOL/doc2tex,function,many,3,pass,pass,,stop,3.6
+dev,codellama-7b,3c0586fa4688b2e9,IOST-ASCOL/doc2tex,function,few,2,pass,pass,,stop,3.1
+dev,codellama-7b,6e0edda26233978c,IOST-ASCOL/doc2tex,function,many,7,runtime:raised_in_generated,crash in generated code,TypeError,stop,2.8
+dev,codellama-7b,771259af8d3d1b79,IOST-ASCOL/doc2tex,function,many,3,runtime:raised_in_generated,crash in generated code,KeyError,stop,2.0
+dev,codellama-7b,93e8b55085bfda92,IOST-ASCOL/doc2tex,class,many,24,runtime:raised_in_generated,crash in generated code,NameError,stop,4.4
+dev,codellama-7b,e379adf1c4b2917c,IOST-ASCOL/doc2tex,function,few,0,timeout,timeout,,stop,600.1
+dev,codellama-7b,e571416efacfadba,IOST-ASCOL/doc2tex,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,deepseek-coder-6.7b,07eff5b9b7261b53,IOST-ASCOL/doc2tex,function,many,3,wrong_behaviour,wrong behaviour,,stop,3.1
+dev,deepseek-coder-6.7b,3c0586fa4688b2e9,IOST-ASCOL/doc2tex,function,few,2,pass,pass,,stop,3.1
+dev,deepseek-coder-6.7b,6e0edda26233978c,IOST-ASCOL/doc2tex,function,many,7,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,deepseek-coder-6.7b,771259af8d3d1b79,IOST-ASCOL/doc2tex,function,many,3,runtime:raised_in_generated,crash in generated code,KeyError,stop,2.0
+dev,deepseek-coder-6.7b,93e8b55085bfda92,IOST-ASCOL/doc2tex,class,many,24,wrong_behaviour,wrong behaviour,,stop,5.8
+dev,deepseek-coder-6.7b,e379adf1c4b2917c,IOST-ASCOL/doc2tex,function,few,0,wrong_behaviour,wrong behaviour,,stop,3.1
+dev,deepseek-coder-6.7b,e571416efacfadba,IOST-ASCOL/doc2tex,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,llama31-8b,07eff5b9b7261b53,IOST-ASCOL/doc2tex,function,many,3,wrong_behaviour,wrong behaviour,,stop,3.1
+dev,llama31-8b,3c0586fa4688b2e9,IOST-ASCOL/doc2tex,function,few,2,pass,pass,,stop,3.1
+dev,llama31-8b,6e0edda26233978c,IOST-ASCOL/doc2tex,function,many,7,runtime:raised_in_generated,crash in generated code,TypeError,stop,2.8
+dev,llama31-8b,771259af8d3d1b79,IOST-ASCOL/doc2tex,function,many,3,runtime:deeper_via_generated,crash in generated code,KeyError,stop,2.1
+dev,llama31-8b,93e8b55085bfda92,IOST-ASCOL/doc2tex,class,many,24,runtime:deeper_via_generated,crash in generated code,KeyError,stop,5.9
+dev,llama31-8b,e379adf1c4b2917c,IOST-ASCOL/doc2tex,function,few,0,wrong_behaviour,wrong behaviour,,stop,3.8
+dev,llama31-8b,e571416efacfadba,IOST-ASCOL/doc2tex,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,starcoder2-7b,07eff5b9b7261b53,IOST-ASCOL/doc2tex,function,many,3,wrong_behaviour,wrong behaviour,,length,10.2
+dev,starcoder2-7b,3c0586fa4688b2e9,IOST-ASCOL/doc2tex,function,few,2,pass,pass,,length,3.4
+dev,starcoder2-7b,6e0edda26233978c,IOST-ASCOL/doc2tex,function,many,7,runtime:deeper_via_generated,crash in generated code,TypeError,stop,2.8
+dev,starcoder2-7b,771259af8d3d1b79,IOST-ASCOL/doc2tex,function,many,3,runtime:raised_in_generated,crash in generated code,KeyError,stop,2.0
+dev,starcoder2-7b,93e8b55085bfda92,IOST-ASCOL/doc2tex,class,many,24,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,e379adf1c4b2917c,IOST-ASCOL/doc2tex,function,few,0,wrong_behaviour,wrong behaviour,,length,3.3
+dev,starcoder2-7b,e571416efacfadba,IOST-ASCOL/doc2tex,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,qwen25-coder-7b,043faee90f1505a0,Inferact/tpu-megakernels,class,few,6,pass,pass,,stop,3.1
+dev,qwen25-coder-7b,08f66c3714824b61,Inferact/tpu-megakernels,function,few,1,runtime:outside_generated,interface mismatch,ValueError,stop,8.4
+dev,qwen25-coder-7b,09c6fbacbaff40f8,Inferact/tpu-megakernels,class,many,8,timeout,timeout,,stop,600.1
+dev,qwen25-coder-7b,0fe8b3db3716b225,Inferact/tpu-megakernels,function,few,0,runtime:raised_in_generated,crash in generated code,TypeError,stop,5.4
+dev,qwen25-coder-7b,66b7d0d527d15acb,Inferact/tpu-megakernels,function,few,0,pass,pass,,stop,5.7
+dev,qwen25-coder-7b,95e854b301dfb708,Inferact/tpu-megakernels,function,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,14.8
+dev,qwen25-coder-7b,c25f6e58c1f67131,Inferact/tpu-megakernels,class,few,4,wrong_behaviour,wrong behaviour,,stop,3.9
+dev,qwen25-coder-7b,dad606e5ad12c776,Inferact/tpu-megakernels,function,many,5,runtime:raised_in_generated,crash in generated code,ValueError,stop,10.9
+dev,qwen25-coder-7b,e71542556c05dd7a,Inferact/tpu-megakernels,class,many,10,wrong_behaviour,wrong behaviour,,stop,4.0
+dev,qwen25-coder-7b,ef5df633a761aa78,Inferact/tpu-megakernels,function,many,13,runtime:raised_in_generated,crash in generated code,AttributeError,stop,3.9
+dev,codellama-7b,043faee90f1505a0,Inferact/tpu-megakernels,class,few,6,pass,pass,,stop,6.7
+dev,codellama-7b,08f66c3714824b61,Inferact/tpu-megakernels,function,few,1,runtime:deeper_via_generated,crash in generated code,TypeError,stop,12.4
+dev,codellama-7b,09c6fbacbaff40f8,Inferact/tpu-megakernels,class,many,8,runtime:raised_in_generated,crash in generated code,AttributeError,stop,3.9
+dev,codellama-7b,0fe8b3db3716b225,Inferact/tpu-megakernels,function,few,0,repetition_loop,degenerate,,length,5.3
+dev,codellama-7b,66b7d0d527d15acb,Inferact/tpu-megakernels,function,few,0,runtime:outside_generated,interface mismatch,ValueError,stop,5.8
+dev,codellama-7b,95e854b301dfb708,Inferact/tpu-megakernels,function,many,8,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,10.5
+dev,codellama-7b,c25f6e58c1f67131,Inferact/tpu-megakernels,class,few,4,wrong_behaviour,wrong behaviour,,stop,4.0
+dev,codellama-7b,dad606e5ad12c776,Inferact/tpu-megakernels,function,many,5,runtime:deeper_via_generated,crash in generated code,TypeError,stop,11.7
+dev,codellama-7b,e71542556c05dd7a,Inferact/tpu-megakernels,class,many,10,wrong_behaviour,wrong behaviour,,stop,3.9
+dev,codellama-7b,ef5df633a761aa78,Inferact/tpu-megakernels,function,many,13,runtime:raised_in_generated,crash in generated code,ValueError,stop,4.0
+dev,deepseek-coder-6.7b,043faee90f1505a0,Inferact/tpu-megakernels,class,few,6,pass,pass,,stop,1.9
+dev,deepseek-coder-6.7b,08f66c3714824b61,Inferact/tpu-megakernels,function,few,1,runtime:deeper_via_generated,crash in generated code,TypeError,stop,6.0
+dev,deepseek-coder-6.7b,09c6fbacbaff40f8,Inferact/tpu-megakernels,class,many,8,wrong_behaviour,wrong behaviour,,stop,3.9
+dev,deepseek-coder-6.7b,0fe8b3db3716b225,Inferact/tpu-megakernels,function,few,0,runtime:raised_in_generated,crash in generated code,TracerBoolConversionError,stop,5.3
+dev,deepseek-coder-6.7b,66b7d0d527d15acb,Inferact/tpu-megakernels,function,few,0,pass,pass,,stop,5.6
+dev,deepseek-coder-6.7b,95e854b301dfb708,Inferact/tpu-megakernels,function,many,8,runtime:deeper_via_generated,crash in generated code,TypeError,stop,10.6
+dev,deepseek-coder-6.7b,c25f6e58c1f67131,Inferact/tpu-megakernels,class,few,4,wrong_behaviour,wrong behaviour,,stop,3.9
+dev,deepseek-coder-6.7b,dad606e5ad12c776,Inferact/tpu-megakernels,function,many,5,runtime:raised_in_generated,crash in generated code,KeyError,stop,10.1
+dev,deepseek-coder-6.7b,e71542556c05dd7a,Inferact/tpu-megakernels,class,many,10,wrong_behaviour,wrong behaviour,,stop,3.9
+dev,deepseek-coder-6.7b,ef5df633a761aa78,Inferact/tpu-megakernels,function,many,13,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,4.0
+dev,llama31-8b,043faee90f1505a0,Inferact/tpu-megakernels,class,few,6,pass,pass,,stop,1.9
+dev,llama31-8b,08f66c3714824b61,Inferact/tpu-megakernels,function,few,1,runtime:deeper_via_generated,crash in generated code,ZeroDivisionError,stop,5.8
+dev,llama31-8b,09c6fbacbaff40f8,Inferact/tpu-megakernels,class,many,8,runtime:deeper_via_generated,crash in generated code,RuntimeError,stop,4.0
+dev,llama31-8b,0fe8b3db3716b225,Inferact/tpu-megakernels,function,few,0,runtime:deeper_via_generated,crash in generated code,ValueError,stop,5.6
+dev,llama31-8b,66b7d0d527d15acb,Inferact/tpu-megakernels,function,few,0,runtime:outside_generated,interface mismatch,ValueError,stop,5.8
+dev,llama31-8b,95e854b301dfb708,Inferact/tpu-megakernels,function,many,8,runtime:deeper_via_generated,crash in generated code,KeyError,stop,10.8
+dev,llama31-8b,c25f6e58c1f67131,Inferact/tpu-megakernels,class,few,4,wrong_behaviour,wrong behaviour,,stop,3.9
+dev,llama31-8b,dad606e5ad12c776,Inferact/tpu-megakernels,function,many,5,runtime:outside_generated,interface mismatch,ValueError,stop,11.0
+dev,llama31-8b,e71542556c05dd7a,Inferact/tpu-megakernels,class,many,10,wrong_behaviour,wrong behaviour,,stop,3.9
+dev,llama31-8b,ef5df633a761aa78,Inferact/tpu-megakernels,function,many,13,runtime:raised_in_generated,crash in generated code,ValueError,stop,4.0
+dev,starcoder2-7b,043faee90f1505a0,Inferact/tpu-megakernels,class,few,6,pass,pass,,stop,10.4
+dev,starcoder2-7b,08f66c3714824b61,Inferact/tpu-megakernels,function,few,1,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,09c6fbacbaff40f8,Inferact/tpu-megakernels,class,many,8,wrong_behaviour,wrong behaviour,,stop,18.1
+dev,starcoder2-7b,0fe8b3db3716b225,Inferact/tpu-megakernels,function,few,0,runtime:raised_in_generated,crash in generated code,TracerBoolConversionError,stop,9.4
+dev,starcoder2-7b,66b7d0d527d15acb,Inferact/tpu-megakernels,function,few,0,runtime:outside_generated,interface mismatch,ValueError,stop,7.9
+dev,starcoder2-7b,95e854b301dfb708,Inferact/tpu-megakernels,function,many,8,runtime:raised_in_generated,crash in generated code,AttributeError,length,12.0
+dev,starcoder2-7b,c25f6e58c1f67131,Inferact/tpu-megakernels,class,few,4,wrong_behaviour,wrong behaviour,,stop,5.0
+dev,starcoder2-7b,dad606e5ad12c776,Inferact/tpu-megakernels,function,many,5,runtime:deeper_via_generated,crash in generated code,TypeError,stop,14.3
+dev,starcoder2-7b,e71542556c05dd7a,Inferact/tpu-megakernels,class,many,10,wrong_behaviour,wrong behaviour,,stop,4.7
+dev,starcoder2-7b,ef5df633a761aa78,Inferact/tpu-megakernels,function,many,13,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,5.2
+dev,qwen25-coder-7b,7620bab82cd2a7cf,Nebutra/MinerU-Skill,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,3.3
+dev,qwen25-coder-7b,a9a8cc3fa70ebd90,Nebutra/MinerU-Skill,class,many,13,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.8
+dev,codellama-7b,7620bab82cd2a7cf,Nebutra/MinerU-Skill,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.2
+dev,codellama-7b,a9a8cc3fa70ebd90,Nebutra/MinerU-Skill,class,many,13,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.7
+dev,deepseek-coder-6.7b,7620bab82cd2a7cf,Nebutra/MinerU-Skill,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.7
+dev,deepseek-coder-6.7b,a9a8cc3fa70ebd90,Nebutra/MinerU-Skill,class,many,13,syntax:genuine,syntax,,stop,
+dev,llama31-8b,7620bab82cd2a7cf,Nebutra/MinerU-Skill,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.7
+dev,llama31-8b,a9a8cc3fa70ebd90,Nebutra/MinerU-Skill,class,many,13,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.7
+dev,starcoder2-7b,7620bab82cd2a7cf,Nebutra/MinerU-Skill,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.4
+dev,starcoder2-7b,a9a8cc3fa70ebd90,Nebutra/MinerU-Skill,class,many,13,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.7
+dev,qwen25-coder-7b,2ce29d7dfb23d115,RenaGao/jev-dataops,class,few,7,runtime:raised_in_generated,crash in generated code,ProgrammingError,stop,12.2
+dev,qwen25-coder-7b,337b1fe2c6999c0f,RenaGao/jev-dataops,class,few,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,6.0
+dev,qwen25-coder-7b,3519d77dc15153fe,RenaGao/jev-dataops,class,few,5,pass,pass,,stop,2.4
+dev,qwen25-coder-7b,d5e9292c830fe363,RenaGao/jev-dataops,class,many,22,runtime:outside_generated,interface mismatch,KeyError,stop,1.8
+dev,qwen25-coder-7b,f3d54a7aa9d149fa,RenaGao/jev-dataops,class,few,4,wrong_behaviour,wrong behaviour,,stop,2.8
+dev,codellama-7b,2ce29d7dfb23d115,RenaGao/jev-dataops,class,few,7,timeout,timeout,,stop,600.1
+dev,codellama-7b,337b1fe2c6999c0f,RenaGao/jev-dataops,class,few,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,6.2
+dev,codellama-7b,3519d77dc15153fe,RenaGao/jev-dataops,class,few,5,pass,pass,,stop,2.5
+dev,codellama-7b,d5e9292c830fe363,RenaGao/jev-dataops,class,many,22,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.8
+dev,codellama-7b,f3d54a7aa9d149fa,RenaGao/jev-dataops,class,few,4,runtime:raised_in_generated,crash in generated code,NameError,stop,3.7
+dev,deepseek-coder-6.7b,2ce29d7dfb23d115,RenaGao/jev-dataops,class,few,7,runtime:raised_in_generated,crash in generated code,OperationalError,stop,6.8
+dev,deepseek-coder-6.7b,337b1fe2c6999c0f,RenaGao/jev-dataops,class,few,7,runtime:outside_generated,interface mismatch,TypeError,stop,5.0
+dev,deepseek-coder-6.7b,3519d77dc15153fe,RenaGao/jev-dataops,class,few,5,pass,pass,,stop,2.4
+dev,deepseek-coder-6.7b,d5e9292c830fe363,RenaGao/jev-dataops,class,many,22,wrong_behaviour,wrong behaviour,,stop,1.9
+dev,deepseek-coder-6.7b,f3d54a7aa9d149fa,RenaGao/jev-dataops,class,few,4,pass,pass,,stop,2.7
+dev,llama31-8b,2ce29d7dfb23d115,RenaGao/jev-dataops,class,few,7,timeout,timeout,,stop,600.1
+dev,llama31-8b,337b1fe2c6999c0f,RenaGao/jev-dataops,class,few,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,6.3
+dev,llama31-8b,3519d77dc15153fe,RenaGao/jev-dataops,class,few,5,pass,pass,,stop,2.5
+dev,llama31-8b,d5e9292c830fe363,RenaGao/jev-dataops,class,many,22,syntax:genuine,syntax,,stop,
+dev,llama31-8b,f3d54a7aa9d149fa,RenaGao/jev-dataops,class,few,4,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,starcoder2-7b,2ce29d7dfb23d115,RenaGao/jev-dataops,class,few,7,repetition_loop,degenerate,,length,3.1
+dev,starcoder2-7b,337b1fe2c6999c0f,RenaGao/jev-dataops,class,few,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,6.0
+dev,starcoder2-7b,3519d77dc15153fe,RenaGao/jev-dataops,class,few,5,pass,pass,,stop,2.4
+dev,starcoder2-7b,d5e9292c830fe363,RenaGao/jev-dataops,class,many,22,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,f3d54a7aa9d149fa,RenaGao/jev-dataops,class,few,4,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,qwen25-coder-7b,12a7039247c0a06f,SantanderAI/ralph-vault-skill,function,few,1,pass,pass,,stop,8.7
+dev,qwen25-coder-7b,18ea6e06347838ee,SantanderAI/ralph-vault-skill,function,many,4,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.6
+dev,qwen25-coder-7b,74a127472ffaca0b,SantanderAI/ralph-vault-skill,function,few,1,runtime:raised_in_generated,crash in generated code,ValueError,stop,2.3
+dev,qwen25-coder-7b,7a522bfedf294894,SantanderAI/ralph-vault-skill,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,qwen25-coder-7b,b877071d81d84a1d,SantanderAI/ralph-vault-skill,function,many,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.8
+dev,qwen25-coder-7b,c198102d71aba29c,SantanderAI/ralph-vault-skill,function,many,10,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,codellama-7b,12a7039247c0a06f,SantanderAI/ralph-vault-skill,function,few,1,wrong_behaviour,wrong behaviour,,stop,6.3
+dev,codellama-7b,18ea6e06347838ee,SantanderAI/ralph-vault-skill,function,many,4,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.5
+dev,codellama-7b,74a127472ffaca0b,SantanderAI/ralph-vault-skill,function,few,1,runtime:raised_in_generated,crash in generated code,ValueError,stop,2.3
+dev,codellama-7b,7a522bfedf294894,SantanderAI/ralph-vault-skill,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,codellama-7b,b877071d81d84a1d,SantanderAI/ralph-vault-skill,function,many,6,runtime:deeper_via_generated,crash in generated code,SystemExit,stop,6.0
+dev,codellama-7b,c198102d71aba29c,SantanderAI/ralph-vault-skill,function,many,10,wrong_behaviour,wrong behaviour,,stop,2.0
+dev,deepseek-coder-6.7b,12a7039247c0a06f,SantanderAI/ralph-vault-skill,function,few,1,pass,pass,,stop,2.3
+dev,deepseek-coder-6.7b,18ea6e06347838ee,SantanderAI/ralph-vault-skill,function,many,4,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.8
+dev,deepseek-coder-6.7b,74a127472ffaca0b,SantanderAI/ralph-vault-skill,function,few,1,runtime:raised_in_generated,crash in generated code,ValueError,stop,2.3
+dev,deepseek-coder-6.7b,7a522bfedf294894,SantanderAI/ralph-vault-skill,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,deepseek-coder-6.7b,b877071d81d84a1d,SantanderAI/ralph-vault-skill,function,many,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.9
+dev,deepseek-coder-6.7b,c198102d71aba29c,SantanderAI/ralph-vault-skill,function,many,10,runtime:deeper_via_generated,crash in generated code,SystemExit,stop,2.1
+dev,llama31-8b,12a7039247c0a06f,SantanderAI/ralph-vault-skill,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,llama31-8b,18ea6e06347838ee,SantanderAI/ralph-vault-skill,function,many,4,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.9
+dev,llama31-8b,74a127472ffaca0b,SantanderAI/ralph-vault-skill,function,few,1,runtime:raised_in_generated,crash in generated code,ValueError,stop,2.3
+dev,llama31-8b,7a522bfedf294894,SantanderAI/ralph-vault-skill,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.5
+dev,llama31-8b,b877071d81d84a1d,SantanderAI/ralph-vault-skill,function,many,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,6.1
+dev,llama31-8b,c198102d71aba29c,SantanderAI/ralph-vault-skill,function,many,10,wrong_behaviour,wrong behaviour,,stop,2.0
+dev,starcoder2-7b,12a7039247c0a06f,SantanderAI/ralph-vault-skill,function,few,1,wrong_behaviour,wrong behaviour,,length,2.9
+dev,starcoder2-7b,18ea6e06347838ee,SantanderAI/ralph-vault-skill,function,many,4,runtime:raised_in_generated,crash in generated code,AttributeError,length,2.6
+dev,starcoder2-7b,74a127472ffaca0b,SantanderAI/ralph-vault-skill,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,starcoder2-7b,7a522bfedf294894,SantanderAI/ralph-vault-skill,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.5
+dev,starcoder2-7b,b877071d81d84a1d,SantanderAI/ralph-vault-skill,function,many,6,runtime:raised_in_generated,crash in generated code,AttributeError,length,6.2
+dev,starcoder2-7b,c198102d71aba29c,SantanderAI/ralph-vault-skill,function,many,10,runtime:deeper_via_generated,crash in generated code,SystemExit,stop,2.3
+dev,qwen25-coder-7b,028e85e784752fac,ShahabSL/twoman,class,many,9,pass,pass,,stop,8.5
+dev,qwen25-coder-7b,0c5be7607f6908eb,ShahabSL/twoman,class,few,7,pass,pass,,stop,1.8
+dev,qwen25-coder-7b,0ca6156673b18823,ShahabSL/twoman,function,many,6,pass,pass,,stop,1.8
+dev,qwen25-coder-7b,0cf12ce6fcad02a6,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.8
+dev,qwen25-coder-7b,40a15d3831e88f9b,ShahabSL/twoman,class,few,3,pass,pass,,stop,1.7
+dev,qwen25-coder-7b,68949b760a0d4e8e,ShahabSL/twoman,class,few,4,pass,pass,,stop,1.7
+dev,qwen25-coder-7b,a3166d3346da375f,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.6
+dev,qwen25-coder-7b,c5977787d7fd813c,ShahabSL/twoman,function,many,4,runtime:raised_in_generated,crash in generated code,UnboundLocalError,stop,1.9
+dev,qwen25-coder-7b,ef6921be4aebab44,ShahabSL/twoman,function,many,3,pass,pass,,stop,1.7
+dev,qwen25-coder-7b,f2dda5df717590a3,ShahabSL/twoman,class,few,6,pass,pass,,stop,1.6
+dev,qwen25-coder-7b,ff0cb9626426cf7f,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.7
+dev,codellama-7b,028e85e784752fac,ShahabSL/twoman,class,many,9,pass,pass,,stop,1.7
+dev,codellama-7b,0c5be7607f6908eb,ShahabSL/twoman,class,few,7,pass,pass,,stop,1.7
+dev,codellama-7b,0ca6156673b18823,ShahabSL/twoman,function,many,6,pass,pass,,stop,1.9
+dev,codellama-7b,0cf12ce6fcad02a6,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.7
+dev,codellama-7b,40a15d3831e88f9b,ShahabSL/twoman,class,few,3,pass,pass,,stop,1.6
+dev,codellama-7b,68949b760a0d4e8e,ShahabSL/twoman,class,few,4,pass,pass,,stop,1.7
+dev,codellama-7b,a3166d3346da375f,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.6
+dev,codellama-7b,c5977787d7fd813c,ShahabSL/twoman,function,many,4,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.8
+dev,codellama-7b,ef6921be4aebab44,ShahabSL/twoman,function,many,3,pass,pass,,stop,1.7
+dev,codellama-7b,f2dda5df717590a3,ShahabSL/twoman,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,codellama-7b,ff0cb9626426cf7f,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.7
+dev,deepseek-coder-6.7b,028e85e784752fac,ShahabSL/twoman,class,many,9,pass,pass,,stop,1.5
+dev,deepseek-coder-6.7b,0c5be7607f6908eb,ShahabSL/twoman,class,few,7,pass,pass,,stop,1.7
+dev,deepseek-coder-6.7b,0ca6156673b18823,ShahabSL/twoman,function,many,6,pass,pass,,stop,1.7
+dev,deepseek-coder-6.7b,0cf12ce6fcad02a6,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.7
+dev,deepseek-coder-6.7b,40a15d3831e88f9b,ShahabSL/twoman,class,few,3,runtime:outside_generated,interface mismatch,TypeError,stop,1.7
+dev,deepseek-coder-6.7b,68949b760a0d4e8e,ShahabSL/twoman,class,few,4,pass,pass,,stop,1.8
+dev,deepseek-coder-6.7b,a3166d3346da375f,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,c5977787d7fd813c,ShahabSL/twoman,function,many,4,runtime:raised_in_generated,crash in generated code,UnboundLocalError,stop,1.8
+dev,deepseek-coder-6.7b,ef6921be4aebab44,ShahabSL/twoman,function,many,3,pass,pass,,stop,1.7
+dev,deepseek-coder-6.7b,f2dda5df717590a3,ShahabSL/twoman,class,few,6,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,ff0cb9626426cf7f,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.7
+dev,llama31-8b,028e85e784752fac,ShahabSL/twoman,class,many,9,pass,pass,,stop,1.5
+dev,llama31-8b,0c5be7607f6908eb,ShahabSL/twoman,class,few,7,pass,pass,,stop,1.7
+dev,llama31-8b,0ca6156673b18823,ShahabSL/twoman,function,many,6,runtime:raised_in_generated,crash in generated code,UnboundLocalError,stop,1.8
+dev,llama31-8b,0cf12ce6fcad02a6,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.7
+dev,llama31-8b,40a15d3831e88f9b,ShahabSL/twoman,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.9
+dev,llama31-8b,68949b760a0d4e8e,ShahabSL/twoman,class,few,4,pass,pass,,stop,1.7
+dev,llama31-8b,a3166d3346da375f,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.6
+dev,llama31-8b,c5977787d7fd813c,ShahabSL/twoman,function,many,4,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.8
+dev,llama31-8b,ef6921be4aebab44,ShahabSL/twoman,function,many,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.8
+dev,llama31-8b,f2dda5df717590a3,ShahabSL/twoman,class,few,6,pass,pass,,stop,1.6
+dev,llama31-8b,ff0cb9626426cf7f,ShahabSL/twoman,function,few,2,runtime:raised_in_generated,crash in generated code,NameError,stop,1.7
+dev,starcoder2-7b,028e85e784752fac,ShahabSL/twoman,class,many,9,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,0c5be7607f6908eb,ShahabSL/twoman,class,few,7,wrong_behaviour,wrong behaviour,,stop,3.5
+dev,starcoder2-7b,0ca6156673b18823,ShahabSL/twoman,function,many,6,pass,pass,,stop,1.8
+dev,starcoder2-7b,0cf12ce6fcad02a6,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.7
+dev,starcoder2-7b,40a15d3831e88f9b,ShahabSL/twoman,class,few,3,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,starcoder2-7b,68949b760a0d4e8e,ShahabSL/twoman,class,few,4,pass,pass,,stop,1.7
+dev,starcoder2-7b,a3166d3346da375f,ShahabSL/twoman,function,few,2,pass,pass,,length,1.6
+dev,starcoder2-7b,c5977787d7fd813c,ShahabSL/twoman,function,many,4,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.8
+dev,starcoder2-7b,ef6921be4aebab44,ShahabSL/twoman,function,many,3,pass,pass,,stop,1.8
+dev,starcoder2-7b,f2dda5df717590a3,ShahabSL/twoman,class,few,6,pass,pass,,stop,1.6
+dev,starcoder2-7b,ff0cb9626426cf7f,ShahabSL/twoman,function,few,2,pass,pass,,stop,1.7
+dev,qwen25-coder-7b,16ed44ba481d23ca,VexedWilosn/AetherSwap,function,many,4,wrong_behaviour,wrong behaviour,,stop,8.3
+dev,qwen25-coder-7b,21d1997156b2c46d,VexedWilosn/AetherSwap,class,many,17,wrong_behaviour,wrong behaviour,,stop,3.2
+dev,qwen25-coder-7b,52bac1d8198c6233,VexedWilosn/AetherSwap,function,many,18,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,3.2
+dev,qwen25-coder-7b,570bdf555c359280,VexedWilosn/AetherSwap,function,few,0,pass,pass,,stop,3.7
+dev,qwen25-coder-7b,6a96ca81d8450772,VexedWilosn/AetherSwap,class,many,9,runtime:outside_generated,interface mismatch,AttributeError,stop,3.1
+dev,qwen25-coder-7b,70995abc82631d90,VexedWilosn/AetherSwap,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,3.7
+dev,qwen25-coder-7b,99ce6368ea65095f,VexedWilosn/AetherSwap,function,many,8,runtime:outside_generated,interface mismatch,Other,stop,4.7
+dev,qwen25-coder-7b,9b345f7d8330517a,VexedWilosn/AetherSwap,class,few,4,wrong_behaviour,wrong behaviour,,stop,113.6
+dev,qwen25-coder-7b,b95abb5ed53aaffd,VexedWilosn/AetherSwap,function,few,1,pass,pass,,stop,2.9
+dev,qwen25-coder-7b,e3f4e1b73e554eb7,VexedWilosn/AetherSwap,function,few,0,pass,pass,,stop,3.5
+dev,codellama-7b,16ed44ba481d23ca,VexedWilosn/AetherSwap,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,codellama-7b,21d1997156b2c46d,VexedWilosn/AetherSwap,class,many,17,runtime:raised_in_generated,crash in generated code,NameError,stop,3.6
+dev,codellama-7b,52bac1d8198c6233,VexedWilosn/AetherSwap,function,many,18,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,3.1
+dev,codellama-7b,570bdf555c359280,VexedWilosn/AetherSwap,function,few,0,wrong_behaviour,wrong behaviour,,stop,4.4
+dev,codellama-7b,6a96ca81d8450772,VexedWilosn/AetherSwap,class,many,9,pass,pass,,stop,2.9
+dev,codellama-7b,70995abc82631d90,VexedWilosn/AetherSwap,class,few,6,wrong_behaviour,wrong behaviour,,stop,3.5
+dev,codellama-7b,99ce6368ea65095f,VexedWilosn/AetherSwap,function,many,8,runtime:outside_generated,interface mismatch,Other,stop,4.6
+dev,codellama-7b,9b345f7d8330517a,VexedWilosn/AetherSwap,class,few,4,wrong_behaviour,wrong behaviour,,stop,3.5
+dev,codellama-7b,b95abb5ed53aaffd,VexedWilosn/AetherSwap,function,few,1,pass,pass,,stop,2.9
+dev,codellama-7b,e3f4e1b73e554eb7,VexedWilosn/AetherSwap,function,few,0,pass,pass,,stop,3.5
+dev,deepseek-coder-6.7b,16ed44ba481d23ca,VexedWilosn/AetherSwap,function,many,4,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,deepseek-coder-6.7b,21d1997156b2c46d,VexedWilosn/AetherSwap,class,many,17,runtime:raised_in_generated,crash in generated code,AttributeError,stop,3.1
+dev,deepseek-coder-6.7b,52bac1d8198c6233,VexedWilosn/AetherSwap,function,many,18,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,3.1
+dev,deepseek-coder-6.7b,570bdf555c359280,VexedWilosn/AetherSwap,function,few,0,wrong_behaviour,wrong behaviour,,stop,3.4
+dev,deepseek-coder-6.7b,6a96ca81d8450772,VexedWilosn/AetherSwap,class,many,9,runtime:outside_generated,interface mismatch,AttributeError,stop,3.0
+dev,deepseek-coder-6.7b,70995abc82631d90,VexedWilosn/AetherSwap,class,few,6,runtime:raised_in_generated,crash in generated code,NameError,stop,3.6
+dev,deepseek-coder-6.7b,99ce6368ea65095f,VexedWilosn/AetherSwap,function,many,8,runtime:outside_generated,interface mismatch,Other,stop,4.6
+dev,deepseek-coder-6.7b,9b345f7d8330517a,VexedWilosn/AetherSwap,class,few,4,wrong_behaviour,wrong behaviour,,stop,3.5
+dev,deepseek-coder-6.7b,b95abb5ed53aaffd,VexedWilosn/AetherSwap,function,few,1,pass,pass,,stop,2.9
+dev,deepseek-coder-6.7b,e3f4e1b73e554eb7,VexedWilosn/AetherSwap,function,few,0,pass,pass,,stop,3.4
+dev,llama31-8b,16ed44ba481d23ca,VexedWilosn/AetherSwap,function,many,4,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,llama31-8b,21d1997156b2c46d,VexedWilosn/AetherSwap,class,many,17,wrong_behaviour,wrong behaviour,,stop,3.1
+dev,llama31-8b,52bac1d8198c6233,VexedWilosn/AetherSwap,function,many,18,pass,pass,,stop,3.0
+dev,llama31-8b,570bdf555c359280,VexedWilosn/AetherSwap,function,few,0,pass,pass,,stop,3.3
+dev,llama31-8b,6a96ca81d8450772,VexedWilosn/AetherSwap,class,many,9,pass,pass,,stop,2.9
+dev,llama31-8b,70995abc82631d90,VexedWilosn/AetherSwap,class,few,6,runtime:raised_in_generated,crash in generated code,NameError,stop,3.5
+dev,llama31-8b,99ce6368ea65095f,VexedWilosn/AetherSwap,function,many,8,runtime:outside_generated,interface mismatch,Other,stop,4.5
+dev,llama31-8b,9b345f7d8330517a,VexedWilosn/AetherSwap,class,few,4,wrong_behaviour,wrong behaviour,,stop,3.5
+dev,llama31-8b,b95abb5ed53aaffd,VexedWilosn/AetherSwap,function,few,1,pass,pass,,stop,2.9
+dev,llama31-8b,e3f4e1b73e554eb7,VexedWilosn/AetherSwap,function,few,0,wrong_behaviour,wrong behaviour,,stop,3.5
+dev,starcoder2-7b,16ed44ba481d23ca,VexedWilosn/AetherSwap,function,many,4,wrong_behaviour,wrong behaviour,,stop,3.6
+dev,starcoder2-7b,21d1997156b2c46d,VexedWilosn/AetherSwap,class,many,17,wrong_behaviour,wrong behaviour,,stop,3.5
+dev,starcoder2-7b,52bac1d8198c6233,VexedWilosn/AetherSwap,function,many,18,pass,pass,,stop,3.1
+dev,starcoder2-7b,570bdf555c359280,VexedWilosn/AetherSwap,function,few,0,wrong_behaviour,wrong behaviour,,stop,4.2
+dev,starcoder2-7b,6a96ca81d8450772,VexedWilosn/AetherSwap,class,many,9,repetition_loop,degenerate,,length,3.0
+dev,starcoder2-7b,70995abc82631d90,VexedWilosn/AetherSwap,class,few,6,wrong_behaviour,wrong behaviour,,stop,3.6
+dev,starcoder2-7b,99ce6368ea65095f,VexedWilosn/AetherSwap,function,many,8,runtime:outside_generated,interface mismatch,Other,stop,4.6
+dev,starcoder2-7b,9b345f7d8330517a,VexedWilosn/AetherSwap,class,few,4,pass,pass,,stop,3.5
+dev,starcoder2-7b,b95abb5ed53aaffd,VexedWilosn/AetherSwap,function,few,1,pass,pass,,stop,2.9
+dev,starcoder2-7b,e3f4e1b73e554eb7,VexedWilosn/AetherSwap,function,few,0,pass,pass,,stop,3.5
+dev,qwen25-coder-7b,01f7d596db76659a,Vladimir-Human/humanizer-ru,function,many,3,wrong_behaviour,wrong behaviour,,stop,10.7
+dev,qwen25-coder-7b,325a42fc7e90658c,Vladimir-Human/humanizer-ru,function,few,2,runtime:deeper_via_generated,crash in generated code,FileNotFoundError,stop,1.7
+dev,qwen25-coder-7b,5dd855ecbaff7b91,Vladimir-Human/humanizer-ru,function,few,1,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.7
+dev,qwen25-coder-7b,a4770aed0bfc17ce,Vladimir-Human/humanizer-ru,function,many,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,qwen25-coder-7b,c49efac58daccfd4,Vladimir-Human/humanizer-ru,function,few,2,runtime:raised_in_generated,crash in generated code,KeyError,stop,1.7
+dev,qwen25-coder-7b,fce6f5bf24a4cf14,Vladimir-Human/humanizer-ru,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.0
+dev,codellama-7b,01f7d596db76659a,Vladimir-Human/humanizer-ru,function,many,3,wrong_behaviour,wrong behaviour,,stop,3.4
+dev,codellama-7b,325a42fc7e90658c,Vladimir-Human/humanizer-ru,function,few,2,runtime:deeper_via_generated,crash in generated code,FileNotFoundError,stop,1.8
+dev,codellama-7b,5dd855ecbaff7b91,Vladimir-Human/humanizer-ru,function,few,1,runtime:outside_generated,interface mismatch,KeyError,stop,1.7
+dev,codellama-7b,a4770aed0bfc17ce,Vladimir-Human/humanizer-ru,function,many,3,repetition_loop,degenerate,,length,
+dev,codellama-7b,c49efac58daccfd4,Vladimir-Human/humanizer-ru,function,few,2,runtime:deeper_via_generated,crash in generated code,FileNotFoundError,stop,1.7
+dev,codellama-7b,fce6f5bf24a4cf14,Vladimir-Human/humanizer-ru,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.0
+dev,deepseek-coder-6.7b,01f7d596db76659a,Vladimir-Human/humanizer-ru,function,many,3,wrong_behaviour,wrong behaviour,,stop,4.5
+dev,deepseek-coder-6.7b,325a42fc7e90658c,Vladimir-Human/humanizer-ru,function,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,deepseek-coder-6.7b,5dd855ecbaff7b91,Vladimir-Human/humanizer-ru,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,deepseek-coder-6.7b,a4770aed0bfc17ce,Vladimir-Human/humanizer-ru,function,many,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,deepseek-coder-6.7b,c49efac58daccfd4,Vladimir-Human/humanizer-ru,function,few,2,runtime:raised_in_generated,crash in generated code,KeyError,stop,1.6
+dev,deepseek-coder-6.7b,fce6f5bf24a4cf14,Vladimir-Human/humanizer-ru,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,llama31-8b,01f7d596db76659a,Vladimir-Human/humanizer-ru,function,many,3,wrong_behaviour,wrong behaviour,,stop,3.4
+dev,llama31-8b,325a42fc7e90658c,Vladimir-Human/humanizer-ru,function,few,2,runtime:deeper_via_generated,crash in generated code,FileNotFoundError,stop,1.6
+dev,llama31-8b,5dd855ecbaff7b91,Vladimir-Human/humanizer-ru,function,few,1,syntax:genuine,syntax,,stop,
+dev,llama31-8b,a4770aed0bfc17ce,Vladimir-Human/humanizer-ru,function,many,3,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.6
+dev,llama31-8b,c49efac58daccfd4,Vladimir-Human/humanizer-ru,function,few,2,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.6
+dev,llama31-8b,fce6f5bf24a4cf14,Vladimir-Human/humanizer-ru,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.0
+dev,starcoder2-7b,01f7d596db76659a,Vladimir-Human/humanizer-ru,function,many,3,wrong_behaviour,wrong behaviour,,stop,4.2
+dev,starcoder2-7b,325a42fc7e90658c,Vladimir-Human/humanizer-ru,function,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,starcoder2-7b,5dd855ecbaff7b91,Vladimir-Human/humanizer-ru,function,few,1,runtime:raised_in_generated,crash in generated code,KeyError,stop,1.7
+dev,starcoder2-7b,a4770aed0bfc17ce,Vladimir-Human/humanizer-ru,function,many,3,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,starcoder2-7b,c49efac58daccfd4,Vladimir-Human/humanizer-ru,function,few,2,runtime:raised_in_generated,crash in generated code,KeyError,stop,1.7
+dev,starcoder2-7b,fce6f5bf24a4cf14,Vladimir-Human/humanizer-ru,function,many,4,repetition_loop,degenerate,,length,
+dev,qwen25-coder-7b,00a6ddd4c26d14bb,Wuuu-uu/nanobot-feishu-specilized,function,many,6,pass,pass,,stop,40.3
+dev,qwen25-coder-7b,306295b3ea1f153f,Wuuu-uu/nanobot-feishu-specilized,class,few,6,runtime:outside_generated,interface mismatch,AttributeError,stop,34.4
+dev,qwen25-coder-7b,6541b5ec7a48399b,Wuuu-uu/nanobot-feishu-specilized,function,many,3,pass,pass,,stop,33.4
+dev,qwen25-coder-7b,67d465f270b7e56f,Wuuu-uu/nanobot-feishu-specilized,function,few,2,pass,pass,,stop,33.5
+dev,qwen25-coder-7b,691af2bcaf741307,Wuuu-uu/nanobot-feishu-specilized,class,few,5,runtime:outside_generated,interface mismatch,KeyError,stop,34.1
+dev,qwen25-coder-7b,94e25a352541b49b,Wuuu-uu/nanobot-feishu-specilized,function,few,2,wrong_behaviour,wrong behaviour,,stop,34.0
+dev,qwen25-coder-7b,9ed0b083bb5dbd6a,Wuuu-uu/nanobot-feishu-specilized,function,few,2,pass,pass,,stop,9.4
+dev,qwen25-coder-7b,a6018090e36c641a,Wuuu-uu/nanobot-feishu-specilized,class,many,8,pass,pass,,stop,9.7
+dev,qwen25-coder-7b,c8e171acb15d01e6,Wuuu-uu/nanobot-feishu-specilized,function,many,3,wrong_behaviour,wrong behaviour,,stop,26.4
+dev,codellama-7b,00a6ddd4c26d14bb,Wuuu-uu/nanobot-feishu-specilized,function,many,6,wrong_behaviour,wrong behaviour,,stop,34.3
+dev,codellama-7b,306295b3ea1f153f,Wuuu-uu/nanobot-feishu-specilized,class,few,6,runtime:outside_generated,interface mismatch,AttributeError,stop,34.1
+dev,codellama-7b,6541b5ec7a48399b,Wuuu-uu/nanobot-feishu-specilized,function,many,3,pass,pass,,stop,33.2
+dev,codellama-7b,67d465f270b7e56f,Wuuu-uu/nanobot-feishu-specilized,function,few,2,pass,pass,,stop,33.1
+dev,codellama-7b,691af2bcaf741307,Wuuu-uu/nanobot-feishu-specilized,class,few,5,runtime:outside_generated,interface mismatch,KeyError,stop,33.9
+dev,codellama-7b,94e25a352541b49b,Wuuu-uu/nanobot-feishu-specilized,function,few,2,syntax:genuine,syntax,,stop,
+dev,codellama-7b,9ed0b083bb5dbd6a,Wuuu-uu/nanobot-feishu-specilized,function,few,2,wrong_behaviour,wrong behaviour,,stop,9.6
+dev,codellama-7b,a6018090e36c641a,Wuuu-uu/nanobot-feishu-specilized,class,many,8,runtime:raised_in_generated,crash in generated code,AttributeError,stop,9.8
+dev,codellama-7b,c8e171acb15d01e6,Wuuu-uu/nanobot-feishu-specilized,function,many,3,wrong_behaviour,wrong behaviour,,stop,26.3
+dev,deepseek-coder-6.7b,00a6ddd4c26d14bb,Wuuu-uu/nanobot-feishu-specilized,function,many,6,wrong_behaviour,wrong behaviour,,stop,33.6
+dev,deepseek-coder-6.7b,306295b3ea1f153f,Wuuu-uu/nanobot-feishu-specilized,class,few,6,runtime:outside_generated,interface mismatch,AttributeError,stop,34.1
+dev,deepseek-coder-6.7b,6541b5ec7a48399b,Wuuu-uu/nanobot-feishu-specilized,function,many,3,pass,pass,,stop,33.1
+dev,deepseek-coder-6.7b,67d465f270b7e56f,Wuuu-uu/nanobot-feishu-specilized,function,few,2,pass,pass,,stop,33.2
+dev,deepseek-coder-6.7b,691af2bcaf741307,Wuuu-uu/nanobot-feishu-specilized,class,few,5,runtime:outside_generated,interface mismatch,KeyError,stop,33.8
+dev,deepseek-coder-6.7b,94e25a352541b49b,Wuuu-uu/nanobot-feishu-specilized,function,few,2,wrong_behaviour,wrong behaviour,,stop,33.8
+dev,deepseek-coder-6.7b,9ed0b083bb5dbd6a,Wuuu-uu/nanobot-feishu-specilized,function,few,2,wrong_behaviour,wrong behaviour,,stop,9.7
+dev,deepseek-coder-6.7b,a6018090e36c641a,Wuuu-uu/nanobot-feishu-specilized,class,many,8,pass,pass,,stop,9.4
+dev,deepseek-coder-6.7b,c8e171acb15d01e6,Wuuu-uu/nanobot-feishu-specilized,function,many,3,wrong_behaviour,wrong behaviour,,stop,26.3
+dev,llama31-8b,00a6ddd4c26d14bb,Wuuu-uu/nanobot-feishu-specilized,function,many,6,wrong_behaviour,wrong behaviour,,stop,33.7
+dev,llama31-8b,306295b3ea1f153f,Wuuu-uu/nanobot-feishu-specilized,class,few,6,runtime:outside_generated,interface mismatch,AttributeError,stop,34.1
+dev,llama31-8b,6541b5ec7a48399b,Wuuu-uu/nanobot-feishu-specilized,function,many,3,pass,pass,,stop,33.1
+dev,llama31-8b,67d465f270b7e56f,Wuuu-uu/nanobot-feishu-specilized,function,few,2,pass,pass,,stop,33.1
+dev,llama31-8b,691af2bcaf741307,Wuuu-uu/nanobot-feishu-specilized,class,few,5,syntax:genuine,syntax,,stop,
+dev,llama31-8b,94e25a352541b49b,Wuuu-uu/nanobot-feishu-specilized,function,few,2,syntax:genuine,syntax,,stop,
+dev,llama31-8b,9ed0b083bb5dbd6a,Wuuu-uu/nanobot-feishu-specilized,function,few,2,wrong_behaviour,wrong behaviour,,stop,9.7
+dev,llama31-8b,a6018090e36c641a,Wuuu-uu/nanobot-feishu-specilized,class,many,8,runtime:raised_in_generated,crash in generated code,AttributeError,stop,9.7
+dev,llama31-8b,c8e171acb15d01e6,Wuuu-uu/nanobot-feishu-specilized,function,many,3,wrong_behaviour,wrong behaviour,,stop,26.2
+dev,starcoder2-7b,00a6ddd4c26d14bb,Wuuu-uu/nanobot-feishu-specilized,function,many,6,wrong_behaviour,wrong behaviour,,stop,37.0
+dev,starcoder2-7b,306295b3ea1f153f,Wuuu-uu/nanobot-feishu-specilized,class,few,6,syntax:genuine,syntax,,stop,
+dev,starcoder2-7b,6541b5ec7a48399b,Wuuu-uu/nanobot-feishu-specilized,function,many,3,pass,pass,,stop,33.7
+dev,starcoder2-7b,67d465f270b7e56f,Wuuu-uu/nanobot-feishu-specilized,function,few,2,pass,pass,,stop,33.9
+dev,starcoder2-7b,691af2bcaf741307,Wuuu-uu/nanobot-feishu-specilized,class,few,5,runtime:outside_generated,interface mismatch,KeyError,stop,34.6
+dev,starcoder2-7b,94e25a352541b49b,Wuuu-uu/nanobot-feishu-specilized,function,few,2,wrong_behaviour,wrong behaviour,,stop,34.4
+dev,starcoder2-7b,9ed0b083bb5dbd6a,Wuuu-uu/nanobot-feishu-specilized,function,few,2,pass,pass,,stop,9.7
+dev,starcoder2-7b,a6018090e36c641a,Wuuu-uu/nanobot-feishu-specilized,class,many,8,syntax:genuine,syntax,,stop,
+dev,starcoder2-7b,c8e171acb15d01e6,Wuuu-uu/nanobot-feishu-specilized,function,many,3,wrong_behaviour,wrong behaviour,,stop,26.8
+dev,qwen25-coder-7b,231065d42f434c07,akseolabs-seo/AK-Threads-booster,function,few,2,wrong_behaviour,wrong behaviour,,stop,8.1
+dev,qwen25-coder-7b,392d86978dfd5076,akseolabs-seo/AK-Threads-booster,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,qwen25-coder-7b,f059cd0942e54146,akseolabs-seo/AK-Threads-booster,function,few,0,pass,pass,,stop,1.5
+dev,codellama-7b,231065d42f434c07,akseolabs-seo/AK-Threads-booster,function,few,2,pass,pass,,stop,1.8
+dev,codellama-7b,392d86978dfd5076,akseolabs-seo/AK-Threads-booster,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,codellama-7b,f059cd0942e54146,akseolabs-seo/AK-Threads-booster,function,few,0,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,231065d42f434c07,akseolabs-seo/AK-Threads-booster,function,few,2,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,deepseek-coder-6.7b,392d86978dfd5076,akseolabs-seo/AK-Threads-booster,function,few,0,pass,pass,,stop,1.5
+dev,deepseek-coder-6.7b,f059cd0942e54146,akseolabs-seo/AK-Threads-booster,function,few,0,pass,pass,,stop,1.7
+dev,llama31-8b,231065d42f434c07,akseolabs-seo/AK-Threads-booster,function,few,2,pass,pass,,stop,1.5
+dev,llama31-8b,392d86978dfd5076,akseolabs-seo/AK-Threads-booster,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,llama31-8b,f059cd0942e54146,akseolabs-seo/AK-Threads-booster,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,starcoder2-7b,231065d42f434c07,akseolabs-seo/AK-Threads-booster,function,few,2,wrong_behaviour,wrong behaviour,,stop,3.4
+dev,starcoder2-7b,392d86978dfd5076,akseolabs-seo/AK-Threads-booster,function,few,0,runtime:raised_in_generated,crash in generated code,NameError,stop,1.7
+dev,starcoder2-7b,f059cd0942e54146,akseolabs-seo/AK-Threads-booster,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,qwen25-coder-7b,8c938e14d29dd47a,aws-samples/sample-building-with-strands-course,class,few,2,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,11.4
+dev,codellama-7b,8c938e14d29dd47a,aws-samples/sample-building-with-strands-course,class,few,2,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,5.5
+dev,deepseek-coder-6.7b,8c938e14d29dd47a,aws-samples/sample-building-with-strands-course,class,few,2,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,4.9
+dev,llama31-8b,8c938e14d29dd47a,aws-samples/sample-building-with-strands-course,class,few,2,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,4.9
+dev,starcoder2-7b,8c938e14d29dd47a,aws-samples/sample-building-with-strands-course,class,few,2,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,5.6
+dev,qwen25-coder-7b,3f2c9db0256514ff,black-forest-labs/flux-action,class,few,1,pass,pass,,stop,106.2
+dev,qwen25-coder-7b,4922a40a22c45e81,black-forest-labs/flux-action,class,many,11,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,7.0
+dev,qwen25-coder-7b,5540b67142593b84,black-forest-labs/flux-action,class,few,1,runtime:outside_generated,interface mismatch,RuntimeError,stop,45.9
+dev,qwen25-coder-7b,6b27f1a5d9561bdc,black-forest-labs/flux-action,class,many,10,runtime:outside_generated,interface mismatch,AttributeError,stop,20.3
+dev,qwen25-coder-7b,7e17b7d20f76c11e,black-forest-labs/flux-action,class,many,10,wrong_behaviour,wrong behaviour,,stop,6.7
+dev,qwen25-coder-7b,86c013fb7fe6a07e,black-forest-labs/flux-action,class,few,3,runtime:outside_generated,interface mismatch,AttributeError,stop,74.1
+dev,qwen25-coder-7b,c722a0e45337a099,black-forest-labs/flux-action,function,many,3,runtime:outside_generated,interface mismatch,AttributeError,stop,46.7
+dev,qwen25-coder-7b,ceb2100ca00bc13a,black-forest-labs/flux-action,class,many,23,runtime:deeper_via_generated,crash in generated code,TypeError,stop,45.4
+dev,qwen25-coder-7b,e2260ffd0747c1ca,black-forest-labs/flux-action,class,many,23,wrong_behaviour,wrong behaviour,,stop,17.5
+dev,qwen25-coder-7b,eba378f48e5a109a,black-forest-labs/flux-action,class,few,7,runtime:raised_in_generated,crash in generated code,TypeError,stop,28.7
+dev,qwen25-coder-7b,f508ae1bd667e484,black-forest-labs/flux-action,class,few,3,runtime:outside_generated,interface mismatch,ValueError,stop,41.7
+dev,codellama-7b,3f2c9db0256514ff,black-forest-labs/flux-action,class,few,1,pass,pass,,stop,99.0
+dev,codellama-7b,4922a40a22c45e81,black-forest-labs/flux-action,class,many,11,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,6.6
+dev,codellama-7b,5540b67142593b84,black-forest-labs/flux-action,class,few,1,runtime:outside_generated,interface mismatch,RuntimeError,stop,46.5
+dev,codellama-7b,6b27f1a5d9561bdc,black-forest-labs/flux-action,class,many,10,runtime:outside_generated,interface mismatch,AttributeError,stop,16.9
+dev,codellama-7b,7e17b7d20f76c11e,black-forest-labs/flux-action,class,many,10,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,6.6
+dev,codellama-7b,86c013fb7fe6a07e,black-forest-labs/flux-action,class,few,3,runtime:raised_in_generated,crash in generated code,RuntimeError,stop,42.7
+dev,codellama-7b,c722a0e45337a099,black-forest-labs/flux-action,function,many,3,runtime:outside_generated,interface mismatch,AttributeError,stop,45.4
+dev,codellama-7b,ceb2100ca00bc13a,black-forest-labs/flux-action,class,many,23,runtime:deeper_via_generated,crash in generated code,RuntimeError,stop,73.5
+dev,codellama-7b,e2260ffd0747c1ca,black-forest-labs/flux-action,class,many,23,syntax:prose_answer,no code,,stop,
+dev,codellama-7b,eba378f48e5a109a,black-forest-labs/flux-action,class,few,7,runtime:outside_generated,interface mismatch,Other,stop,29.4
+dev,codellama-7b,f508ae1bd667e484,black-forest-labs/flux-action,class,few,3,runtime:outside_generated,interface mismatch,ValueError,stop,38.5
+dev,deepseek-coder-6.7b,3f2c9db0256514ff,black-forest-labs/flux-action,class,few,1,pass,pass,,stop,70.8
+dev,deepseek-coder-6.7b,4922a40a22c45e81,black-forest-labs/flux-action,class,many,11,runtime:raised_in_generated,crash in generated code,AttributeError,stop,6.1
+dev,deepseek-coder-6.7b,5540b67142593b84,black-forest-labs/flux-action,class,few,1,runtime:outside_generated,interface mismatch,RuntimeError,stop,44.0
+dev,deepseek-coder-6.7b,6b27f1a5d9561bdc,black-forest-labs/flux-action,class,many,10,runtime:outside_generated,interface mismatch,AttributeError,stop,16.6
+dev,deepseek-coder-6.7b,7e17b7d20f76c11e,black-forest-labs/flux-action,class,many,10,wrong_behaviour,wrong behaviour,,stop,6.8
+dev,deepseek-coder-6.7b,86c013fb7fe6a07e,black-forest-labs/flux-action,class,few,3,runtime:outside_generated,interface mismatch,AttributeError,stop,71.9
+dev,deepseek-coder-6.7b,c722a0e45337a099,black-forest-labs/flux-action,function,many,3,runtime:outside_generated,interface mismatch,AttributeError,stop,46.5
+dev,deepseek-coder-6.7b,ceb2100ca00bc13a,black-forest-labs/flux-action,class,many,23,runtime:raised_in_generated,crash in generated code,RuntimeError,stop,72.7
+dev,deepseek-coder-6.7b,e2260ffd0747c1ca,black-forest-labs/flux-action,class,many,23,wrong_behaviour,wrong behaviour,,stop,25.2
+dev,deepseek-coder-6.7b,eba378f48e5a109a,black-forest-labs/flux-action,class,few,7,runtime:outside_generated,interface mismatch,Other,stop,29.8
+dev,deepseek-coder-6.7b,f508ae1bd667e484,black-forest-labs/flux-action,class,few,3,runtime:outside_generated,interface mismatch,ValueError,stop,43.6
+dev,llama31-8b,3f2c9db0256514ff,black-forest-labs/flux-action,class,few,1,pass,pass,,stop,73.0
+dev,llama31-8b,4922a40a22c45e81,black-forest-labs/flux-action,class,many,11,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,6.3
+dev,llama31-8b,5540b67142593b84,black-forest-labs/flux-action,class,few,1,runtime:outside_generated,interface mismatch,RuntimeError,stop,44.6
+dev,llama31-8b,6b27f1a5d9561bdc,black-forest-labs/flux-action,class,many,10,runtime:deeper_via_generated,crash in generated code,RuntimeError,stop,17.3
+dev,llama31-8b,7e17b7d20f76c11e,black-forest-labs/flux-action,class,many,10,runtime:deeper_via_generated,crash in generated code,TypeError,stop,6.7
+dev,llama31-8b,86c013fb7fe6a07e,black-forest-labs/flux-action,class,few,3,runtime:outside_generated,interface mismatch,AttributeError,stop,71.8
+dev,llama31-8b,c722a0e45337a099,black-forest-labs/flux-action,function,many,3,runtime:outside_generated,interface mismatch,AttributeError,stop,46.9
+dev,llama31-8b,ceb2100ca00bc13a,black-forest-labs/flux-action,class,many,23,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,44.8
+dev,llama31-8b,e2260ffd0747c1ca,black-forest-labs/flux-action,class,many,23,runtime:outside_generated,interface mismatch,TypeError,stop,11.5
+dev,llama31-8b,eba378f48e5a109a,black-forest-labs/flux-action,class,few,7,runtime:outside_generated,interface mismatch,Other,stop,30.0
+dev,llama31-8b,f508ae1bd667e484,black-forest-labs/flux-action,class,few,3,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,42.6
+dev,starcoder2-7b,3f2c9db0256514ff,black-forest-labs/flux-action,class,few,1,runtime:outside_generated,interface mismatch,RuntimeError,stop,78.3
+dev,starcoder2-7b,4922a40a22c45e81,black-forest-labs/flux-action,class,many,11,runtime:raised_in_generated,crash in generated code,TypeError,stop,7.2
+dev,starcoder2-7b,5540b67142593b84,black-forest-labs/flux-action,class,few,1,runtime:outside_generated,interface mismatch,RuntimeError,stop,51.8
+dev,starcoder2-7b,6b27f1a5d9561bdc,black-forest-labs/flux-action,class,many,10,syntax:genuine,syntax,,stop,
+dev,starcoder2-7b,7e17b7d20f76c11e,black-forest-labs/flux-action,class,many,10,runtime:raised_in_generated,crash in generated code,NameError,stop,7.2
+dev,starcoder2-7b,86c013fb7fe6a07e,black-forest-labs/flux-action,class,few,3,runtime:outside_generated,interface mismatch,RuntimeError,stop,43.4
+dev,starcoder2-7b,c722a0e45337a099,black-forest-labs/flux-action,function,many,3,pass,pass,,stop,84.1
+dev,starcoder2-7b,ceb2100ca00bc13a,black-forest-labs/flux-action,class,many,23,runtime:raised_in_generated,crash in generated code,RuntimeError,stop,68.2
+dev,starcoder2-7b,e2260ffd0747c1ca,black-forest-labs/flux-action,class,many,23,runtime:outside_generated,interface mismatch,Other,stop,32.7
+dev,starcoder2-7b,eba378f48e5a109a,black-forest-labs/flux-action,class,few,7,runtime:outside_generated,interface mismatch,Other,stop,34.7
+dev,starcoder2-7b,f508ae1bd667e484,black-forest-labs/flux-action,class,few,3,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,46.7
+dev,qwen25-coder-7b,2112d59b29678be9,blakebratcher/bitwig-nitro-tools,class,many,14,wrong_behaviour,wrong behaviour,,stop,2.5
+dev,qwen25-coder-7b,2de6fdb78a8cdfc3,blakebratcher/bitwig-nitro-tools,function,few,2,pass,pass,,stop,1.7
+dev,qwen25-coder-7b,3bc48a2cbc21150c,blakebratcher/bitwig-nitro-tools,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,qwen25-coder-7b,3d4e5c56547d3d21,blakebratcher/bitwig-nitro-tools,function,many,5,runtime:outside_generated,interface mismatch,Other,stop,1.7
+dev,qwen25-coder-7b,5444e1edd63828ae,blakebratcher/bitwig-nitro-tools,function,many,3,pass,pass,,stop,1.7
+dev,qwen25-coder-7b,657f6dfa5314d834,blakebratcher/bitwig-nitro-tools,function,many,5,pass,pass,,stop,1.6
+dev,qwen25-coder-7b,8f39fcbdd854ee72,blakebratcher/bitwig-nitro-tools,function,few,0,pass,pass,,stop,1.7
+dev,qwen25-coder-7b,bbe9bcc67894d97d,blakebratcher/bitwig-nitro-tools,class,many,31,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.8
+dev,codellama-7b,2112d59b29678be9,blakebratcher/bitwig-nitro-tools,class,many,14,wrong_behaviour,wrong behaviour,,stop,1.9
+dev,codellama-7b,2de6fdb78a8cdfc3,blakebratcher/bitwig-nitro-tools,function,few,2,pass,pass,,stop,1.6
+dev,codellama-7b,3bc48a2cbc21150c,blakebratcher/bitwig-nitro-tools,function,few,0,runtime:raised_in_generated,crash in generated code,Other,stop,1.8
+dev,codellama-7b,3d4e5c56547d3d21,blakebratcher/bitwig-nitro-tools,function,many,5,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.7
+dev,codellama-7b,5444e1edd63828ae,blakebratcher/bitwig-nitro-tools,function,many,3,runtime:deeper_via_generated,crash in generated code,SystemExit,stop,1.7
+dev,codellama-7b,657f6dfa5314d834,blakebratcher/bitwig-nitro-tools,function,many,5,pass,pass,,stop,1.6
+dev,codellama-7b,8f39fcbdd854ee72,blakebratcher/bitwig-nitro-tools,function,few,0,pass,pass,,stop,1.6
+dev,codellama-7b,bbe9bcc67894d97d,blakebratcher/bitwig-nitro-tools,class,many,31,repetition_loop,degenerate,,length,
+dev,deepseek-coder-6.7b,2112d59b29678be9,blakebratcher/bitwig-nitro-tools,class,many,14,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,deepseek-coder-6.7b,2de6fdb78a8cdfc3,blakebratcher/bitwig-nitro-tools,function,few,2,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,3bc48a2cbc21150c,blakebratcher/bitwig-nitro-tools,function,few,0,runtime:raised_in_generated,crash in generated code,Other,stop,1.6
+dev,deepseek-coder-6.7b,3d4e5c56547d3d21,blakebratcher/bitwig-nitro-tools,function,many,5,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,5444e1edd63828ae,blakebratcher/bitwig-nitro-tools,function,many,3,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,657f6dfa5314d834,blakebratcher/bitwig-nitro-tools,function,many,5,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,8f39fcbdd854ee72,blakebratcher/bitwig-nitro-tools,function,few,0,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,bbe9bcc67894d97d,blakebratcher/bitwig-nitro-tools,class,many,31,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.8
+dev,llama31-8b,2112d59b29678be9,blakebratcher/bitwig-nitro-tools,class,many,14,runtime:outside_generated,interface mismatch,AttributeError,stop,1.7
+dev,llama31-8b,2de6fdb78a8cdfc3,blakebratcher/bitwig-nitro-tools,function,few,2,pass,pass,,stop,1.6
+dev,llama31-8b,3bc48a2cbc21150c,blakebratcher/bitwig-nitro-tools,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,llama31-8b,3d4e5c56547d3d21,blakebratcher/bitwig-nitro-tools,function,many,5,runtime:raised_in_generated,crash in generated code,Other,stop,1.7
+dev,llama31-8b,5444e1edd63828ae,blakebratcher/bitwig-nitro-tools,function,many,3,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,llama31-8b,657f6dfa5314d834,blakebratcher/bitwig-nitro-tools,function,many,5,pass,pass,,stop,1.6
+dev,llama31-8b,8f39fcbdd854ee72,blakebratcher/bitwig-nitro-tools,function,few,0,pass,pass,,stop,1.6
+dev,llama31-8b,bbe9bcc67894d97d,blakebratcher/bitwig-nitro-tools,class,many,31,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.8
+dev,starcoder2-7b,2112d59b29678be9,blakebratcher/bitwig-nitro-tools,class,many,14,runtime:deeper_via_generated,crash in generated code,NitroImageError,stop,4.3
+dev,starcoder2-7b,2de6fdb78a8cdfc3,blakebratcher/bitwig-nitro-tools,function,few,2,pass,pass,,length,1.6
+dev,starcoder2-7b,3bc48a2cbc21150c,blakebratcher/bitwig-nitro-tools,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,starcoder2-7b,3d4e5c56547d3d21,blakebratcher/bitwig-nitro-tools,function,many,5,runtime:raised_in_generated,crash in generated code,NameError,length,1.7
+dev,starcoder2-7b,5444e1edd63828ae,blakebratcher/bitwig-nitro-tools,function,many,3,pass,pass,,stop,1.6
+dev,starcoder2-7b,657f6dfa5314d834,blakebratcher/bitwig-nitro-tools,function,many,5,pass,pass,,stop,1.6
+dev,starcoder2-7b,8f39fcbdd854ee72,blakebratcher/bitwig-nitro-tools,function,few,0,pass,pass,,stop,1.6
+dev,starcoder2-7b,bbe9bcc67894d97d,blakebratcher/bitwig-nitro-tools,class,many,31,repetition_loop,degenerate,,length,2.0
+dev,qwen25-coder-7b,00529cf14b73bf08,brainstormity/Jev-X-Sentiment-Analysis,class,few,3,runtime:outside_generated,interface mismatch,KeyError,stop,19.1
+dev,qwen25-coder-7b,97ef9ed133a78188,brainstormity/Jev-X-Sentiment-Analysis,class,few,4,runtime:raised_in_generated,crash in generated code,ProgrammingError,stop,15.9
+dev,codellama-7b,00529cf14b73bf08,brainstormity/Jev-X-Sentiment-Analysis,class,few,3,runtime:outside_generated,interface mismatch,KeyError,stop,7.6
+dev,codellama-7b,97ef9ed133a78188,brainstormity/Jev-X-Sentiment-Analysis,class,few,4,repetition_loop,degenerate,,length,
+dev,deepseek-coder-6.7b,00529cf14b73bf08,brainstormity/Jev-X-Sentiment-Analysis,class,few,3,runtime:outside_generated,interface mismatch,TypeError,stop,17.4
+dev,deepseek-coder-6.7b,97ef9ed133a78188,brainstormity/Jev-X-Sentiment-Analysis,class,few,4,wrong_behaviour,wrong behaviour,,stop,15.5
+dev,llama31-8b,00529cf14b73bf08,brainstormity/Jev-X-Sentiment-Analysis,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,6.5
+dev,llama31-8b,97ef9ed133a78188,brainstormity/Jev-X-Sentiment-Analysis,class,few,4,wrong_behaviour,wrong behaviour,,stop,15.5
+dev,starcoder2-7b,00529cf14b73bf08,brainstormity/Jev-X-Sentiment-Analysis,class,few,3,runtime:raised_in_generated,crash in generated code,IndexError,stop,9.6
+dev,starcoder2-7b,97ef9ed133a78188,brainstormity/Jev-X-Sentiment-Analysis,class,few,4,runtime:outside_generated,interface mismatch,TypeError,stop,16.0
+dev,qwen25-coder-7b,054dc86fd6e3d29d,deusyu/translate-book,function,few,0,runtime:outside_generated,interface mismatch,ValueError,stop,2.1
+dev,qwen25-coder-7b,1c1d9a0cc39d908c,deusyu/translate-book,function,few,2,pass,pass,,stop,1.6
+dev,qwen25-coder-7b,667fd0c8ffa052b2,deusyu/translate-book,function,many,3,runtime:raised_in_generated,crash in generated code,ValueError,stop,1.8
+dev,qwen25-coder-7b,c7bc3bbe2f128af0,deusyu/translate-book,function,many,4,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.4
+dev,qwen25-coder-7b,d17bea92e05fd7a5,deusyu/translate-book,function,many,3,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,qwen25-coder-7b,d5addc66612bf4e3,deusyu/translate-book,function,few,0,pass,pass,,stop,1.6
+dev,codellama-7b,054dc86fd6e3d29d,deusyu/translate-book,function,few,0,runtime:outside_generated,interface mismatch,ValueError,stop,2.1
+dev,codellama-7b,1c1d9a0cc39d908c,deusyu/translate-book,function,few,2,pass,pass,,stop,1.6
+dev,codellama-7b,667fd0c8ffa052b2,deusyu/translate-book,function,many,3,truncated,degenerate,,length,
+dev,codellama-7b,c7bc3bbe2f128af0,deusyu/translate-book,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.0
+dev,codellama-7b,d17bea92e05fd7a5,deusyu/translate-book,function,many,3,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,codellama-7b,d5addc66612bf4e3,deusyu/translate-book,function,few,0,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,054dc86fd6e3d29d,deusyu/translate-book,function,few,0,runtime:outside_generated,interface mismatch,ValueError,stop,1.9
+dev,deepseek-coder-6.7b,1c1d9a0cc39d908c,deusyu/translate-book,function,few,2,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,667fd0c8ffa052b2,deusyu/translate-book,function,many,3,runtime:raised_in_generated,crash in generated code,IndexError,stop,1.7
+dev,deepseek-coder-6.7b,c7bc3bbe2f128af0,deusyu/translate-book,function,many,4,wrong_behaviour,wrong behaviour,,stop,1.9
+dev,deepseek-coder-6.7b,d17bea92e05fd7a5,deusyu/translate-book,function,many,3,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,deepseek-coder-6.7b,d5addc66612bf4e3,deusyu/translate-book,function,few,0,pass,pass,,stop,1.6
+dev,llama31-8b,054dc86fd6e3d29d,deusyu/translate-book,function,few,0,runtime:raised_in_generated,crash in generated code,KeyError,stop,1.9
+dev,llama31-8b,1c1d9a0cc39d908c,deusyu/translate-book,function,few,2,pass,pass,,stop,1.6
+dev,llama31-8b,667fd0c8ffa052b2,deusyu/translate-book,function,many,3,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,llama31-8b,c7bc3bbe2f128af0,deusyu/translate-book,function,many,4,wrong_behaviour,wrong behaviour,,stop,1.9
+dev,llama31-8b,d17bea92e05fd7a5,deusyu/translate-book,function,many,3,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,llama31-8b,d5addc66612bf4e3,deusyu/translate-book,function,few,0,pass,pass,,stop,1.6
+dev,starcoder2-7b,054dc86fd6e3d29d,deusyu/translate-book,function,few,0,runtime:outside_generated,interface mismatch,ValueError,stop,4.5
+dev,starcoder2-7b,1c1d9a0cc39d908c,deusyu/translate-book,function,few,2,runtime:outside_generated,interface mismatch,SystemExit,stop,1.7
+dev,starcoder2-7b,667fd0c8ffa052b2,deusyu/translate-book,function,many,3,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,starcoder2-7b,c7bc3bbe2f128af0,deusyu/translate-book,function,many,4,runtime:raised_in_generated,crash in generated code,NameError,stop,2.3
+dev,starcoder2-7b,d17bea92e05fd7a5,deusyu/translate-book,function,many,3,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,starcoder2-7b,d5addc66612bf4e3,deusyu/translate-book,function,few,0,pass,pass,,stop,1.6
+dev,qwen25-coder-7b,35cee63755397b47,dpearson2699/swift-ios-skills,function,few,1,pass,pass,,stop,1.7
+dev,qwen25-coder-7b,923d19686b792aed,dpearson2699/swift-ios-skills,function,few,1,runtime:outside_generated,interface mismatch,KeyError,stop,1.7
+dev,qwen25-coder-7b,f37e0e8977973517,dpearson2699/swift-ios-skills,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,codellama-7b,35cee63755397b47,dpearson2699/swift-ios-skills,function,few,1,pass,pass,,stop,1.7
+dev,codellama-7b,923d19686b792aed,dpearson2699/swift-ios-skills,function,few,1,syntax:prose_answer,no code,,stop,
+dev,codellama-7b,f37e0e8977973517,dpearson2699/swift-ios-skills,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,deepseek-coder-6.7b,35cee63755397b47,dpearson2699/swift-ios-skills,function,few,1,pass,pass,,stop,1.7
+dev,deepseek-coder-6.7b,923d19686b792aed,dpearson2699/swift-ios-skills,function,few,1,runtime:outside_generated,interface mismatch,KeyError,stop,1.5
+dev,deepseek-coder-6.7b,f37e0e8977973517,dpearson2699/swift-ios-skills,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,llama31-8b,35cee63755397b47,dpearson2699/swift-ios-skills,function,few,1,pass,pass,,stop,1.5
+dev,llama31-8b,923d19686b792aed,dpearson2699/swift-ios-skills,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,llama31-8b,f37e0e8977973517,dpearson2699/swift-ios-skills,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,starcoder2-7b,35cee63755397b47,dpearson2699/swift-ios-skills,function,few,1,pass,pass,,stop,1.9
+dev,starcoder2-7b,923d19686b792aed,dpearson2699/swift-ios-skills,function,few,1,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,starcoder2-7b,f37e0e8977973517,dpearson2699/swift-ios-skills,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,qwen25-coder-7b,5f3591b853b87db0,eryflow/telos-sdk,class,many,12,pass,pass,,stop,2.2
+dev,qwen25-coder-7b,799220cd09e2fcac,eryflow/telos-sdk,class,few,7,pass,pass,,stop,2.3
+dev,qwen25-coder-7b,79c3bbdb9baf4a91,eryflow/telos-sdk,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,qwen25-coder-7b,819b4821ef38485e,eryflow/telos-sdk,class,few,4,pass,pass,,stop,7.5
+dev,qwen25-coder-7b,873ee1abdfc120bf,eryflow/telos-sdk,class,many,22,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,qwen25-coder-7b,a421d92117ee44ee,eryflow/telos-sdk,class,many,10,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,qwen25-coder-7b,d9291280f37e7071,eryflow/telos-sdk,class,few,5,pass,pass,,stop,8.2
+dev,qwen25-coder-7b,e134e1cf9a7815ab,eryflow/telos-sdk,class,few,6,runtime:deeper_via_generated,crash in generated code,JSONDecodeError,stop,1.7
+dev,codellama-7b,5f3591b853b87db0,eryflow/telos-sdk,class,many,12,pass,pass,,stop,2.5
+dev,codellama-7b,799220cd09e2fcac,eryflow/telos-sdk,class,few,7,pass,pass,,stop,2.3
+dev,codellama-7b,79c3bbdb9baf4a91,eryflow/telos-sdk,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.7
+dev,codellama-7b,819b4821ef38485e,eryflow/telos-sdk,class,few,4,pass,pass,,stop,7.5
+dev,codellama-7b,873ee1abdfc120bf,eryflow/telos-sdk,class,many,22,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,codellama-7b,a421d92117ee44ee,eryflow/telos-sdk,class,many,10,runtime:outside_generated,interface mismatch,AttributeError,stop,2.5
+dev,codellama-7b,d9291280f37e7071,eryflow/telos-sdk,class,few,5,pass,pass,,stop,8.2
+dev,codellama-7b,e134e1cf9a7815ab,eryflow/telos-sdk,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,deepseek-coder-6.7b,5f3591b853b87db0,eryflow/telos-sdk,class,many,12,pass,pass,,stop,2.1
+dev,deepseek-coder-6.7b,799220cd09e2fcac,eryflow/telos-sdk,class,few,7,pass,pass,,stop,2.2
+dev,deepseek-coder-6.7b,79c3bbdb9baf4a91,eryflow/telos-sdk,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,deepseek-coder-6.7b,819b4821ef38485e,eryflow/telos-sdk,class,few,4,pass,pass,,stop,7.5
+dev,deepseek-coder-6.7b,873ee1abdfc120bf,eryflow/telos-sdk,class,many,22,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,deepseek-coder-6.7b,a421d92117ee44ee,eryflow/telos-sdk,class,many,10,wrong_behaviour,wrong behaviour,,stop,2.5
+dev,deepseek-coder-6.7b,d9291280f37e7071,eryflow/telos-sdk,class,few,5,pass,pass,,stop,8.2
+dev,deepseek-coder-6.7b,e134e1cf9a7815ab,eryflow/telos-sdk,class,few,6,pass,pass,,stop,1.6
+dev,llama31-8b,5f3591b853b87db0,eryflow/telos-sdk,class,many,12,pass,pass,,stop,2.0
+dev,llama31-8b,799220cd09e2fcac,eryflow/telos-sdk,class,few,7,pass,pass,,stop,2.2
+dev,llama31-8b,79c3bbdb9baf4a91,eryflow/telos-sdk,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,llama31-8b,819b4821ef38485e,eryflow/telos-sdk,class,few,4,pass,pass,,stop,7.5
+dev,llama31-8b,873ee1abdfc120bf,eryflow/telos-sdk,class,many,22,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,llama31-8b,a421d92117ee44ee,eryflow/telos-sdk,class,many,10,wrong_behaviour,wrong behaviour,,stop,3.1
+dev,llama31-8b,d9291280f37e7071,eryflow/telos-sdk,class,few,5,pass,pass,,stop,8.2
+dev,llama31-8b,e134e1cf9a7815ab,eryflow/telos-sdk,class,few,6,runtime:raised_in_generated,crash in generated code,KeyError,stop,1.6
+dev,starcoder2-7b,5f3591b853b87db0,eryflow/telos-sdk,class,many,12,pass,pass,,stop,2.6
+dev,starcoder2-7b,799220cd09e2fcac,eryflow/telos-sdk,class,few,7,pass,pass,,stop,2.3
+dev,starcoder2-7b,79c3bbdb9baf4a91,eryflow/telos-sdk,class,few,3,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,819b4821ef38485e,eryflow/telos-sdk,class,few,4,pass,pass,,stop,7.6
+dev,starcoder2-7b,873ee1abdfc120bf,eryflow/telos-sdk,class,many,22,runtime:raised_in_generated,crash in generated code,NameError,stop,3.1
+dev,starcoder2-7b,a421d92117ee44ee,eryflow/telos-sdk,class,many,10,syntax:genuine,syntax,,stop,
+dev,starcoder2-7b,d9291280f37e7071,eryflow/telos-sdk,class,few,5,pass,pass,,stop,8.3
+dev,starcoder2-7b,e134e1cf9a7815ab,eryflow/telos-sdk,class,few,6,syntax:genuine,syntax,,stop,
+dev,qwen25-coder-7b,03036a8ccf3a23a0,gathertown/grapevine,class,few,2,pass,pass,,stop,7.7
+dev,qwen25-coder-7b,035255535a04ab76,gathertown/grapevine,function,few,1,pass,pass,,stop,5.8
+dev,qwen25-coder-7b,04fe20d12dcba16a,gathertown/grapevine,function,many,7,wrong_behaviour,wrong behaviour,,stop,7.8
+dev,qwen25-coder-7b,396e904d11ff10df,gathertown/grapevine,function,few,2,wrong_behaviour,wrong behaviour,,stop,5.1
+dev,qwen25-coder-7b,3d72e478b5754e44,gathertown/grapevine,class,many,8,pass,pass,,stop,39.6
+dev,qwen25-coder-7b,477e1fa4b802fbe0,gathertown/grapevine,function,few,0,pass,pass,,stop,8.0
+dev,qwen25-coder-7b,492e643beed992d3,gathertown/grapevine,function,many,3,runtime:raised_in_generated,crash in generated code,TypeError,stop,4.9
+dev,qwen25-coder-7b,4fc02c1ab897a08a,gathertown/grapevine,function,many,6,pass,pass,,stop,4.6
+dev,qwen25-coder-7b,5aa6bc81471888c0,gathertown/grapevine,class,few,3,wrong_behaviour,wrong behaviour,,stop,5.8
+dev,qwen25-coder-7b,5c317bf11c662876,gathertown/grapevine,class,many,10,wrong_behaviour,wrong behaviour,,stop,5.0
+dev,qwen25-coder-7b,61a956ebfa907f2e,gathertown/grapevine,class,few,6,runtime:raised_in_generated,crash in generated code,NameError,stop,2.8
+dev,qwen25-coder-7b,6adccc45f6f2fd93,gathertown/grapevine,class,many,9,pass,pass,,stop,8.0
+dev,qwen25-coder-7b,6f6e0b8d06a50809,gathertown/grapevine,class,few,6,pass,pass,,stop,5.9
+dev,qwen25-coder-7b,a2d62fd211113125,gathertown/grapevine,class,few,3,wrong_behaviour,wrong behaviour,,stop,5.4
+dev,qwen25-coder-7b,b38e05247ce0477d,gathertown/grapevine,class,many,14,wrong_behaviour,wrong behaviour,,stop,4.5
+dev,qwen25-coder-7b,e491eeb000ad274d,gathertown/grapevine,class,many,13,wrong_behaviour,wrong behaviour,,stop,4.6
+dev,codellama-7b,03036a8ccf3a23a0,gathertown/grapevine,class,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,9.2
+dev,codellama-7b,035255535a04ab76,gathertown/grapevine,function,few,1,pass,pass,,stop,10.0
+dev,codellama-7b,04fe20d12dcba16a,gathertown/grapevine,function,many,7,wrong_behaviour,wrong behaviour,,stop,7.9
+dev,codellama-7b,396e904d11ff10df,gathertown/grapevine,function,few,2,wrong_behaviour,wrong behaviour,,stop,5.2
+dev,codellama-7b,3d72e478b5754e44,gathertown/grapevine,class,many,8,runtime:raised_in_generated,crash in generated code,AttributeError,stop,7.2
+dev,codellama-7b,477e1fa4b802fbe0,gathertown/grapevine,function,few,0,pass,pass,,stop,8.3
+dev,codellama-7b,492e643beed992d3,gathertown/grapevine,function,many,3,pass,pass,,stop,4.7
+dev,codellama-7b,4fc02c1ab897a08a,gathertown/grapevine,function,many,6,pass,pass,,stop,4.7
+dev,codellama-7b,5aa6bc81471888c0,gathertown/grapevine,class,few,3,wrong_behaviour,wrong behaviour,,stop,5.8
+dev,codellama-7b,5c317bf11c662876,gathertown/grapevine,class,many,10,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.2
+dev,codellama-7b,61a956ebfa907f2e,gathertown/grapevine,class,few,6,runtime:raised_in_generated,crash in generated code,NameError,stop,2.8
+dev,codellama-7b,6adccc45f6f2fd93,gathertown/grapevine,class,many,9,pass,pass,,stop,8.0
+dev,codellama-7b,6f6e0b8d06a50809,gathertown/grapevine,class,few,6,pass,pass,,stop,5.9
+dev,codellama-7b,a2d62fd211113125,gathertown/grapevine,class,few,3,wrong_behaviour,wrong behaviour,,stop,5.3
+dev,codellama-7b,b38e05247ce0477d,gathertown/grapevine,class,many,14,runtime:raised_in_generated,crash in generated code,KeyError,stop,4.7
+dev,codellama-7b,e491eeb000ad274d,gathertown/grapevine,class,many,13,wrong_behaviour,wrong behaviour,,stop,4.5
+dev,deepseek-coder-6.7b,03036a8ccf3a23a0,gathertown/grapevine,class,few,2,pass,pass,,stop,5.2
+dev,deepseek-coder-6.7b,035255535a04ab76,gathertown/grapevine,function,few,1,pass,pass,,stop,5.2
+dev,deepseek-coder-6.7b,04fe20d12dcba16a,gathertown/grapevine,function,many,7,wrong_behaviour,wrong behaviour,,stop,7.8
+dev,deepseek-coder-6.7b,396e904d11ff10df,gathertown/grapevine,function,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.1
+dev,deepseek-coder-6.7b,3d72e478b5754e44,gathertown/grapevine,class,many,8,pass,pass,,stop,33.7
+dev,deepseek-coder-6.7b,477e1fa4b802fbe0,gathertown/grapevine,function,few,0,pass,pass,,stop,8.0
+dev,deepseek-coder-6.7b,492e643beed992d3,gathertown/grapevine,function,many,3,pass,pass,,stop,4.7
+dev,deepseek-coder-6.7b,4fc02c1ab897a08a,gathertown/grapevine,function,many,6,pass,pass,,stop,4.6
+dev,deepseek-coder-6.7b,5aa6bc81471888c0,gathertown/grapevine,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.9
+dev,deepseek-coder-6.7b,5c317bf11c662876,gathertown/grapevine,class,many,10,wrong_behaviour,wrong behaviour,,stop,5.0
+dev,deepseek-coder-6.7b,61a956ebfa907f2e,gathertown/grapevine,class,few,6,pass,pass,,stop,6.0
+dev,deepseek-coder-6.7b,6adccc45f6f2fd93,gathertown/grapevine,class,many,9,pass,pass,,stop,8.1
+dev,deepseek-coder-6.7b,6f6e0b8d06a50809,gathertown/grapevine,class,few,6,pass,pass,,stop,6.0
+dev,deepseek-coder-6.7b,a2d62fd211113125,gathertown/grapevine,class,few,3,wrong_behaviour,wrong behaviour,,stop,5.5
+dev,deepseek-coder-6.7b,b38e05247ce0477d,gathertown/grapevine,class,many,14,wrong_behaviour,wrong behaviour,,stop,4.6
+dev,deepseek-coder-6.7b,e491eeb000ad274d,gathertown/grapevine,class,many,13,wrong_behaviour,wrong behaviour,,stop,4.6
+dev,llama31-8b,03036a8ccf3a23a0,gathertown/grapevine,class,few,2,wrong_behaviour,wrong behaviour,,stop,5.3
+dev,llama31-8b,035255535a04ab76,gathertown/grapevine,function,few,1,pass,pass,,stop,5.3
+dev,llama31-8b,04fe20d12dcba16a,gathertown/grapevine,function,many,7,wrong_behaviour,wrong behaviour,,stop,7.8
+dev,llama31-8b,396e904d11ff10df,gathertown/grapevine,function,few,2,wrong_behaviour,wrong behaviour,,stop,5.1
+dev,llama31-8b,3d72e478b5754e44,gathertown/grapevine,class,many,8,runtime:raised_in_generated,crash in generated code,AttributeError,stop,7.3
+dev,llama31-8b,477e1fa4b802fbe0,gathertown/grapevine,function,few,0,pass,pass,,stop,10.6
+dev,llama31-8b,492e643beed992d3,gathertown/grapevine,function,many,3,pass,pass,,stop,4.8
+dev,llama31-8b,4fc02c1ab897a08a,gathertown/grapevine,function,many,6,pass,pass,,stop,4.7
+dev,llama31-8b,5aa6bc81471888c0,gathertown/grapevine,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.9
+dev,llama31-8b,5c317bf11c662876,gathertown/grapevine,class,many,10,runtime:raised_in_generated,crash in generated code,NameError,stop,5.0
+dev,llama31-8b,61a956ebfa907f2e,gathertown/grapevine,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.9
+dev,llama31-8b,6adccc45f6f2fd93,gathertown/grapevine,class,many,9,pass,pass,,stop,8.1
+dev,llama31-8b,6f6e0b8d06a50809,gathertown/grapevine,class,few,6,pass,pass,,stop,5.9
+dev,llama31-8b,a2d62fd211113125,gathertown/grapevine,class,few,3,runtime:raised_in_generated,crash in generated code,NameError,stop,4.1
+dev,llama31-8b,b38e05247ce0477d,gathertown/grapevine,class,many,14,wrong_behaviour,wrong behaviour,,stop,4.6
+dev,llama31-8b,e491eeb000ad274d,gathertown/grapevine,class,many,13,wrong_behaviour,wrong behaviour,,stop,4.6
+dev,starcoder2-7b,03036a8ccf3a23a0,gathertown/grapevine,class,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,8.6
+dev,starcoder2-7b,035255535a04ab76,gathertown/grapevine,function,few,1,pass,pass,,stop,7.5
+dev,starcoder2-7b,04fe20d12dcba16a,gathertown/grapevine,function,many,7,wrong_behaviour,wrong behaviour,,stop,9.1
+dev,starcoder2-7b,396e904d11ff10df,gathertown/grapevine,function,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.5
+dev,starcoder2-7b,3d72e478b5754e44,gathertown/grapevine,class,many,8,syntax:genuine,syntax,,stop,
+dev,starcoder2-7b,477e1fa4b802fbe0,gathertown/grapevine,function,few,0,pass,pass,,stop,8.8
+dev,starcoder2-7b,492e643beed992d3,gathertown/grapevine,function,many,3,runtime:raised_in_generated,crash in generated code,NameError,stop,5.2
+dev,starcoder2-7b,4fc02c1ab897a08a,gathertown/grapevine,function,many,6,pass,pass,,stop,5.5
+dev,starcoder2-7b,5aa6bc81471888c0,gathertown/grapevine,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,6.4
+dev,starcoder2-7b,5c317bf11c662876,gathertown/grapevine,class,many,10,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.6
+dev,starcoder2-7b,61a956ebfa907f2e,gathertown/grapevine,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,3.1
+dev,starcoder2-7b,6adccc45f6f2fd93,gathertown/grapevine,class,many,9,pass,pass,,stop,8.7
+dev,starcoder2-7b,6f6e0b8d06a50809,gathertown/grapevine,class,few,6,pass,pass,,stop,6.5
+dev,starcoder2-7b,a2d62fd211113125,gathertown/grapevine,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,6.0
+dev,starcoder2-7b,b38e05247ce0477d,gathertown/grapevine,class,many,14,wrong_behaviour,wrong behaviour,,stop,5.0
+dev,starcoder2-7b,e491eeb000ad274d,gathertown/grapevine,class,many,13,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.1
+dev,qwen25-coder-7b,1a869422e56ae95e,hope-sun123/LaTeX-Converter,function,many,5,syntax:genuine,syntax,,stop,
+dev,qwen25-coder-7b,4a825c2ac70ad9e6,hope-sun123/LaTeX-Converter,class,few,5,wrong_behaviour,wrong behaviour,,stop,1.8
+dev,qwen25-coder-7b,b53d7647e4be1166,hope-sun123/LaTeX-Converter,function,few,1,no_target,no code,,stop,
+dev,qwen25-coder-7b,be2f6b67af87db89,hope-sun123/LaTeX-Converter,function,few,0,pass,pass,,stop,2.0
+dev,qwen25-coder-7b,d35e4df1ca409197,hope-sun123/LaTeX-Converter,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,qwen25-coder-7b,eb2c548267568f57,hope-sun123/LaTeX-Converter,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.9
+dev,codellama-7b,1a869422e56ae95e,hope-sun123/LaTeX-Converter,function,many,5,wrong_behaviour,wrong behaviour,,stop,3.4
+dev,codellama-7b,4a825c2ac70ad9e6,hope-sun123/LaTeX-Converter,class,few,5,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,codellama-7b,b53d7647e4be1166,hope-sun123/LaTeX-Converter,function,few,1,pass,pass,,stop,1.5
+dev,codellama-7b,be2f6b67af87db89,hope-sun123/LaTeX-Converter,function,few,0,pass,pass,,stop,2.0
+dev,codellama-7b,d35e4df1ca409197,hope-sun123/LaTeX-Converter,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,codellama-7b,eb2c548267568f57,hope-sun123/LaTeX-Converter,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.8
+dev,deepseek-coder-6.7b,1a869422e56ae95e,hope-sun123/LaTeX-Converter,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,deepseek-coder-6.7b,4a825c2ac70ad9e6,hope-sun123/LaTeX-Converter,class,few,5,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,deepseek-coder-6.7b,b53d7647e4be1166,hope-sun123/LaTeX-Converter,function,few,1,pass,pass,,stop,1.5
+dev,deepseek-coder-6.7b,be2f6b67af87db89,hope-sun123/LaTeX-Converter,function,few,0,pass,pass,,stop,1.9
+dev,deepseek-coder-6.7b,d35e4df1ca409197,hope-sun123/LaTeX-Converter,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,deepseek-coder-6.7b,eb2c548267568f57,hope-sun123/LaTeX-Converter,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.9
+dev,llama31-8b,1a869422e56ae95e,hope-sun123/LaTeX-Converter,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,llama31-8b,4a825c2ac70ad9e6,hope-sun123/LaTeX-Converter,class,few,5,wrong_behaviour,wrong behaviour,,stop,1.5
+dev,llama31-8b,b53d7647e4be1166,hope-sun123/LaTeX-Converter,function,few,1,pass,pass,,stop,1.6
+dev,llama31-8b,be2f6b67af87db89,hope-sun123/LaTeX-Converter,function,few,0,pass,pass,,stop,1.8
+dev,llama31-8b,d35e4df1ca409197,hope-sun123/LaTeX-Converter,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,llama31-8b,eb2c548267568f57,hope-sun123/LaTeX-Converter,function,few,0,wrong_behaviour,wrong behaviour,,stop,1.9
+dev,starcoder2-7b,1a869422e56ae95e,hope-sun123/LaTeX-Converter,function,many,5,wrong_behaviour,wrong behaviour,,stop,3.0
+dev,starcoder2-7b,4a825c2ac70ad9e6,hope-sun123/LaTeX-Converter,class,few,5,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,starcoder2-7b,b53d7647e4be1166,hope-sun123/LaTeX-Converter,function,few,1,runtime:raised_in_generated,crash in generated code,NameError,stop,1.7
+dev,starcoder2-7b,be2f6b67af87db89,hope-sun123/LaTeX-Converter,function,few,0,pass,pass,,stop,2.0
+dev,starcoder2-7b,d35e4df1ca409197,hope-sun123/LaTeX-Converter,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,starcoder2-7b,eb2c548267568f57,hope-sun123/LaTeX-Converter,function,few,0,wrong_behaviour,wrong behaviour,,stop,2.0
+dev,qwen25-coder-7b,52e7d91da329a422,izeigerman/claude-thermos,class,many,16,runtime:outside_generated,interface mismatch,FileNotFoundError,stop,5.2
+dev,qwen25-coder-7b,6c88fb10e3b6bc38,izeigerman/claude-thermos,class,few,5,wrong_behaviour,wrong behaviour,,stop,3.6
+dev,qwen25-coder-7b,7d0be155ebbd882b,izeigerman/claude-thermos,class,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,3.3
+dev,qwen25-coder-7b,a063d608dd13ae8f,izeigerman/claude-thermos,class,few,7,pass,pass,,stop,3.8
+dev,codellama-7b,52e7d91da329a422,izeigerman/claude-thermos,class,many,16,timeout,timeout,,stop,600.1
+dev,codellama-7b,6c88fb10e3b6bc38,izeigerman/claude-thermos,class,few,5,wrong_behaviour,wrong behaviour,,stop,3.9
+dev,codellama-7b,7d0be155ebbd882b,izeigerman/claude-thermos,class,many,8,wrong_behaviour,wrong behaviour,,stop,8.4
+dev,codellama-7b,a063d608dd13ae8f,izeigerman/claude-thermos,class,few,7,timeout,timeout,,stop,600.1
+dev,deepseek-coder-6.7b,52e7d91da329a422,izeigerman/claude-thermos,class,many,16,timeout,timeout,,stop,600.1
+dev,deepseek-coder-6.7b,6c88fb10e3b6bc38,izeigerman/claude-thermos,class,few,5,pass,pass,,stop,6.0
+dev,deepseek-coder-6.7b,7d0be155ebbd882b,izeigerman/claude-thermos,class,many,8,timeout,timeout,,stop,600.1
+dev,deepseek-coder-6.7b,a063d608dd13ae8f,izeigerman/claude-thermos,class,few,7,timeout,timeout,,stop,600.1
+dev,llama31-8b,52e7d91da329a422,izeigerman/claude-thermos,class,many,16,timeout,timeout,,stop,600.1
+dev,llama31-8b,6c88fb10e3b6bc38,izeigerman/claude-thermos,class,few,5,syntax:genuine,syntax,,stop,
+dev,llama31-8b,7d0be155ebbd882b,izeigerman/claude-thermos,class,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,3.4
+dev,llama31-8b,a063d608dd13ae8f,izeigerman/claude-thermos,class,few,7,pass,pass,,stop,3.8
+dev,starcoder2-7b,52e7d91da329a422,izeigerman/claude-thermos,class,many,16,runtime:outside_generated,interface mismatch,FileNotFoundError,stop,6.2
+dev,starcoder2-7b,6c88fb10e3b6bc38,izeigerman/claude-thermos,class,few,5,syntax:genuine,syntax,,stop,
+dev,starcoder2-7b,7d0be155ebbd882b,izeigerman/claude-thermos,class,many,8,wrong_behaviour,wrong behaviour,,stop,9.7
+dev,starcoder2-7b,a063d608dd13ae8f,izeigerman/claude-thermos,class,few,7,timeout,timeout,,stop,600.0
+dev,qwen25-coder-7b,1c5691f5d478229b,jerryjliu/docjev,function,few,0,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.2
+dev,qwen25-coder-7b,42190234f1d26c2b,jerryjliu/docjev,function,many,8,runtime:deeper_via_generated,crash in generated code,JevDocsError,stop,3.3
+dev,qwen25-coder-7b,50765f7bfa528967,jerryjliu/docjev,function,few,0,pass,pass,,stop,4.3
+dev,qwen25-coder-7b,5650c966150de6d3,jerryjliu/docjev,class,many,13,wrong_behaviour,wrong behaviour,,stop,4.0
+dev,qwen25-coder-7b,6265c79d44a08627,jerryjliu/docjev,function,many,3,wrong_behaviour,wrong behaviour,,stop,26.5
+dev,qwen25-coder-7b,659709134381e864,jerryjliu/docjev,function,many,3,pass,pass,,stop,3.1
+dev,qwen25-coder-7b,acbf98aa7379cec9,jerryjliu/docjev,function,few,1,pass,pass,,stop,3.1
+dev,codellama-7b,1c5691f5d478229b,jerryjliu/docjev,function,few,0,runtime:raised_in_generated,crash in generated code,AttributeError,stop,7.9
+dev,codellama-7b,42190234f1d26c2b,jerryjliu/docjev,function,many,8,repetition_loop,degenerate,,length,3.5
+dev,codellama-7b,50765f7bfa528967,jerryjliu/docjev,function,few,0,pass,pass,,stop,4.3
+dev,codellama-7b,5650c966150de6d3,jerryjliu/docjev,class,many,13,wrong_behaviour,wrong behaviour,,stop,4.0
+dev,codellama-7b,6265c79d44a08627,jerryjliu/docjev,function,many,3,pass,pass,,stop,34.9
+dev,codellama-7b,659709134381e864,jerryjliu/docjev,function,many,3,pass,pass,,stop,3.0
+dev,codellama-7b,acbf98aa7379cec9,jerryjliu/docjev,function,few,1,pass,pass,,stop,3.1
+dev,deepseek-coder-6.7b,1c5691f5d478229b,jerryjliu/docjev,function,few,0,wrong_behaviour,wrong behaviour,,stop,5.4
+dev,deepseek-coder-6.7b,42190234f1d26c2b,jerryjliu/docjev,function,many,8,syntax:genuine,syntax,,stop,
+dev,deepseek-coder-6.7b,50765f7bfa528967,jerryjliu/docjev,function,few,0,pass,pass,,stop,4.3
+dev,deepseek-coder-6.7b,5650c966150de6d3,jerryjliu/docjev,class,many,13,runtime:outside_generated,interface mismatch,KeyError,stop,4.0
+dev,deepseek-coder-6.7b,6265c79d44a08627,jerryjliu/docjev,function,many,3,wrong_behaviour,wrong behaviour,,stop,35.4
+dev,deepseek-coder-6.7b,659709134381e864,jerryjliu/docjev,function,many,3,pass,pass,,stop,3.1
+dev,deepseek-coder-6.7b,acbf98aa7379cec9,jerryjliu/docjev,function,few,1,pass,pass,,stop,3.1
+dev,llama31-8b,1c5691f5d478229b,jerryjliu/docjev,function,few,0,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.0
+dev,llama31-8b,42190234f1d26c2b,jerryjliu/docjev,function,many,8,runtime:deeper_via_generated,crash in generated code,JevDocsError,stop,3.2
+dev,llama31-8b,50765f7bfa528967,jerryjliu/docjev,function,few,0,pass,pass,,stop,4.3
+dev,llama31-8b,5650c966150de6d3,jerryjliu/docjev,class,many,13,runtime:outside_generated,interface mismatch,TypeError,stop,5.3
+dev,llama31-8b,6265c79d44a08627,jerryjliu/docjev,function,many,3,wrong_behaviour,wrong behaviour,,stop,34.7
+dev,llama31-8b,659709134381e864,jerryjliu/docjev,function,many,3,pass,pass,,stop,3.0
+dev,llama31-8b,acbf98aa7379cec9,jerryjliu/docjev,function,few,1,pass,pass,,stop,3.0
+dev,starcoder2-7b,1c5691f5d478229b,jerryjliu/docjev,function,few,0,runtime:raised_in_generated,crash in generated code,AttributeError,length,5.1
+dev,starcoder2-7b,42190234f1d26c2b,jerryjliu/docjev,function,many,8,runtime:deeper_via_generated,crash in generated code,JevDocsError,stop,3.4
+dev,starcoder2-7b,50765f7bfa528967,jerryjliu/docjev,function,few,0,pass,pass,,stop,4.3
+dev,starcoder2-7b,5650c966150de6d3,jerryjliu/docjev,class,many,13,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.7
+dev,starcoder2-7b,6265c79d44a08627,jerryjliu/docjev,function,many,3,wrong_behaviour,wrong behaviour,,stop,9.2
+dev,starcoder2-7b,659709134381e864,jerryjliu/docjev,function,many,3,pass,pass,,stop,3.1
+dev,starcoder2-7b,acbf98aa7379cec9,jerryjliu/docjev,function,few,1,pass,pass,,stop,3.1
+dev,codellama-7b,085b19e79150f8f0,maiphucgiang/codebuddy2api,function,many,4,runtime:outside_generated,interface mismatch,TypeError,stop,8.3
+dev,codellama-7b,23bc14ab1ea5d5ca,maiphucgiang/codebuddy2api,function,many,3,wrong_behaviour,wrong behaviour,,stop,5.3
+dev,codellama-7b,3284f103a260254d,maiphucgiang/codebuddy2api,class,few,4,wrong_behaviour,wrong behaviour,,stop,138.8
+dev,codellama-7b,3abd4d1a82b8dab7,maiphucgiang/codebuddy2api,class,few,5,wrong_behaviour,wrong behaviour,,stop,41.1
+dev,codellama-7b,51c93958c01ef202,maiphucgiang/codebuddy2api,class,few,7,runtime:outside_generated,interface mismatch,TimeoutError,stop,81.9
+dev,codellama-7b,626bbdc9062927fe,maiphucgiang/codebuddy2api,function,few,0,pass,pass,,stop,3.2
+dev,codellama-7b,6c0c19038f05a150,maiphucgiang/codebuddy2api,class,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,5.5
+dev,codellama-7b,7014729f6862fd12,maiphucgiang/codebuddy2api,function,few,1,wrong_behaviour,wrong behaviour,,stop,76.8
+dev,codellama-7b,7633e13567c5fae4,maiphucgiang/codebuddy2api,class,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,578.4
+dev,codellama-7b,8c0962d78f69745f,maiphucgiang/codebuddy2api,class,many,17,repetition_loop,degenerate,,length,
+dev,codellama-7b,9897fe5ae4899b7b,maiphucgiang/codebuddy2api,function,few,1,wrong_behaviour,wrong behaviour,,stop,4.2
+dev,codellama-7b,a1a367cff9ca2cee,maiphucgiang/codebuddy2api,class,few,2,wrong_behaviour,wrong behaviour,,stop,8.2
+dev,codellama-7b,a6b85188e9df9517,maiphucgiang/codebuddy2api,class,many,13,runtime:raised_in_generated,crash in generated code,UnboundLocalError,stop,86.9
+dev,codellama-7b,af2bc0549050a17c,maiphucgiang/codebuddy2api,function,many,5,timeout,timeout,,stop,600.0
+dev,codellama-7b,bfee63c69c015cfc,maiphucgiang/codebuddy2api,class,many,18,runtime:raised_in_generated,crash in generated code,AttributeError,stop,18.3
+dev,codellama-7b,c2eb9efab77e3d81,maiphucgiang/codebuddy2api,class,many,13,timeout,timeout,,stop,600.1
+dev,deepseek-coder-6.7b,085b19e79150f8f0,maiphucgiang/codebuddy2api,function,many,4,runtime:outside_generated,interface mismatch,TypeError,stop,4.1
+dev,deepseek-coder-6.7b,23bc14ab1ea5d5ca,maiphucgiang/codebuddy2api,function,many,3,wrong_behaviour,wrong behaviour,,stop,4.6
+dev,deepseek-coder-6.7b,3284f103a260254d,maiphucgiang/codebuddy2api,class,few,4,runtime:raised_in_generated,crash in generated code,ValueError,stop,47.8
+dev,deepseek-coder-6.7b,3abd4d1a82b8dab7,maiphucgiang/codebuddy2api,class,few,5,killed,timeout,,stop,392.0
+dev,deepseek-coder-6.7b,51c93958c01ef202,maiphucgiang/codebuddy2api,class,few,7,runtime:outside_generated,interface mismatch,TimeoutError,stop,88.5
+dev,deepseek-coder-6.7b,626bbdc9062927fe,maiphucgiang/codebuddy2api,function,few,0,pass,pass,,stop,3.1
+dev,deepseek-coder-6.7b,6c0c19038f05a150,maiphucgiang/codebuddy2api,class,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,5.5
+dev,deepseek-coder-6.7b,7014729f6862fd12,maiphucgiang/codebuddy2api,function,few,1,runtime:outside_generated,interface mismatch,UpstreamResponseError,stop,81.4
+dev,deepseek-coder-6.7b,7633e13567c5fae4,maiphucgiang/codebuddy2api,class,few,2,runtime:outside_generated,interface mismatch,ValueError,stop,214.8
+dev,deepseek-coder-6.7b,8c0962d78f69745f,maiphucgiang/codebuddy2api,class,many,17,timeout,timeout,,stop,600.0
+dev,deepseek-coder-6.7b,9897fe5ae4899b7b,maiphucgiang/codebuddy2api,function,few,1,wrong_behaviour,wrong behaviour,,stop,4.4
+dev,deepseek-coder-6.7b,a1a367cff9ca2cee,maiphucgiang/codebuddy2api,class,few,2,wrong_behaviour,wrong behaviour,,stop,8.1
+dev,deepseek-coder-6.7b,a6b85188e9df9517,maiphucgiang/codebuddy2api,class,many,13,wrong_behaviour,wrong behaviour,,stop,82.6
+dev,deepseek-coder-6.7b,af2bc0549050a17c,maiphucgiang/codebuddy2api,function,many,5,no_target,no code,,stop,
+dev,deepseek-coder-6.7b,bfee63c69c015cfc,maiphucgiang/codebuddy2api,class,many,18,runtime:deeper_via_generated,crash in generated code,TypeError,stop,19.3
+dev,deepseek-coder-6.7b,c2eb9efab77e3d81,maiphucgiang/codebuddy2api,class,many,13,runtime:outside_generated,interface mismatch,KeyError,stop,79.0
+dev,llama31-8b,085b19e79150f8f0,maiphucgiang/codebuddy2api,function,many,4,syntax:genuine,syntax,,stop,
+dev,llama31-8b,23bc14ab1ea5d5ca,maiphucgiang/codebuddy2api,function,many,3,wrong_behaviour,wrong behaviour,,stop,5.5
+dev,llama31-8b,3284f103a260254d,maiphucgiang/codebuddy2api,class,few,4,runtime:raised_in_generated,crash in generated code,ValueError,stop,47.7
+dev,llama31-8b,3abd4d1a82b8dab7,maiphucgiang/codebuddy2api,class,few,5,runtime:outside_generated,interface mismatch,AttributeError,stop,454.2
+dev,llama31-8b,51c93958c01ef202,maiphucgiang/codebuddy2api,class,few,7,runtime:outside_generated,interface mismatch,TimeoutError,stop,80.4
+dev,llama31-8b,626bbdc9062927fe,maiphucgiang/codebuddy2api,function,few,0,runtime:raised_in_generated,crash in generated code,KeyError,stop,4.1
+dev,llama31-8b,6c0c19038f05a150,maiphucgiang/codebuddy2api,class,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,5.5
+dev,llama31-8b,7014729f6862fd12,maiphucgiang/codebuddy2api,function,few,1,runtime:outside_generated,interface mismatch,UpstreamResponseError,stop,40.9
+dev,llama31-8b,7633e13567c5fae4,maiphucgiang/codebuddy2api,class,few,2,timeout,timeout,,stop,600.0
+dev,llama31-8b,8c0962d78f69745f,maiphucgiang/codebuddy2api,class,many,17,timeout,timeout,,stop,600.0
+dev,llama31-8b,9897fe5ae4899b7b,maiphucgiang/codebuddy2api,function,few,1,syntax:genuine,syntax,,stop,
+dev,llama31-8b,a1a367cff9ca2cee,maiphucgiang/codebuddy2api,class,few,2,runtime:outside_generated,interface mismatch,TypeError,stop,327.9
+dev,llama31-8b,a6b85188e9df9517,maiphucgiang/codebuddy2api,class,many,13,timeout,timeout,,stop,600.1
+dev,llama31-8b,af2bc0549050a17c,maiphucgiang/codebuddy2api,function,many,5,wrong_behaviour,wrong behaviour,,stop,41.4
+dev,llama31-8b,bfee63c69c015cfc,maiphucgiang/codebuddy2api,class,many,18,runtime:raised_in_generated,crash in generated code,TypeError,stop,19.0
+dev,llama31-8b,c2eb9efab77e3d81,maiphucgiang/codebuddy2api,class,many,13,timeout,timeout,,stop,600.1
+dev,qwen25-coder-7b,085b19e79150f8f0,maiphucgiang/codebuddy2api,function,many,4,runtime:outside_generated,interface mismatch,TypeError,stop,4.1
+dev,qwen25-coder-7b,23bc14ab1ea5d5ca,maiphucgiang/codebuddy2api,function,many,3,wrong_behaviour,wrong behaviour,,stop,5.7
+dev,qwen25-coder-7b,3284f103a260254d,maiphucgiang/codebuddy2api,class,few,4,runtime:raised_in_generated,crash in generated code,ValueError,stop,47.4
+dev,qwen25-coder-7b,3abd4d1a82b8dab7,maiphucgiang/codebuddy2api,class,few,5,runtime:outside_generated,interface mismatch,AttributeError,stop,468.7
+dev,qwen25-coder-7b,51c93958c01ef202,maiphucgiang/codebuddy2api,class,few,7,runtime:deeper_via_generated,crash in generated code,KeyError,stop,74.4
+dev,qwen25-coder-7b,626bbdc9062927fe,maiphucgiang/codebuddy2api,function,few,0,pass,pass,,stop,3.2
+dev,qwen25-coder-7b,6c0c19038f05a150,maiphucgiang/codebuddy2api,class,many,8,runtime:outside_generated,interface mismatch,JSONDecodeError,stop,8.1
+dev,qwen25-coder-7b,7014729f6862fd12,maiphucgiang/codebuddy2api,function,few,1,timeout,timeout,,stop,600.0
+dev,qwen25-coder-7b,7633e13567c5fae4,maiphucgiang/codebuddy2api,class,few,2,timeout,timeout,,stop,600.0
+dev,qwen25-coder-7b,8c0962d78f69745f,maiphucgiang/codebuddy2api,class,many,17,timeout,timeout,,stop,600.0
+dev,qwen25-coder-7b,9897fe5ae4899b7b,maiphucgiang/codebuddy2api,function,few,1,syntax:genuine,syntax,,stop,
+dev,qwen25-coder-7b,a1a367cff9ca2cee,maiphucgiang/codebuddy2api,class,few,2,wrong_behaviour,wrong behaviour,,stop,8.2
+dev,qwen25-coder-7b,a6b85188e9df9517,maiphucgiang/codebuddy2api,class,many,13,runtime:raised_in_generated,crash in generated code,TypeError,stop,83.0
+dev,qwen25-coder-7b,af2bc0549050a17c,maiphucgiang/codebuddy2api,function,many,5,wrong_behaviour,wrong behaviour,,stop,56.7
+dev,qwen25-coder-7b,bfee63c69c015cfc,maiphucgiang/codebuddy2api,class,many,18,runtime:raised_in_generated,crash in generated code,TypeError,stop,19.5
+dev,qwen25-coder-7b,c2eb9efab77e3d81,maiphucgiang/codebuddy2api,class,many,13,timeout,timeout,,stop,600.1
+dev,starcoder2-7b,085b19e79150f8f0,maiphucgiang/codebuddy2api,function,many,4,wrong_behaviour,wrong behaviour,,length,7.2
+dev,starcoder2-7b,23bc14ab1ea5d5ca,maiphucgiang/codebuddy2api,function,many,3,wrong_behaviour,wrong behaviour,,stop,5.0
+dev,starcoder2-7b,3284f103a260254d,maiphucgiang/codebuddy2api,class,few,4,wrong_behaviour,wrong behaviour,,stop,92.9
+dev,starcoder2-7b,3abd4d1a82b8dab7,maiphucgiang/codebuddy2api,class,few,5,wrong_behaviour,wrong behaviour,,stop,46.2
+dev,starcoder2-7b,51c93958c01ef202,maiphucgiang/codebuddy2api,class,few,7,runtime:outside_generated,interface mismatch,TimeoutError,stop,81.3
+dev,starcoder2-7b,626bbdc9062927fe,maiphucgiang/codebuddy2api,function,few,0,pass,pass,,stop,3.2
+dev,starcoder2-7b,6c0c19038f05a150,maiphucgiang/codebuddy2api,class,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,5.6
+dev,starcoder2-7b,7014729f6862fd12,maiphucgiang/codebuddy2api,function,few,1,wrong_behaviour,wrong behaviour,,stop,95.5
+dev,starcoder2-7b,7633e13567c5fae4,maiphucgiang/codebuddy2api,class,few,2,timeout,timeout,,stop,600.0
+dev,starcoder2-7b,8c0962d78f69745f,maiphucgiang/codebuddy2api,class,many,17,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,9897fe5ae4899b7b,maiphucgiang/codebuddy2api,function,few,1,wrong_behaviour,wrong behaviour,,stop,4.4
+dev,starcoder2-7b,a1a367cff9ca2cee,maiphucgiang/codebuddy2api,class,few,2,wrong_behaviour,wrong behaviour,,stop,8.8
+dev,starcoder2-7b,a6b85188e9df9517,maiphucgiang/codebuddy2api,class,many,13,wrong_behaviour,wrong behaviour,,stop,84.8
+dev,starcoder2-7b,af2bc0549050a17c,maiphucgiang/codebuddy2api,function,many,5,wrong_behaviour,wrong behaviour,,stop,59.0
+dev,starcoder2-7b,bfee63c69c015cfc,maiphucgiang/codebuddy2api,class,many,18,runtime:deeper_via_generated,crash in generated code,TypeError,stop,19.1
+dev,starcoder2-7b,c2eb9efab77e3d81,maiphucgiang/codebuddy2api,class,many,13,runtime:raised_in_generated,crash in generated code,KeyError,stop,320.6
+dev,qwen25-coder-7b,3170634a1720602f,mdowis/anansi,class,many,8,runtime:raised_in_generated,crash in generated code,ValueError,stop,3.1
+dev,qwen25-coder-7b,3c42a978566d8c47,mdowis/anansi,class,many,17,runtime:outside_generated,interface mismatch,AttributeError,stop,13.6
+dev,qwen25-coder-7b,5d8bcd2bf28cb915,mdowis/anansi,class,many,8,timeout,timeout,,stop,600.1
+dev,qwen25-coder-7b,aaa4a5e677d4f88e,mdowis/anansi,class,many,9,pass,pass,,stop,14.4
+dev,qwen25-coder-7b,bf7c6a0e15032b7d,mdowis/anansi,class,few,6,pass,pass,,stop,14.5
+dev,qwen25-coder-7b,c4f959e5b5421ee6,mdowis/anansi,class,few,5,pass,pass,,stop,13.1
+dev,qwen25-coder-7b,ee5f9a3ef886f176,mdowis/anansi,class,many,14,runtime:outside_generated,interface mismatch,TypeError,stop,3.9
+dev,codellama-7b,3170634a1720602f,mdowis/anansi,class,many,8,runtime:outside_generated,interface mismatch,TypeError,stop,3.1
+dev,codellama-7b,3c42a978566d8c47,mdowis/anansi,class,many,17,runtime:outside_generated,interface mismatch,KeyError,stop,15.7
+dev,codellama-7b,5d8bcd2bf28cb915,mdowis/anansi,class,many,8,runtime:raised_in_generated,crash in generated code,NameError,stop,2.7
+dev,codellama-7b,aaa4a5e677d4f88e,mdowis/anansi,class,many,9,pass,pass,,stop,14.7
+dev,codellama-7b,bf7c6a0e15032b7d,mdowis/anansi,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.2
+dev,codellama-7b,c4f959e5b5421ee6,mdowis/anansi,class,few,5,wrong_behaviour,wrong behaviour,,stop,8.1
+dev,codellama-7b,ee5f9a3ef886f176,mdowis/anansi,class,many,14,runtime:outside_generated,interface mismatch,TypeError,stop,3.9
+dev,deepseek-coder-6.7b,3170634a1720602f,mdowis/anansi,class,many,8,runtime:outside_generated,interface mismatch,SelectorSyntaxError,stop,2.6
+dev,deepseek-coder-6.7b,3c42a978566d8c47,mdowis/anansi,class,many,17,runtime:outside_generated,interface mismatch,AttributeError,stop,13.6
+dev,deepseek-coder-6.7b,5d8bcd2bf28cb915,mdowis/anansi,class,many,8,runtime:raised_in_generated,crash in generated code,NameError,stop,2.6
+dev,deepseek-coder-6.7b,aaa4a5e677d4f88e,mdowis/anansi,class,many,9,pass,pass,,stop,14.6
+dev,deepseek-coder-6.7b,bf7c6a0e15032b7d,mdowis/anansi,class,few,6,wrong_behaviour,wrong behaviour,,stop,14.7
+dev,deepseek-coder-6.7b,c4f959e5b5421ee6,mdowis/anansi,class,few,5,wrong_behaviour,wrong behaviour,,stop,8.1
+dev,deepseek-coder-6.7b,ee5f9a3ef886f176,mdowis/anansi,class,many,14,runtime:outside_generated,interface mismatch,TypeError,stop,4.0
+dev,llama31-8b,3170634a1720602f,mdowis/anansi,class,many,8,runtime:outside_generated,interface mismatch,SelectorSyntaxError,stop,2.6
+dev,llama31-8b,3c42a978566d8c47,mdowis/anansi,class,many,17,wrong_behaviour,wrong behaviour,,stop,18.2
+dev,llama31-8b,5d8bcd2bf28cb915,mdowis/anansi,class,many,8,wrong_behaviour,wrong behaviour,,stop,3.6
+dev,llama31-8b,aaa4a5e677d4f88e,mdowis/anansi,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,3.5
+dev,llama31-8b,bf7c6a0e15032b7d,mdowis/anansi,class,few,6,wrong_behaviour,wrong behaviour,,stop,14.7
+dev,llama31-8b,c4f959e5b5421ee6,mdowis/anansi,class,few,5,wrong_behaviour,wrong behaviour,,stop,8.1
+dev,llama31-8b,ee5f9a3ef886f176,mdowis/anansi,class,many,14,runtime:outside_generated,interface mismatch,ProgrammingError,stop,4.2
+dev,starcoder2-7b,3170634a1720602f,mdowis/anansi,class,many,8,runtime:raised_in_generated,crash in generated code,AttributeError,stop,10.4
+dev,starcoder2-7b,3c42a978566d8c47,mdowis/anansi,class,many,17,wrong_behaviour,wrong behaviour,,stop,18.0
+dev,starcoder2-7b,5d8bcd2bf28cb915,mdowis/anansi,class,many,8,wrong_behaviour,wrong behaviour,,stop,3.5
+dev,starcoder2-7b,aaa4a5e677d4f88e,mdowis/anansi,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,3.4
+dev,starcoder2-7b,bf7c6a0e15032b7d,mdowis/anansi,class,few,6,runtime:raised_in_generated,crash in generated code,TypeError,stop,3.8
+dev,starcoder2-7b,c4f959e5b5421ee6,mdowis/anansi,class,few,5,wrong_behaviour,wrong behaviour,,stop,8.0
+dev,starcoder2-7b,ee5f9a3ef886f176,mdowis/anansi,class,many,14,runtime:raised_in_generated,crash in generated code,NameError,stop,2.5
+dev,qwen25-coder-7b,d3e96968818a5a29,nodemaven/nodemaven-python,class,many,10,wrong_behaviour,wrong behaviour,,stop,2.5
+dev,codellama-7b,d3e96968818a5a29,nodemaven/nodemaven-python,class,many,10,wrong_behaviour,wrong behaviour,,stop,2.6
+dev,deepseek-coder-6.7b,d3e96968818a5a29,nodemaven/nodemaven-python,class,many,10,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,llama31-8b,d3e96968818a5a29,nodemaven/nodemaven-python,class,many,10,runtime:raised_in_generated,crash in generated code,KeyError,stop,12.8
+dev,starcoder2-7b,d3e96968818a5a29,nodemaven/nodemaven-python,class,many,10,runtime:raised_in_generated,crash in generated code,FrozenInstanceError,stop,49.8
+dev,qwen25-coder-7b,1eb6a37364484db4,poleHansen/baibaiAIGC,function,few,1,wrong_behaviour,wrong behaviour,,stop,29.5
+dev,qwen25-coder-7b,20d08c0e3783eb5c,poleHansen/baibaiAIGC,function,few,0,pass,pass,,stop,28.3
+dev,qwen25-coder-7b,52e3ba83ad33ceff,poleHansen/baibaiAIGC,function,many,3,pass,pass,,stop,1.5
+dev,qwen25-coder-7b,569feaff7603c413,poleHansen/baibaiAIGC,function,many,8,pass,pass,,stop,28.1
+dev,qwen25-coder-7b,976b37291cb2eb69,poleHansen/baibaiAIGC,function,few,0,pass,pass,,stop,28.2
+dev,qwen25-coder-7b,e9a9f888d123e337,poleHansen/baibaiAIGC,function,many,4,pass,pass,,stop,28.3
+dev,codellama-7b,1eb6a37364484db4,poleHansen/baibaiAIGC,function,few,1,wrong_behaviour,wrong behaviour,,stop,31.0
+dev,codellama-7b,20d08c0e3783eb5c,poleHansen/baibaiAIGC,function,few,0,pass,pass,,stop,28.8
+dev,codellama-7b,52e3ba83ad33ceff,poleHansen/baibaiAIGC,function,many,3,pass,pass,,stop,1.6
+dev,codellama-7b,569feaff7603c413,poleHansen/baibaiAIGC,function,many,8,runtime:outside_generated,interface mismatch,UnicodeDecodeError,stop,29.7
+dev,codellama-7b,976b37291cb2eb69,poleHansen/baibaiAIGC,function,few,0,pass,pass,,stop,28.7
+dev,codellama-7b,e9a9f888d123e337,poleHansen/baibaiAIGC,function,many,4,pass,pass,,stop,28.7
+dev,deepseek-coder-6.7b,1eb6a37364484db4,poleHansen/baibaiAIGC,function,few,1,wrong_behaviour,wrong behaviour,,stop,28.7
+dev,deepseek-coder-6.7b,20d08c0e3783eb5c,poleHansen/baibaiAIGC,function,few,0,pass,pass,,stop,28.7
+dev,deepseek-coder-6.7b,52e3ba83ad33ceff,poleHansen/baibaiAIGC,function,many,3,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,569feaff7603c413,poleHansen/baibaiAIGC,function,many,8,runtime:outside_generated,interface mismatch,UnicodeDecodeError,stop,28.7
+dev,deepseek-coder-6.7b,976b37291cb2eb69,poleHansen/baibaiAIGC,function,few,0,pass,pass,,stop,28.5
+dev,deepseek-coder-6.7b,e9a9f888d123e337,poleHansen/baibaiAIGC,function,many,4,pass,pass,,stop,28.7
+dev,llama31-8b,1eb6a37364484db4,poleHansen/baibaiAIGC,function,few,1,wrong_behaviour,wrong behaviour,,stop,28.8
+dev,llama31-8b,20d08c0e3783eb5c,poleHansen/baibaiAIGC,function,few,0,pass,pass,,stop,28.7
+dev,llama31-8b,52e3ba83ad33ceff,poleHansen/baibaiAIGC,function,many,3,pass,pass,,stop,1.6
+dev,llama31-8b,569feaff7603c413,poleHansen/baibaiAIGC,function,many,8,runtime:outside_generated,interface mismatch,AttributeError,stop,28.6
+dev,llama31-8b,976b37291cb2eb69,poleHansen/baibaiAIGC,function,few,0,pass,pass,,stop,28.5
+dev,llama31-8b,e9a9f888d123e337,poleHansen/baibaiAIGC,function,many,4,wrong_behaviour,wrong behaviour,,stop,29.0
+dev,starcoder2-7b,1eb6a37364484db4,poleHansen/baibaiAIGC,function,few,1,wrong_behaviour,wrong behaviour,,stop,31.7
+dev,starcoder2-7b,20d08c0e3783eb5c,poleHansen/baibaiAIGC,function,few,0,pass,pass,,stop,29.0
+dev,starcoder2-7b,52e3ba83ad33ceff,poleHansen/baibaiAIGC,function,many,3,pass,pass,,length,1.7
+dev,starcoder2-7b,569feaff7603c413,poleHansen/baibaiAIGC,function,many,8,runtime:raised_in_generated,crash in generated code,TypeError,length,28.8
+dev,starcoder2-7b,976b37291cb2eb69,poleHansen/baibaiAIGC,function,few,0,pass,pass,,stop,28.7
+dev,starcoder2-7b,e9a9f888d123e337,poleHansen/baibaiAIGC,function,many,4,wrong_behaviour,wrong behaviour,,stop,28.9
+dev,qwen25-coder-7b,2be3c1089b93102b,public-clis/twitter-cli,function,many,6,wrong_behaviour,wrong behaviour,,stop,4.2
+dev,qwen25-coder-7b,53a5dd0bc93a04ad,public-clis/twitter-cli,function,few,0,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,qwen25-coder-7b,81c7b8ff74451172,public-clis/twitter-cli,function,many,3,pass,pass,,stop,2.5
+dev,qwen25-coder-7b,8fbced3244f03fe3,public-clis/twitter-cli,function,many,3,runtime:outside_generated,interface mismatch,ScannerError,stop,3.6
+dev,qwen25-coder-7b,a25e1cb8f5eb599f,public-clis/twitter-cli,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.2
+dev,qwen25-coder-7b,e94ae401aef21bfb,public-clis/twitter-cli,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.2
+dev,codellama-7b,2be3c1089b93102b,public-clis/twitter-cli,function,many,6,wrong_behaviour,wrong behaviour,,stop,4.4
+dev,codellama-7b,53a5dd0bc93a04ad,public-clis/twitter-cli,function,few,0,wrong_behaviour,wrong behaviour,,stop,2.0
+dev,codellama-7b,81c7b8ff74451172,public-clis/twitter-cli,function,many,3,pass,pass,,stop,2.7
+dev,codellama-7b,8fbced3244f03fe3,public-clis/twitter-cli,function,many,3,pass,pass,,stop,2.6
+dev,codellama-7b,a25e1cb8f5eb599f,public-clis/twitter-cli,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,codellama-7b,e94ae401aef21bfb,public-clis/twitter-cli,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,deepseek-coder-6.7b,2be3c1089b93102b,public-clis/twitter-cli,function,many,6,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,deepseek-coder-6.7b,53a5dd0bc93a04ad,public-clis/twitter-cli,function,few,0,pass,pass,,stop,2.0
+dev,deepseek-coder-6.7b,81c7b8ff74451172,public-clis/twitter-cli,function,many,3,pass,pass,,stop,2.3
+dev,deepseek-coder-6.7b,8fbced3244f03fe3,public-clis/twitter-cli,function,many,3,pass,pass,,stop,2.5
+dev,deepseek-coder-6.7b,a25e1cb8f5eb599f,public-clis/twitter-cli,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,deepseek-coder-6.7b,e94ae401aef21bfb,public-clis/twitter-cli,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,llama31-8b,2be3c1089b93102b,public-clis/twitter-cli,function,many,6,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,llama31-8b,53a5dd0bc93a04ad,public-clis/twitter-cli,function,few,0,wrong_behaviour,wrong behaviour,,stop,2.2
+dev,llama31-8b,81c7b8ff74451172,public-clis/twitter-cli,function,many,3,pass,pass,,stop,2.3
+dev,llama31-8b,8fbced3244f03fe3,public-clis/twitter-cli,function,many,3,pass,pass,,stop,2.5
+dev,llama31-8b,a25e1cb8f5eb599f,public-clis/twitter-cli,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,llama31-8b,e94ae401aef21bfb,public-clis/twitter-cli,function,few,2,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,starcoder2-7b,2be3c1089b93102b,public-clis/twitter-cli,function,many,6,wrong_behaviour,wrong behaviour,,stop,3.9
+dev,starcoder2-7b,53a5dd0bc93a04ad,public-clis/twitter-cli,function,few,0,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,starcoder2-7b,81c7b8ff74451172,public-clis/twitter-cli,function,many,3,pass,pass,,length,2.9
+dev,starcoder2-7b,8fbced3244f03fe3,public-clis/twitter-cli,function,many,3,pass,pass,,length,3.0
+dev,starcoder2-7b,a25e1cb8f5eb599f,public-clis/twitter-cli,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,starcoder2-7b,e94ae401aef21bfb,public-clis/twitter-cli,function,few,2,runtime:raised_in_generated,crash in generated code,TypeError,length,2.5
+dev,qwen25-coder-7b,132a84a0413470ea,rockbenben/free-llm-intel,function,few,0,pass,pass,,stop,3.3
+dev,qwen25-coder-7b,2aa9e0f0159af260,rockbenben/free-llm-intel,function,many,3,wrong_behaviour,wrong behaviour,,stop,3.3
+dev,qwen25-coder-7b,43fbb373951d3f18,rockbenben/free-llm-intel,class,few,6,wrong_behaviour,wrong behaviour,,stop,3.6
+dev,qwen25-coder-7b,636551f57266c668,rockbenben/free-llm-intel,class,many,17,wrong_behaviour,wrong behaviour,,stop,5.6
+dev,qwen25-coder-7b,93c227f796bc580d,rockbenben/free-llm-intel,class,many,13,repetition_loop,degenerate,,length,
+dev,qwen25-coder-7b,94ec2b000fa6a1ba,rockbenben/free-llm-intel,function,few,0,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,qwen25-coder-7b,9fe86560296b91d1,rockbenben/free-llm-intel,function,many,3,runtime:deeper_via_generated,crash in generated code,AiReviewError,stop,2.8
+dev,qwen25-coder-7b,a2e28c679b795d45,rockbenben/free-llm-intel,class,few,7,runtime:outside_generated,interface mismatch,AttributeError,stop,5.4
+dev,qwen25-coder-7b,ac1dc3c311096a52,rockbenben/free-llm-intel,function,many,12,pass,pass,,stop,2.5
+dev,qwen25-coder-7b,f5e7eca7dff4f04f,rockbenben/free-llm-intel,function,few,1,wrong_behaviour,wrong behaviour,,stop,13.0
+dev,codellama-7b,132a84a0413470ea,rockbenben/free-llm-intel,function,few,0,syntax:genuine,syntax,,stop,
+dev,codellama-7b,2aa9e0f0159af260,rockbenben/free-llm-intel,function,many,3,wrong_behaviour,wrong behaviour,,stop,5.2
+dev,codellama-7b,43fbb373951d3f18,rockbenben/free-llm-intel,class,few,6,truncated,degenerate,,length,
+dev,codellama-7b,636551f57266c668,rockbenben/free-llm-intel,class,many,17,truncated,degenerate,,length,7.6
+dev,codellama-7b,93c227f796bc580d,rockbenben/free-llm-intel,class,many,13,syntax:prose_answer,no code,,stop,
+dev,codellama-7b,94ec2b000fa6a1ba,rockbenben/free-llm-intel,function,few,0,wrong_behaviour,wrong behaviour,,stop,2.6
+dev,codellama-7b,9fe86560296b91d1,rockbenben/free-llm-intel,function,many,3,syntax:prose_answer,no code,,stop,
+dev,codellama-7b,a2e28c679b795d45,rockbenben/free-llm-intel,class,few,7,runtime:outside_generated,interface mismatch,AttributeError,stop,10.3
+dev,codellama-7b,ac1dc3c311096a52,rockbenben/free-llm-intel,function,many,12,wrong_behaviour,wrong behaviour,,stop,2.9
+dev,codellama-7b,f5e7eca7dff4f04f,rockbenben/free-llm-intel,function,few,1,wrong_behaviour,wrong behaviour,,stop,14.1
+dev,deepseek-coder-6.7b,132a84a0413470ea,rockbenben/free-llm-intel,function,few,0,pass,pass,,stop,2.4
+dev,deepseek-coder-6.7b,2aa9e0f0159af260,rockbenben/free-llm-intel,function,many,3,runtime:outside_generated,interface mismatch,AttributeError,stop,5.5
+dev,deepseek-coder-6.7b,43fbb373951d3f18,rockbenben/free-llm-intel,class,few,6,wrong_behaviour,wrong behaviour,,stop,3.4
+dev,deepseek-coder-6.7b,636551f57266c668,rockbenben/free-llm-intel,class,many,17,wrong_behaviour,wrong behaviour,,stop,3.7
+dev,deepseek-coder-6.7b,93c227f796bc580d,rockbenben/free-llm-intel,class,many,13,wrong_behaviour,wrong behaviour,,stop,2.6
+dev,deepseek-coder-6.7b,94ec2b000fa6a1ba,rockbenben/free-llm-intel,function,few,0,wrong_behaviour,wrong behaviour,,stop,2.6
+dev,deepseek-coder-6.7b,9fe86560296b91d1,rockbenben/free-llm-intel,function,many,3,no_target,no code,,stop,
+dev,deepseek-coder-6.7b,a2e28c679b795d45,rockbenben/free-llm-intel,class,few,7,runtime:outside_generated,interface mismatch,AttributeError,stop,9.0
+dev,deepseek-coder-6.7b,ac1dc3c311096a52,rockbenben/free-llm-intel,function,many,12,pass,pass,,stop,2.4
+dev,deepseek-coder-6.7b,f5e7eca7dff4f04f,rockbenben/free-llm-intel,function,few,1,wrong_behaviour,wrong behaviour,,stop,12.8
+dev,llama31-8b,132a84a0413470ea,rockbenben/free-llm-intel,function,few,0,runtime:raised_in_generated,crash in generated code,TypeError,stop,3.8
+dev,llama31-8b,2aa9e0f0159af260,rockbenben/free-llm-intel,function,many,3,runtime:outside_generated,interface mismatch,AttributeError,stop,3.7
+dev,llama31-8b,43fbb373951d3f18,rockbenben/free-llm-intel,class,few,6,wrong_behaviour,wrong behaviour,,stop,3.4
+dev,llama31-8b,636551f57266c668,rockbenben/free-llm-intel,class,many,17,wrong_behaviour,wrong behaviour,,stop,5.4
+dev,llama31-8b,93c227f796bc580d,rockbenben/free-llm-intel,class,many,13,repetition_loop,degenerate,,length,
+dev,llama31-8b,94ec2b000fa6a1ba,rockbenben/free-llm-intel,function,few,0,runtime:raised_in_generated,crash in generated code,TypeError,stop,2.6
+dev,llama31-8b,9fe86560296b91d1,rockbenben/free-llm-intel,function,many,3,runtime:raised_in_generated,crash in generated code,TypeError,stop,2.7
+dev,llama31-8b,a2e28c679b795d45,rockbenben/free-llm-intel,class,few,7,runtime:outside_generated,interface mismatch,AttributeError,stop,10.4
+dev,llama31-8b,ac1dc3c311096a52,rockbenben/free-llm-intel,function,many,12,wrong_behaviour,wrong behaviour,,stop,3.7
+dev,llama31-8b,f5e7eca7dff4f04f,rockbenben/free-llm-intel,function,few,1,wrong_behaviour,wrong behaviour,,stop,13.8
+dev,starcoder2-7b,132a84a0413470ea,rockbenben/free-llm-intel,function,few,0,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,2aa9e0f0159af260,rockbenben/free-llm-intel,function,many,3,wrong_behaviour,wrong behaviour,,stop,4.0
+dev,starcoder2-7b,43fbb373951d3f18,rockbenben/free-llm-intel,class,few,6,wrong_behaviour,wrong behaviour,,stop,3.6
+dev,starcoder2-7b,636551f57266c668,rockbenben/free-llm-intel,class,many,17,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,93c227f796bc580d,rockbenben/free-llm-intel,class,many,13,syntax:genuine,syntax,,stop,
+dev,starcoder2-7b,94ec2b000fa6a1ba,rockbenben/free-llm-intel,function,few,0,wrong_behaviour,wrong behaviour,,length,2.7
+dev,starcoder2-7b,9fe86560296b91d1,rockbenben/free-llm-intel,function,many,3,runtime:raised_in_generated,crash in generated code,NameError,stop,2.8
+dev,starcoder2-7b,a2e28c679b795d45,rockbenben/free-llm-intel,class,few,7,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,ac1dc3c311096a52,rockbenben/free-llm-intel,function,many,12,wrong_behaviour,wrong behaviour,,stop,3.9
+dev,starcoder2-7b,f5e7eca7dff4f04f,rockbenben/free-llm-intel,function,few,1,wrong_behaviour,wrong behaviour,,stop,14.0
+dev,qwen25-coder-7b,0e31a62303c7f8af,rushindrasinha/youtube-shorts-pipeline,function,few,1,pass,pass,,stop,5.4
+dev,qwen25-coder-7b,1fdc1374b2e9f262,rushindrasinha/youtube-shorts-pipeline,function,many,10,pass,pass,,stop,1.7
+dev,qwen25-coder-7b,5d285b1566394e6f,rushindrasinha/youtube-shorts-pipeline,function,many,4,pass,pass,,stop,3.1
+dev,qwen25-coder-7b,6a86d6daea057963,rushindrasinha/youtube-shorts-pipeline,function,many,4,pass,pass,,stop,2.1
+dev,qwen25-coder-7b,83e8714bbb7e0ed0,rushindrasinha/youtube-shorts-pipeline,function,few,1,runtime:raised_in_generated,crash in generated code,TypeError,stop,2.2
+dev,qwen25-coder-7b,98e0fff0c8b97782,rushindrasinha/youtube-shorts-pipeline,function,few,1,pass,pass,,stop,1.7
+dev,qwen25-coder-7b,b7dac311345483b8,rushindrasinha/youtube-shorts-pipeline,class,few,4,runtime:raised_in_generated,crash in generated code,TypeError,stop,2.1
+dev,qwen25-coder-7b,ec1a7a0997d2c96b,rushindrasinha/youtube-shorts-pipeline,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.7
+dev,codellama-7b,0e31a62303c7f8af,rushindrasinha/youtube-shorts-pipeline,function,few,1,pass,pass,,stop,5.3
+dev,codellama-7b,1fdc1374b2e9f262,rushindrasinha/youtube-shorts-pipeline,function,many,10,runtime:raised_in_generated,crash in generated code,ValueError,stop,10.6
+dev,codellama-7b,5d285b1566394e6f,rushindrasinha/youtube-shorts-pipeline,function,many,4,pass,pass,,stop,2.2
+dev,codellama-7b,6a86d6daea057963,rushindrasinha/youtube-shorts-pipeline,function,many,4,runtime:raised_in_generated,crash in generated code,NameError,stop,2.0
+dev,codellama-7b,83e8714bbb7e0ed0,rushindrasinha/youtube-shorts-pipeline,function,few,1,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.9
+dev,codellama-7b,98e0fff0c8b97782,rushindrasinha/youtube-shorts-pipeline,function,few,1,runtime:raised_in_generated,crash in generated code,ValueError,stop,1.6
+dev,codellama-7b,b7dac311345483b8,rushindrasinha/youtube-shorts-pipeline,class,few,4,runtime:deeper_via_generated,crash in generated code,Other,stop,2.0
+dev,codellama-7b,ec1a7a0997d2c96b,rushindrasinha/youtube-shorts-pipeline,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,deepseek-coder-6.7b,0e31a62303c7f8af,rushindrasinha/youtube-shorts-pipeline,function,few,1,runtime:raised_in_generated,crash in generated code,ValueError,stop,1.6
+dev,deepseek-coder-6.7b,1fdc1374b2e9f262,rushindrasinha/youtube-shorts-pipeline,function,many,10,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,5d285b1566394e6f,rushindrasinha/youtube-shorts-pipeline,function,many,4,pass,pass,,stop,1.9
+dev,deepseek-coder-6.7b,6a86d6daea057963,rushindrasinha/youtube-shorts-pipeline,function,many,4,runtime:deeper_via_generated,crash in generated code,RuntimeError,stop,1.9
+dev,deepseek-coder-6.7b,83e8714bbb7e0ed0,rushindrasinha/youtube-shorts-pipeline,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.9
+dev,deepseek-coder-6.7b,98e0fff0c8b97782,rushindrasinha/youtube-shorts-pipeline,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,deepseek-coder-6.7b,b7dac311345483b8,rushindrasinha/youtube-shorts-pipeline,class,few,4,runtime:deeper_via_generated,crash in generated code,Other,stop,2.0
+dev,deepseek-coder-6.7b,ec1a7a0997d2c96b,rushindrasinha/youtube-shorts-pipeline,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.6
+dev,llama31-8b,0e31a62303c7f8af,rushindrasinha/youtube-shorts-pipeline,function,few,1,pass,pass,,stop,1.6
+dev,llama31-8b,1fdc1374b2e9f262,rushindrasinha/youtube-shorts-pipeline,function,many,10,pass,pass,,stop,1.6
+dev,llama31-8b,5d285b1566394e6f,rushindrasinha/youtube-shorts-pipeline,function,many,4,pass,pass,,stop,16.0
+dev,llama31-8b,6a86d6daea057963,rushindrasinha/youtube-shorts-pipeline,function,many,4,pass,pass,,stop,1.9
+dev,llama31-8b,83e8714bbb7e0ed0,rushindrasinha/youtube-shorts-pipeline,function,few,1,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.9
+dev,llama31-8b,98e0fff0c8b97782,rushindrasinha/youtube-shorts-pipeline,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,llama31-8b,b7dac311345483b8,rushindrasinha/youtube-shorts-pipeline,class,few,4,runtime:deeper_via_generated,crash in generated code,Other,stop,2.0
+dev,llama31-8b,ec1a7a0997d2c96b,rushindrasinha/youtube-shorts-pipeline,class,few,3,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,starcoder2-7b,0e31a62303c7f8af,rushindrasinha/youtube-shorts-pipeline,function,few,1,pass,pass,,stop,3.8
+dev,starcoder2-7b,1fdc1374b2e9f262,rushindrasinha/youtube-shorts-pipeline,function,many,10,runtime:raised_in_generated,crash in generated code,RuntimeError,stop,10.7
+dev,starcoder2-7b,5d285b1566394e6f,rushindrasinha/youtube-shorts-pipeline,function,many,4,pass,pass,,stop,4.6
+dev,starcoder2-7b,6a86d6daea057963,rushindrasinha/youtube-shorts-pipeline,function,many,4,runtime:raised_in_generated,crash in generated code,NameError,stop,2.1
+dev,starcoder2-7b,83e8714bbb7e0ed0,rushindrasinha/youtube-shorts-pipeline,function,few,1,runtime:raised_in_generated,crash in generated code,TypeError,stop,2.0
+dev,starcoder2-7b,98e0fff0c8b97782,rushindrasinha/youtube-shorts-pipeline,function,few,1,runtime:deeper_via_generated,crash in generated code,TypeError,stop,1.6
+dev,starcoder2-7b,b7dac311345483b8,rushindrasinha/youtube-shorts-pipeline,class,few,4,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.9
+dev,starcoder2-7b,ec1a7a0997d2c96b,rushindrasinha/youtube-shorts-pipeline,class,few,3,runtime:raised_in_generated,crash in generated code,AttributeError,stop,1.7
+dev,qwen25-coder-7b,1e936c08a64a6c4f,simonlin1212/TradingAgents-astock,class,few,6,runtime:outside_generated,interface mismatch,TypeError,stop,15.3
+dev,qwen25-coder-7b,2490326da8428457,simonlin1212/TradingAgents-astock,function,many,4,wrong_behaviour,wrong behaviour,,stop,5.7
+dev,qwen25-coder-7b,263f44563db709c2,simonlin1212/TradingAgents-astock,class,few,2,runtime:outside_generated,interface mismatch,KeyError,stop,5.5
+dev,qwen25-coder-7b,2aa63f52a0dbb711,simonlin1212/TradingAgents-astock,class,few,3,runtime:outside_generated,interface mismatch,TypeError,stop,9.1
+dev,qwen25-coder-7b,50d7a4b9a275d5d0,simonlin1212/TradingAgents-astock,class,many,9,runtime:raised_in_generated,crash in generated code,TypeError,stop,3.7
+dev,qwen25-coder-7b,6da92ecca7e0e4d6,simonlin1212/TradingAgents-astock,function,many,6,pass,pass,,stop,3.6
+dev,qwen25-coder-7b,85108f48a329c868,simonlin1212/TradingAgents-astock,class,many,13,runtime:raised_in_generated,crash in generated code,ValueError,stop,11.6
+dev,qwen25-coder-7b,cfa7347b0cc1e573,simonlin1212/TradingAgents-astock,class,few,3,pass,pass,,stop,8.8
+dev,qwen25-coder-7b,d5720383677eed64,simonlin1212/TradingAgents-astock,class,many,8,wrong_behaviour,wrong behaviour,,stop,9.5
+dev,qwen25-coder-7b,eac88822c88a90c9,simonlin1212/TradingAgents-astock,function,many,3,wrong_behaviour,wrong behaviour,,stop,7.9
+dev,codellama-7b,1e936c08a64a6c4f,simonlin1212/TradingAgents-astock,class,few,6,wrong_behaviour,wrong behaviour,,stop,22.4
+dev,codellama-7b,2490326da8428457,simonlin1212/TradingAgents-astock,function,many,4,wrong_behaviour,wrong behaviour,,stop,5.2
+dev,codellama-7b,263f44563db709c2,simonlin1212/TradingAgents-astock,class,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.1
+dev,codellama-7b,2aa63f52a0dbb711,simonlin1212/TradingAgents-astock,class,few,3,runtime:outside_generated,interface mismatch,TypeError,stop,8.6
+dev,codellama-7b,50d7a4b9a275d5d0,simonlin1212/TradingAgents-astock,class,many,9,runtime:deeper_via_generated,crash in generated code,TypeError,stop,3.5
+dev,codellama-7b,6da92ecca7e0e4d6,simonlin1212/TradingAgents-astock,function,many,6,pass,pass,,stop,6.3
+dev,codellama-7b,85108f48a329c868,simonlin1212/TradingAgents-astock,class,many,13,runtime:raised_in_generated,crash in generated code,KeyError,stop,10.8
+dev,codellama-7b,cfa7347b0cc1e573,simonlin1212/TradingAgents-astock,class,few,3,pass,pass,,stop,8.3
+dev,codellama-7b,d5720383677eed64,simonlin1212/TradingAgents-astock,class,many,8,runtime:outside_generated,interface mismatch,AttributeError,stop,8.6
+dev,codellama-7b,eac88822c88a90c9,simonlin1212/TradingAgents-astock,function,many,3,syntax:genuine,syntax,,stop,
+dev,deepseek-coder-6.7b,1e936c08a64a6c4f,simonlin1212/TradingAgents-astock,class,few,6,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,14.6
+dev,deepseek-coder-6.7b,2490326da8428457,simonlin1212/TradingAgents-astock,function,many,4,wrong_behaviour,wrong behaviour,,stop,5.2
+dev,deepseek-coder-6.7b,263f44563db709c2,simonlin1212/TradingAgents-astock,class,few,2,runtime:outside_generated,interface mismatch,KeyError,stop,5.1
+dev,deepseek-coder-6.7b,2aa63f52a0dbb711,simonlin1212/TradingAgents-astock,class,few,3,runtime:outside_generated,interface mismatch,TypeError,stop,8.7
+dev,deepseek-coder-6.7b,50d7a4b9a275d5d0,simonlin1212/TradingAgents-astock,class,many,9,runtime:raised_in_generated,crash in generated code,TypeError,stop,5.1
+dev,deepseek-coder-6.7b,6da92ecca7e0e4d6,simonlin1212/TradingAgents-astock,function,many,6,pass,pass,,stop,6.3
+dev,deepseek-coder-6.7b,85108f48a329c868,simonlin1212/TradingAgents-astock,class,many,13,runtime:raised_in_generated,crash in generated code,TypeError,stop,10.9
+dev,deepseek-coder-6.7b,cfa7347b0cc1e573,simonlin1212/TradingAgents-astock,class,few,3,pass,pass,,stop,8.3
+dev,deepseek-coder-6.7b,d5720383677eed64,simonlin1212/TradingAgents-astock,class,many,8,wrong_behaviour,wrong behaviour,,stop,8.8
+dev,deepseek-coder-6.7b,eac88822c88a90c9,simonlin1212/TradingAgents-astock,function,many,3,wrong_behaviour,wrong behaviour,,stop,7.3
+dev,llama31-8b,1e936c08a64a6c4f,simonlin1212/TradingAgents-astock,class,few,6,wrong_behaviour,wrong behaviour,,stop,14.7
+dev,llama31-8b,2490326da8428457,simonlin1212/TradingAgents-astock,function,many,4,wrong_behaviour,wrong behaviour,,stop,5.2
+dev,llama31-8b,263f44563db709c2,simonlin1212/TradingAgents-astock,class,few,2,runtime:outside_generated,interface mismatch,KeyError,stop,5.1
+dev,llama31-8b,2aa63f52a0dbb711,simonlin1212/TradingAgents-astock,class,few,3,runtime:outside_generated,interface mismatch,TypeError,stop,8.6
+dev,llama31-8b,50d7a4b9a275d5d0,simonlin1212/TradingAgents-astock,class,many,9,runtime:outside_generated,interface mismatch,RecursionError,stop,100.3
+dev,llama31-8b,6da92ecca7e0e4d6,simonlin1212/TradingAgents-astock,function,many,6,pass,pass,,stop,6.3
+dev,llama31-8b,85108f48a329c868,simonlin1212/TradingAgents-astock,class,many,13,runtime:raised_in_generated,crash in generated code,ValueError,stop,10.9
+dev,llama31-8b,cfa7347b0cc1e573,simonlin1212/TradingAgents-astock,class,few,3,pass,pass,,stop,8.3
+dev,llama31-8b,d5720383677eed64,simonlin1212/TradingAgents-astock,class,many,8,runtime:deeper_via_generated,crash in generated code,ValueError,stop,8.9
+dev,llama31-8b,eac88822c88a90c9,simonlin1212/TradingAgents-astock,function,many,3,wrong_behaviour,wrong behaviour,,stop,7.5
+dev,starcoder2-7b,1e936c08a64a6c4f,simonlin1212/TradingAgents-astock,class,few,6,runtime:raised_in_generated,crash in generated code,AttributeError,stop,21.6
+dev,starcoder2-7b,2490326da8428457,simonlin1212/TradingAgents-astock,function,many,4,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,263f44563db709c2,simonlin1212/TradingAgents-astock,class,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.2
+dev,starcoder2-7b,2aa63f52a0dbb711,simonlin1212/TradingAgents-astock,class,few,3,runtime:outside_generated,interface mismatch,TypeError,stop,8.9
+dev,starcoder2-7b,50d7a4b9a275d5d0,simonlin1212/TradingAgents-astock,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,5.1
+dev,starcoder2-7b,6da92ecca7e0e4d6,simonlin1212/TradingAgents-astock,function,many,6,pass,pass,,stop,6.5
+dev,starcoder2-7b,85108f48a329c868,simonlin1212/TradingAgents-astock,class,many,13,repetition_loop,degenerate,,length,11.5
+dev,starcoder2-7b,cfa7347b0cc1e573,simonlin1212/TradingAgents-astock,class,few,3,pass,pass,,stop,8.6
+dev,starcoder2-7b,d5720383677eed64,simonlin1212/TradingAgents-astock,class,many,8,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,eac88822c88a90c9,simonlin1212/TradingAgents-astock,function,many,3,wrong_behaviour,wrong behaviour,,stop,7.8
+dev,qwen25-coder-7b,030ad6bef3ac9a9d,tempoxyz/mpp-specs,function,few,2,pass,pass,,stop,4.1
+dev,qwen25-coder-7b,2e94e671dd9b4bf3,tempoxyz/mpp-specs,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,qwen25-coder-7b,3759573c03d87edb,tempoxyz/mpp-specs,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,qwen25-coder-7b,4cbb75536311bab9,tempoxyz/mpp-specs,function,many,6,runtime:raised_in_generated,crash in generated code,FileNotFoundError,stop,1.8
+dev,qwen25-coder-7b,78557fd99e92ee38,tempoxyz/mpp-specs,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,qwen25-coder-7b,9afcc47bb8b49448,tempoxyz/mpp-specs,function,many,8,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,codellama-7b,030ad6bef3ac9a9d,tempoxyz/mpp-specs,function,few,2,pass,pass,,stop,5.9
+dev,codellama-7b,2e94e671dd9b4bf3,tempoxyz/mpp-specs,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,codellama-7b,3759573c03d87edb,tempoxyz/mpp-specs,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,codellama-7b,4cbb75536311bab9,tempoxyz/mpp-specs,function,many,6,runtime:outside_generated,interface mismatch,FileNotFoundError,stop,1.7
+dev,codellama-7b,78557fd99e92ee38,tempoxyz/mpp-specs,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,codellama-7b,9afcc47bb8b49448,tempoxyz/mpp-specs,function,many,8,runtime:raised_in_generated,crash in generated code,UnboundLocalError,stop,1.7
+dev,deepseek-coder-6.7b,030ad6bef3ac9a9d,tempoxyz/mpp-specs,function,few,2,pass,pass,,stop,1.7
+dev,deepseek-coder-6.7b,2e94e671dd9b4bf3,tempoxyz/mpp-specs,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,deepseek-coder-6.7b,3759573c03d87edb,tempoxyz/mpp-specs,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,deepseek-coder-6.7b,4cbb75536311bab9,tempoxyz/mpp-specs,function,many,6,runtime:raised_in_generated,crash in generated code,FileNotFoundError,stop,1.7
+dev,deepseek-coder-6.7b,78557fd99e92ee38,tempoxyz/mpp-specs,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,deepseek-coder-6.7b,9afcc47bb8b49448,tempoxyz/mpp-specs,function,many,8,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,llama31-8b,030ad6bef3ac9a9d,tempoxyz/mpp-specs,function,few,2,pass,pass,,stop,1.7
+dev,llama31-8b,2e94e671dd9b4bf3,tempoxyz/mpp-specs,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,llama31-8b,3759573c03d87edb,tempoxyz/mpp-specs,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,llama31-8b,4cbb75536311bab9,tempoxyz/mpp-specs,function,many,6,runtime:deeper_via_generated,crash in generated code,Other,stop,1.7
+dev,llama31-8b,78557fd99e92ee38,tempoxyz/mpp-specs,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,llama31-8b,9afcc47bb8b49448,tempoxyz/mpp-specs,function,many,8,runtime:deeper_via_generated,crash in generated code,ValueError,stop,1.8
+dev,starcoder2-7b,030ad6bef3ac9a9d,tempoxyz/mpp-specs,function,few,2,pass,pass,,stop,3.6
+dev,starcoder2-7b,2e94e671dd9b4bf3,tempoxyz/mpp-specs,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,starcoder2-7b,3759573c03d87edb,tempoxyz/mpp-specs,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,starcoder2-7b,4cbb75536311bab9,tempoxyz/mpp-specs,function,many,6,repetition_loop,degenerate,,length,1.8
+dev,starcoder2-7b,78557fd99e92ee38,tempoxyz/mpp-specs,function,few,1,wrong_behaviour,wrong behaviour,,stop,1.7
+dev,starcoder2-7b,9afcc47bb8b49448,tempoxyz/mpp-specs,function,many,8,wrong_behaviour,wrong behaviour,,stop,1.8
+dev,qwen25-coder-7b,181fa7e53a234f56,toczke/polish-public-transport-card,function,many,4,wrong_behaviour,wrong behaviour,,stop,6.0
+dev,qwen25-coder-7b,202ee3e060650a7e,toczke/polish-public-transport-card,class,many,13,runtime:raised_in_generated,crash in generated code,TypeError,stop,4.4
+dev,qwen25-coder-7b,9170ff4e447f6dbe,toczke/polish-public-transport-card,function,many,3,pass,pass,,stop,4.3
+dev,qwen25-coder-7b,f7bc55af6e23003a,toczke/polish-public-transport-card,function,many,6,pass,pass,,stop,4.4
+dev,qwen25-coder-7b,fb08b97b9d1cd83d,toczke/polish-public-transport-card,class,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,4.5
+dev,qwen25-coder-7b,fc4aff73b1151094,toczke/polish-public-transport-card,class,few,7,runtime:outside_generated,interface mismatch,KeyError,stop,4.4
+dev,codellama-7b,181fa7e53a234f56,toczke/polish-public-transport-card,function,many,4,wrong_behaviour,wrong behaviour,,stop,10.8
+dev,codellama-7b,202ee3e060650a7e,toczke/polish-public-transport-card,class,many,13,runtime:raised_in_generated,crash in generated code,KeyError,stop,4.3
+dev,codellama-7b,9170ff4e447f6dbe,toczke/polish-public-transport-card,function,many,3,pass,pass,,stop,4.2
+dev,codellama-7b,f7bc55af6e23003a,toczke/polish-public-transport-card,function,many,6,pass,pass,,stop,4.2
+dev,codellama-7b,fb08b97b9d1cd83d,toczke/polish-public-transport-card,class,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,4.4
+dev,codellama-7b,fc4aff73b1151094,toczke/polish-public-transport-card,class,few,7,runtime:raised_in_generated,crash in generated code,KeyError,stop,4.3
+dev,deepseek-coder-6.7b,181fa7e53a234f56,toczke/polish-public-transport-card,function,many,4,runtime:raised_in_generated,crash in generated code,KeyError,stop,4.4
+dev,deepseek-coder-6.7b,202ee3e060650a7e,toczke/polish-public-transport-card,class,many,13,runtime:raised_in_generated,crash in generated code,TypeError,stop,4.3
+dev,deepseek-coder-6.7b,9170ff4e447f6dbe,toczke/polish-public-transport-card,function,many,3,pass,pass,,stop,4.2
+dev,deepseek-coder-6.7b,f7bc55af6e23003a,toczke/polish-public-transport-card,function,many,6,pass,pass,,stop,4.2
+dev,deepseek-coder-6.7b,fb08b97b9d1cd83d,toczke/polish-public-transport-card,class,many,8,runtime:raised_in_generated,crash in generated code,NameError,stop,4.3
+dev,deepseek-coder-6.7b,fc4aff73b1151094,toczke/polish-public-transport-card,class,few,7,runtime:outside_generated,interface mismatch,KeyError,stop,4.3
+dev,llama31-8b,181fa7e53a234f56,toczke/polish-public-transport-card,function,many,4,runtime:deeper_via_generated,crash in generated code,ValueError,stop,4.3
+dev,llama31-8b,202ee3e060650a7e,toczke/polish-public-transport-card,class,many,13,wrong_behaviour,wrong behaviour,,stop,4.3
+dev,llama31-8b,9170ff4e447f6dbe,toczke/polish-public-transport-card,function,many,3,pass,pass,,stop,4.2
+dev,llama31-8b,f7bc55af6e23003a,toczke/polish-public-transport-card,function,many,6,pass,pass,,stop,4.2
+dev,llama31-8b,fb08b97b9d1cd83d,toczke/polish-public-transport-card,class,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,4.3
+dev,llama31-8b,fc4aff73b1151094,toczke/polish-public-transport-card,class,few,7,runtime:outside_generated,interface mismatch,KeyError,stop,4.3
+dev,starcoder2-7b,181fa7e53a234f56,toczke/polish-public-transport-card,function,many,4,wrong_behaviour,wrong behaviour,,stop,8.7
+dev,starcoder2-7b,202ee3e060650a7e,toczke/polish-public-transport-card,class,many,13,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,9170ff4e447f6dbe,toczke/polish-public-transport-card,function,many,3,pass,pass,,stop,4.7
+dev,starcoder2-7b,f7bc55af6e23003a,toczke/polish-public-transport-card,function,many,6,runtime:outside_generated,interface mismatch,AttributeError,stop,4.9
+dev,starcoder2-7b,fb08b97b9d1cd83d,toczke/polish-public-transport-card,class,many,8,runtime:raised_in_generated,crash in generated code,TypeError,stop,5.0
+dev,starcoder2-7b,fc4aff73b1151094,toczke/polish-public-transport-card,class,few,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.9
+dev,qwen25-coder-7b,10834911e56f5c09,whichmen/dxl-commerce-agent,class,few,5,runtime:outside_generated,interface mismatch,AttributeError,stop,5.1
+dev,qwen25-coder-7b,1d4457a6fef00fe9,whichmen/dxl-commerce-agent,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.3
+dev,qwen25-coder-7b,39069a77bee6a928,whichmen/dxl-commerce-agent,class,few,6,wrong_behaviour,wrong behaviour,,stop,3.6
+dev,qwen25-coder-7b,5bff928d03e442fb,whichmen/dxl-commerce-agent,class,few,4,runtime:raised_in_generated,crash in generated code,KeyError,stop,3.4
+dev,qwen25-coder-7b,62f2953ee03d7ba0,whichmen/dxl-commerce-agent,class,many,9,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,qwen25-coder-7b,6956b67958b7b4e4,whichmen/dxl-commerce-agent,function,few,1,pass,pass,,stop,3.3
+dev,qwen25-coder-7b,6aaa068ba604f8e1,whichmen/dxl-commerce-agent,class,many,42,runtime:outside_generated,interface mismatch,AttributeError,stop,3.8
+dev,qwen25-coder-7b,75efbd66740e06e7,whichmen/dxl-commerce-agent,function,many,4,runtime:deeper_via_generated,crash in generated code,TypeError,stop,3.4
+dev,qwen25-coder-7b,8765bcbc6f3cb6fb,whichmen/dxl-commerce-agent,function,few,2,wrong_behaviour,wrong behaviour,,stop,3.3
+dev,qwen25-coder-7b,8ee0127af512fe94,whichmen/dxl-commerce-agent,class,many,14,runtime:raised_in_generated,crash in generated code,AttributeError,stop,3.0
+dev,qwen25-coder-7b,a2f5e8ea803028cc,whichmen/dxl-commerce-agent,function,few,0,pass,pass,,stop,3.3
+dev,qwen25-coder-7b,e1ef39d71e41e265,whichmen/dxl-commerce-agent,class,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.4
+dev,qwen25-coder-7b,eb94633071465f84,whichmen/dxl-commerce-agent,function,many,3,timeout,timeout,,stop,600.1
+dev,qwen25-coder-7b,f21a917032a10aaa,whichmen/dxl-commerce-agent,function,many,3,pass,pass,,stop,3.2
+dev,qwen25-coder-7b,f4674900588db04a,whichmen/dxl-commerce-agent,class,many,15,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,qwen25-coder-7b,f4bbd74eaceddc0a,whichmen/dxl-commerce-agent,class,few,3,pass,pass,,stop,2.3
+dev,codellama-7b,10834911e56f5c09,whichmen/dxl-commerce-agent,class,few,5,runtime:outside_generated,interface mismatch,AttributeError,stop,6.7
+dev,codellama-7b,1d4457a6fef00fe9,whichmen/dxl-commerce-agent,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.2
+dev,codellama-7b,39069a77bee6a928,whichmen/dxl-commerce-agent,class,few,6,wrong_behaviour,wrong behaviour,,stop,3.3
+dev,codellama-7b,5bff928d03e442fb,whichmen/dxl-commerce-agent,class,few,4,runtime:raised_in_generated,crash in generated code,KeyError,stop,3.0
+dev,codellama-7b,62f2953ee03d7ba0,whichmen/dxl-commerce-agent,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.1
+dev,codellama-7b,6956b67958b7b4e4,whichmen/dxl-commerce-agent,function,few,1,pass,pass,,stop,2.9
+dev,codellama-7b,6aaa068ba604f8e1,whichmen/dxl-commerce-agent,class,many,42,runtime:outside_generated,interface mismatch,AttributeError,stop,3.4
+dev,codellama-7b,75efbd66740e06e7,whichmen/dxl-commerce-agent,function,many,4,runtime:deeper_via_generated,crash in generated code,TypeError,stop,3.0
+dev,codellama-7b,8765bcbc6f3cb6fb,whichmen/dxl-commerce-agent,function,few,2,runtime:raised_in_generated,crash in generated code,OperationalError,stop,3.7
+dev,codellama-7b,8ee0127af512fe94,whichmen/dxl-commerce-agent,class,many,14,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.7
+dev,codellama-7b,a2f5e8ea803028cc,whichmen/dxl-commerce-agent,function,few,0,runtime:raised_in_generated,crash in generated code,RecursionError,stop,3.4
+dev,codellama-7b,e1ef39d71e41e265,whichmen/dxl-commerce-agent,class,few,2,runtime:raised_in_generated,crash in generated code,KeyError,stop,3.9
+dev,codellama-7b,eb94633071465f84,whichmen/dxl-commerce-agent,function,many,3,pass,pass,,stop,3.0
+dev,codellama-7b,f21a917032a10aaa,whichmen/dxl-commerce-agent,function,many,3,pass,pass,,stop,2.8
+dev,codellama-7b,f4674900588db04a,whichmen/dxl-commerce-agent,class,many,15,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,codellama-7b,f4bbd74eaceddc0a,whichmen/dxl-commerce-agent,class,few,3,pass,pass,,stop,2.0
+dev,deepseek-coder-6.7b,10834911e56f5c09,whichmen/dxl-commerce-agent,class,few,5,runtime:outside_generated,interface mismatch,AttributeError,stop,4.0
+dev,deepseek-coder-6.7b,1d4457a6fef00fe9,whichmen/dxl-commerce-agent,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.2
+dev,deepseek-coder-6.7b,39069a77bee6a928,whichmen/dxl-commerce-agent,class,few,6,wrong_behaviour,wrong behaviour,,stop,2.9
+dev,deepseek-coder-6.7b,5bff928d03e442fb,whichmen/dxl-commerce-agent,class,few,4,runtime:raised_in_generated,crash in generated code,ProgrammingError,stop,3.0
+dev,deepseek-coder-6.7b,62f2953ee03d7ba0,whichmen/dxl-commerce-agent,class,many,9,runtime:raised_in_generated,crash in generated code,TypeError,stop,2.1
+dev,deepseek-coder-6.7b,6956b67958b7b4e4,whichmen/dxl-commerce-agent,function,few,1,pass,pass,,stop,2.9
+dev,deepseek-coder-6.7b,6aaa068ba604f8e1,whichmen/dxl-commerce-agent,class,many,42,runtime:outside_generated,interface mismatch,AttributeError,stop,3.4
+dev,deepseek-coder-6.7b,75efbd66740e06e7,whichmen/dxl-commerce-agent,function,many,4,runtime:deeper_via_generated,crash in generated code,TypeError,stop,3.0
+dev,deepseek-coder-6.7b,8765bcbc6f3cb6fb,whichmen/dxl-commerce-agent,function,few,2,pass,pass,,stop,2.9
+dev,deepseek-coder-6.7b,8ee0127af512fe94,whichmen/dxl-commerce-agent,class,many,14,runtime:outside_generated,interface mismatch,AttributeError,stop,2.7
+dev,deepseek-coder-6.7b,a2f5e8ea803028cc,whichmen/dxl-commerce-agent,function,few,0,pass,pass,,stop,2.9
+dev,deepseek-coder-6.7b,e1ef39d71e41e265,whichmen/dxl-commerce-agent,class,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.0
+dev,deepseek-coder-6.7b,eb94633071465f84,whichmen/dxl-commerce-agent,function,many,3,runtime:raised_in_generated,crash in generated code,NameError,stop,3.0
+dev,deepseek-coder-6.7b,f21a917032a10aaa,whichmen/dxl-commerce-agent,function,many,3,pass,pass,,stop,2.8
+dev,deepseek-coder-6.7b,f4674900588db04a,whichmen/dxl-commerce-agent,class,many,15,runtime:deeper_via_generated,crash in generated code,ConnectorProtocolError,stop,2.4
+dev,deepseek-coder-6.7b,f4bbd74eaceddc0a,whichmen/dxl-commerce-agent,class,few,3,pass,pass,,stop,2.0
+dev,llama31-8b,10834911e56f5c09,whichmen/dxl-commerce-agent,class,few,5,runtime:outside_generated,interface mismatch,AttributeError,stop,4.0
+dev,llama31-8b,1d4457a6fef00fe9,whichmen/dxl-commerce-agent,class,many,9,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.1
+dev,llama31-8b,39069a77bee6a928,whichmen/dxl-commerce-agent,class,few,6,wrong_behaviour,wrong behaviour,,stop,2.9
+dev,llama31-8b,5bff928d03e442fb,whichmen/dxl-commerce-agent,class,few,4,timeout,timeout,,stop,600.1
+dev,llama31-8b,62f2953ee03d7ba0,whichmen/dxl-commerce-agent,class,many,9,runtime:raised_in_generated,crash in generated code,IndexError,stop,3.3
+dev,llama31-8b,6956b67958b7b4e4,whichmen/dxl-commerce-agent,function,few,1,pass,pass,,stop,3.2
+dev,llama31-8b,6aaa068ba604f8e1,whichmen/dxl-commerce-agent,class,many,42,runtime:outside_generated,interface mismatch,AttributeError,stop,3.4
+dev,llama31-8b,75efbd66740e06e7,whichmen/dxl-commerce-agent,function,many,4,runtime:deeper_via_generated,crash in generated code,TypeError,stop,3.0
+dev,llama31-8b,8765bcbc6f3cb6fb,whichmen/dxl-commerce-agent,function,few,2,runtime:raised_in_generated,crash in generated code,OperationalError,stop,3.8
+dev,llama31-8b,8ee0127af512fe94,whichmen/dxl-commerce-agent,class,many,14,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.7
+dev,llama31-8b,a2f5e8ea803028cc,whichmen/dxl-commerce-agent,function,few,0,wrong_behaviour,wrong behaviour,,stop,3.0
+dev,llama31-8b,e1ef39d71e41e265,whichmen/dxl-commerce-agent,class,few,2,runtime:raised_in_generated,crash in generated code,AttributeError,stop,4.0
+dev,llama31-8b,eb94633071465f84,whichmen/dxl-commerce-agent,function,many,3,timeout,timeout,,stop,600.1
+dev,llama31-8b,f21a917032a10aaa,whichmen/dxl-commerce-agent,function,many,3,pass,pass,,stop,2.8
+dev,llama31-8b,f4674900588db04a,whichmen/dxl-commerce-agent,class,many,15,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.2
+dev,llama31-8b,f4bbd74eaceddc0a,whichmen/dxl-commerce-agent,class,few,3,pass,pass,,stop,2.0
+dev,starcoder2-7b,10834911e56f5c09,whichmen/dxl-commerce-agent,class,few,5,runtime:outside_generated,interface mismatch,AttributeError,stop,5.9
+dev,starcoder2-7b,1d4457a6fef00fe9,whichmen/dxl-commerce-agent,class,many,9,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,2.3
+dev,starcoder2-7b,39069a77bee6a928,whichmen/dxl-commerce-agent,class,few,6,wrong_behaviour,wrong behaviour,,stop,3.3
+dev,starcoder2-7b,5bff928d03e442fb,whichmen/dxl-commerce-agent,class,few,4,wrong_behaviour,wrong behaviour,,stop,2.7
+dev,starcoder2-7b,62f2953ee03d7ba0,whichmen/dxl-commerce-agent,class,many,9,wrong_behaviour,wrong behaviour,,stop,2.1
+dev,starcoder2-7b,6956b67958b7b4e4,whichmen/dxl-commerce-agent,function,few,1,pass,pass,,stop,3.0
+dev,starcoder2-7b,6aaa068ba604f8e1,whichmen/dxl-commerce-agent,class,many,42,runtime:outside_generated,interface mismatch,AttributeError,stop,4.1
+dev,starcoder2-7b,75efbd66740e06e7,whichmen/dxl-commerce-agent,function,many,4,runtime:deeper_via_generated,crash in generated code,TypeError,length,3.1
+dev,starcoder2-7b,8765bcbc6f3cb6fb,whichmen/dxl-commerce-agent,function,few,2,pass,pass,,stop,3.0
+dev,starcoder2-7b,8ee0127af512fe94,whichmen/dxl-commerce-agent,class,many,14,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.8
+dev,starcoder2-7b,a2f5e8ea803028cc,whichmen/dxl-commerce-agent,function,few,0,repetition_loop,degenerate,,length,3.4
+dev,starcoder2-7b,e1ef39d71e41e265,whichmen/dxl-commerce-agent,class,few,2,runtime:raised_in_generated,crash in generated code,KeyError,stop,4.3
+dev,starcoder2-7b,eb94633071465f84,whichmen/dxl-commerce-agent,function,many,3,pass,pass,,stop,3.2
+dev,starcoder2-7b,f21a917032a10aaa,whichmen/dxl-commerce-agent,function,many,3,pass,pass,,stop,3.0
+dev,starcoder2-7b,f4674900588db04a,whichmen/dxl-commerce-agent,class,many,15,wrong_behaviour,wrong behaviour,,stop,2.6
+dev,starcoder2-7b,f4bbd74eaceddc0a,whichmen/dxl-commerce-agent,class,few,3,pass,pass,,stop,2.2
+dev,qwen25-coder-7b,35a3054caabc9392,wildlifechorus/condenseit,class,many,17,runtime:raised_in_generated,crash in generated code,TypeError,stop,8.6
+dev,qwen25-coder-7b,49cd9815a344d007,wildlifechorus/condenseit,class,many,11,runtime:outside_generated,interface mismatch,AttributeError,stop,7.8
+dev,qwen25-coder-7b,4f6dc73dbcdcb56e,wildlifechorus/condenseit,class,few,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,8.0
+dev,qwen25-coder-7b,885a1f12b98ae2a2,wildlifechorus/condenseit,class,many,18,pass,pass,,stop,3.0
+dev,qwen25-coder-7b,9656ffab903e806a,wildlifechorus/condenseit,class,many,17,runtime:outside_generated,interface mismatch,ConnectError,stop,6.8
+dev,codellama-7b,35a3054caabc9392,wildlifechorus/condenseit,class,many,17,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,6.8
+dev,codellama-7b,49cd9815a344d007,wildlifechorus/condenseit,class,many,11,runtime:outside_generated,interface mismatch,AttributeError,stop,8.1
+dev,codellama-7b,4f6dc73dbcdcb56e,wildlifechorus/condenseit,class,few,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,7.0
+dev,codellama-7b,885a1f12b98ae2a2,wildlifechorus/condenseit,class,many,18,pass,pass,,stop,2.9
+dev,codellama-7b,9656ffab903e806a,wildlifechorus/condenseit,class,many,17,runtime:outside_generated,interface mismatch,ConnectError,stop,6.4
+dev,deepseek-coder-6.7b,35a3054caabc9392,wildlifechorus/condenseit,class,many,17,runtime:raised_in_generated,crash in generated code,TypeError,stop,4.1
+dev,deepseek-coder-6.7b,49cd9815a344d007,wildlifechorus/condenseit,class,many,11,wrong_behaviour,wrong behaviour,,stop,7.8
+dev,deepseek-coder-6.7b,4f6dc73dbcdcb56e,wildlifechorus/condenseit,class,few,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,7.4
+dev,deepseek-coder-6.7b,885a1f12b98ae2a2,wildlifechorus/condenseit,class,many,18,pass,pass,,stop,3.0
+dev,deepseek-coder-6.7b,9656ffab903e806a,wildlifechorus/condenseit,class,many,17,runtime:raised_in_generated,crash in generated code,RuntimeError,stop,254.9
+dev,llama31-8b,35a3054caabc9392,wildlifechorus/condenseit,class,many,17,runtime:outside_generated,interface mismatch,AttributeError,stop,4.0
+dev,llama31-8b,49cd9815a344d007,wildlifechorus/condenseit,class,many,11,wrong_behaviour,wrong behaviour,,stop,7.3
+dev,llama31-8b,4f6dc73dbcdcb56e,wildlifechorus/condenseit,class,few,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,7.4
+dev,llama31-8b,885a1f12b98ae2a2,wildlifechorus/condenseit,class,many,18,pass,pass,,stop,2.9
+dev,llama31-8b,9656ffab903e806a,wildlifechorus/condenseit,class,many,17,runtime:raised_in_generated,crash in generated code,TypeError,stop,4.4
+dev,starcoder2-7b,35a3054caabc9392,wildlifechorus/condenseit,class,many,17,repetition_loop,degenerate,,length,
+dev,starcoder2-7b,49cd9815a344d007,wildlifechorus/condenseit,class,many,11,runtime:raised_in_generated,crash in generated code,NameError,stop,9.9
+dev,starcoder2-7b,4f6dc73dbcdcb56e,wildlifechorus/condenseit,class,few,7,runtime:raised_in_generated,crash in generated code,AttributeError,stop,7.7
+dev,starcoder2-7b,885a1f12b98ae2a2,wildlifechorus/condenseit,class,many,18,pass,pass,,stop,3.0
+dev,starcoder2-7b,9656ffab903e806a,wildlifechorus/condenseit,class,many,17,repetition_loop,degenerate,,length,
+dev,qwen25-coder-7b,3b48cffb53d900a5,wolffcatskyy/crowdsec-blocklist-import,function,many,6,runtime:outside_generated,interface mismatch,Other,stop,2.0
+dev,qwen25-coder-7b,4c304b8115e7983a,wolffcatskyy/crowdsec-blocklist-import,class,few,6,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.7
+dev,qwen25-coder-7b,59cf78b2c3f12778,wolffcatskyy/crowdsec-blocklist-import,function,few,0,pass,pass,,stop,2.0
+dev,qwen25-coder-7b,8c1784a9e6d5d9ac,wolffcatskyy/crowdsec-blocklist-import,function,many,5,no_target,no code,,stop,
+dev,qwen25-coder-7b,9aaecef5271fbc42,wolffcatskyy/crowdsec-blocklist-import,function,few,0,pass,pass,,stop,1.6
+dev,qwen25-coder-7b,dc5a85a0fe3d2d83,wolffcatskyy/crowdsec-blocklist-import,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,qwen25-coder-7b,fc5d2e35a9ce927e,wolffcatskyy/crowdsec-blocklist-import,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,codellama-7b,3b48cffb53d900a5,wolffcatskyy/crowdsec-blocklist-import,function,many,6,runtime:outside_generated,interface mismatch,Other,stop,2.6
+dev,codellama-7b,4c304b8115e7983a,wolffcatskyy/crowdsec-blocklist-import,class,few,6,runtime:raised_in_generated,crash in generated code,ValueError,stop,1.7
+dev,codellama-7b,59cf78b2c3f12778,wolffcatskyy/crowdsec-blocklist-import,function,few,0,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.1
+dev,codellama-7b,8c1784a9e6d5d9ac,wolffcatskyy/crowdsec-blocklist-import,function,many,5,runtime:deeper_via_generated,crash in generated code,AttributeError,stop,1.7
+dev,codellama-7b,9aaecef5271fbc42,wolffcatskyy/crowdsec-blocklist-import,function,few,0,runtime:outside_generated,interface mismatch,Other,stop,1.6
+dev,codellama-7b,dc5a85a0fe3d2d83,wolffcatskyy/crowdsec-blocklist-import,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,codellama-7b,fc5d2e35a9ce927e,wolffcatskyy/crowdsec-blocklist-import,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,deepseek-coder-6.7b,3b48cffb53d900a5,wolffcatskyy/crowdsec-blocklist-import,function,many,6,runtime:outside_generated,interface mismatch,Other,stop,1.6
+dev,deepseek-coder-6.7b,4c304b8115e7983a,wolffcatskyy/crowdsec-blocklist-import,class,few,6,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.7
+dev,deepseek-coder-6.7b,59cf78b2c3f12778,wolffcatskyy/crowdsec-blocklist-import,function,few,0,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.1
+dev,deepseek-coder-6.7b,8c1784a9e6d5d9ac,wolffcatskyy/crowdsec-blocklist-import,function,many,5,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.7
+dev,deepseek-coder-6.7b,9aaecef5271fbc42,wolffcatskyy/crowdsec-blocklist-import,function,few,0,pass,pass,,stop,1.6
+dev,deepseek-coder-6.7b,dc5a85a0fe3d2d83,wolffcatskyy/crowdsec-blocklist-import,function,few,1,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,deepseek-coder-6.7b,fc5d2e35a9ce927e,wolffcatskyy/crowdsec-blocklist-import,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.3
+dev,llama31-8b,3b48cffb53d900a5,wolffcatskyy/crowdsec-blocklist-import,function,many,6,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.6
+dev,llama31-8b,4c304b8115e7983a,wolffcatskyy/crowdsec-blocklist-import,class,few,6,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.7
+dev,llama31-8b,59cf78b2c3f12778,wolffcatskyy/crowdsec-blocklist-import,function,few,0,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.0
+dev,llama31-8b,8c1784a9e6d5d9ac,wolffcatskyy/crowdsec-blocklist-import,function,many,5,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.6
+dev,llama31-8b,9aaecef5271fbc42,wolffcatskyy/crowdsec-blocklist-import,function,few,0,pass,pass,,stop,1.6
+dev,llama31-8b,dc5a85a0fe3d2d83,wolffcatskyy/crowdsec-blocklist-import,function,few,1,runtime:raised_in_generated,crash in generated code,AttributeError,stop,2.5
+dev,llama31-8b,fc5d2e35a9ce927e,wolffcatskyy/crowdsec-blocklist-import,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.4
+dev,starcoder2-7b,3b48cffb53d900a5,wolffcatskyy/crowdsec-blocklist-import,function,many,6,runtime:raised_in_generated,crash in generated code,NameError,stop,3.4
+dev,starcoder2-7b,4c304b8115e7983a,wolffcatskyy/crowdsec-blocklist-import,class,few,6,runtime:raised_in_generated,crash in generated code,TypeError,stop,1.7
+dev,starcoder2-7b,59cf78b2c3f12778,wolffcatskyy/crowdsec-blocklist-import,function,few,0,runtime:raised_in_generated,crash in generated code,NameError,stop,3.3
+dev,starcoder2-7b,8c1784a9e6d5d9ac,wolffcatskyy/crowdsec-blocklist-import,function,many,5,wrong_behaviour,wrong behaviour,,stop,1.6
+dev,starcoder2-7b,9aaecef5271fbc42,wolffcatskyy/crowdsec-blocklist-import,function,few,0,runtime:outside_generated,interface mismatch,Other,stop,1.6
+dev,starcoder2-7b,dc5a85a0fe3d2d83,wolffcatskyy/crowdsec-blocklist-import,function,few,1,runtime:raised_in_generated,crash in generated code,AttributeError,length,2.5
+dev,starcoder2-7b,fc5d2e35a9ce927e,wolffcatskyy/crowdsec-blocklist-import,function,many,4,wrong_behaviour,wrong behaviour,,stop,2.4

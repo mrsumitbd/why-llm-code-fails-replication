@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rg5"
+version = "0.1.0"
+description = "RG5: mechanistic interpretability of code LLMs on 2026 Python repositories"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "pyarrow>=15",
+]
+
+[project.optional-dependencies]
+# GPU side (Narval). On Alliance clusters install torch/transformers from the
+# wheelhouse with `pip install --no-index`, see scripts/narval/setup_venv.sh.
+gpu = [
+    "torch>=2.4",
+    "transformers>=4.46",
+    "accelerate>=1.0",
+    "nnsight>=0.4",
+]
+dev = ["pytest>=8", "ruff>=0.6"]
+# RQ statistics (run on the Mac)
+analysis = ["scipy>=1.11", "statsmodels>=0.14"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rg5"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

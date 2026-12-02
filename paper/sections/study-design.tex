@@ -1,0 +1,372 @@
+\section{Study Design}
+\label{sec:design}
+
+\Cref{fig:overview} summarises the study.
+
+\begin{figure}[t]
+\centering
+\begin{adjustbox}{max width=\linewidth}
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\footnotesize,
+              minimum height=1.35cm, text width=2.5cm, inner sep=3pt,
+              execute at begin node={\hyphenpenalty=10000}},
+  rq/.style={box, fill=black!6, minimum height=1.75cm},
+  arr/.style={-{Stealth[length=2mm]}, semithick},
+  node distance=0.45cm and 0.45cm]
+\node[box] (repos) {2026 Python repositories\\(test 124, dev 39)};
+\node[box, right=of repos] (targets) {Targets with covering tests\\(968 / 298)};
+\node[box, right=of targets] (gen) {Greedy generation by five open-weight LLMs};
+\node[box, right=of gen] (eval) {Run the project's tests:\\outcome, traceback};
+\node[rq, below=0.9cm of eval] (rq1) {\textbf{RQ1} Locate failing token,\\matched control;\\attribution, attention};
+\node[rq, left=of rq1] (rq2) {\textbf{RQ2} Tuned lens,\\patching, knockout,\\probes, ablation};
+\node[rq, left=of rq2] (rq3) {\textbf{RQ3} RAG, CAG, KAG,\\oracle, noise:\\same-token, fix/break};
+\node[rq, left=of rq3] (rq4) {\textbf{RQ4} Steering, guidance,\\LoRA, probe trigger;\\matched controls};
+\node[rq, below=0.55cm of rq2, text width=5.4cm, minimum height=0.8cm, xshift=-1.45cm] (rq5)
+  {\textbf{RQ5} Same tools on library choice, memorisation, detection};
+\draw[arr] (repos) -- (targets);
+\draw[arr] (targets) -- (gen);
+\draw[arr] (gen) -- (eval);
+\draw[arr] (eval) -- (rq1);
+\draw[arr] (rq1) -- (rq2);
+\draw[arr] (rq2) -- (rq3);
+\draw[arr] (rq3) -- (rq4);
+\draw[arr] (rq2.south) -- ++(0,-0.25) -| (rq5.north);
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Study overview. Every generation is replayed with the model's internal states;
+each RQ reuses the failing tokens and controls of RQ1. The test split is confirmatory and
+the development split replicates every finding.}
+\label{fig:overview}
+\end{figure}
+
+\subsection{Repositories}
+\label{sec:design:repos}
+We use PyRepo Snapshots 2026, a corpus of Python repositories collected with
+SIEVE~\cite{rahman2027sieve}: repositories created between 1~January and 30~September 2026
+with at least 50 stars and two contributors, without commits imported from before 2026,
+snapshotted on 31~October 2026. Each snapshot was built in a fresh environment, with
+dependencies resolved as of the snapshot date (\texttt{uv} with
+\texttt{--exclude-newer}), and kept only if its whole test suite passes. The repositories were created after the
+training cut-offs of all studied models, but new repositories can still contain older
+code copied from elsewhere. We therefore checked every frozen target against The Stack
+(deduplicated Python), the public training corpus of the StarCoder models: 11 of the 1,266
+targets (8 test, 3 development) contain a span of at least 50 tokens that occurs there
+verbatim, for example a diffusion utility copied almost whole from an older project. We
+keep them in the sample and report every headline result without them as a sensitivity
+analysis (\Cref{sec:threats}).
+
+We froze the corpus at revision \texttt{003e2180}: 4,714 repositories were built and 1,328
+pass their whole suite. We exclude the 24 repositories of our pilot study, which we used to
+develop the method, and 133 further repositories without a licence, so that all targets,
+generations and results can be released. Of the remaining 1,171 repositories, we assign
+each a seeded random rank and split them at the repository level into a test pool (150),
+a development pool (45) and a training pool (976), so that no repository contributes to
+more than one split.
+
+\subsection{Targets}
+\label{sec:design:targets}
+A target is a non-test function, method or class whose body is executed by at least one
+test of the repository's own suite, according to a per-test coverage map. Functions need
+at least two statements and 3--60 lines; classes need at least two methods and at most 150
+lines. For each target we keep the ground truth, the skeleton the model sees (signature and
+docstring for functions, the class header with method signatures and docstrings for
+classes), the file with the target removed, the covering tests, and the number of names
+from the repository the target depends on.
+
+We stratify by granularity (functions, including methods, and classes) and by
+dependencies (few or many, split at the median over the test and development candidates:
+more than 2 dependencies for functions and more than 7 for classes count as many).
+Repositories are visited in a seeded rank order; each contributes at most three function
+and five class targets per stratum until every stratum holds its quota. Before generation,
+an oracle check splices each ground truth back and runs its covering tests offline; the 25
+targets that failed it were replaced by the next candidate in the same order. The test set
+holds 968 targets from 124 repositories (functions 250/250, classes 236/232 for few/many
+dependencies; the class strata ran out of candidates at the cap), and the development set
+298 targets from 39 repositories (75/75/75/73). The test set is confirmatory: every finding
+is established on it and replicated on the development set.
+
+The training pool is used to fit components of the method (the tuned lens in
+\Cref{sec:design:mi} and the fine-tuning data of \rqiv) and for one pre-registered
+confirmation sample in \rqiv{} (600 targets from 83 repositories not used for training).
+
+\subsection{Models and generation}
+\label{sec:design:models}
+We study five open-weight LLMs of 7--8B parameters (\Cref{tab:models}): four specialised for
+code and one general-purpose (Llama-3.1); four are instruction-tuned and one is a base model. Each model completes the skeleton of a target
+given the file it belongs to, with greedy decoding. Instruction-tuned models receive the
+file and the skeleton in their chat template; StarCoder2, a base model, fills in the
+middle between the code before and after the target, and for classes fills in one method
+at a time, each prompt containing the methods it has already generated. The budget is
+3,072 new tokens for functions and 7,168 for classes; a generation that reaches it before
+completing the target is reported as truncated, or as a repetition loop when at least half
+of the 8-grams in its last 400 tokens repeat.
+
+\begin{table}[t]
+\caption{Studied models (revisions pinned in the replication package).}
+\label{tab:models}
+\begin{tabular}{lll}
+\toprule
+Model & Parameters & Type \\
+\midrule
+Qwen2.5-Coder-7B-Instruct & 7B & instruction-tuned \\
+DeepSeek-Coder-6.7B-Instruct & 6.7B & instruction-tuned \\
+CodeLlama-7B-Instruct & 7B & instruction-tuned \\
+Llama-3.1-8B-Instruct & 8B & instruction-tuned (general) \\
+StarCoder2-7B & 7B & base (fill-in-the-middle) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Evaluation and failure taxonomy}
+\label{sec:design:evaluation}
+We extract the generated target, splice it into its file in place of the original, and run
+the covering tests offline in an Apptainer container with the repository's frozen
+environment. We record the outcome, the first failing test, and its full traceback, and
+classify each generation (\rqi) as: pass; wrong behaviour (an assertion fails); an error
+raised in a line the model generated; an error raised deeper in a call that passes through
+generated code; an error raised outside generated code (an interface the rest of the
+repository expects but the model did not provide); syntax error; repetition loop;
+truncated; or timeout.
+
+\subsection{Error tokens and matched controls}
+\label{sec:design:tokens}
+\rqii{} needs, for each failure the model caused, the token at which it made the wrong
+decision. We use two tracks. In the \emph{token track}, the error is raised in a line the
+model generated, or the code does not parse, and we locate the token from the traceback:
+the missing name for \texttt{AttributeError}, \texttt{NameError} and import errors; the
+called name for call errors; the value for value errors; the offending token for syntax
+errors. In the \emph{divergence track}, used for assertion failures and errors raised
+outside generated code, there is no single culprit, and we take the first generated token
+that departs from the ground truth; this evidence is weaker and is reported separately.
+Each error token is paired with a control: a token of the same kind from a passing
+generation of the same model and granularity, at a similar relative position, and with the
+same status of whether the name appears in the prompt.
+
+\subsection{Tracing the decision inside the model}
+\label{sec:design:mi}
+We replay each generation with teacher forcing in HuggingFace \texttt{transformers}, check
+that the replay reproduces the generated token (it does at 99.5--99.9\% of generated
+positions and 97.9--99.5\% of analysed tokens; the rest are near-ties, dropped in a
+sensitivity run), and record at the error and control positions, at every layer, the
+residual stream, the attention and MLP outputs, and per-head outputs and attention
+weights.
+\begin{itemize}
+  \item \textbf{Direct logit attribution and attention readout} (\rqi): the contribution of
+  each attention and MLP output to the logit of the emitted token, through the final norm
+  linearised at that position, summed over the last third of the layers. Late MLPs recall
+  from the parameters, and late attention reads the context. For every late head we also
+  sum the attention mass on earlier occurrences of the emitted identifier, on the prompt,
+  and, for wrong names, on occurrences of the correct identifier.
+  \item \textbf{Logit lens and tuned lens} (RQ2a): the residual stream at each layer is
+  read through the final norm and unembedding directly (logit
+  lens~\cite{nostalgebraist2020logitlens}), or first through a learned affine translator
+  per layer (tuned lens~\cite{belrose2023tunedlens}), trained per model on windows from
+  training-pool repositories and validated on held-out training-pool repositories. We
+  record the first layer at which the emitted token is top-1, the layer from which it stays
+  top-1, and the first layer at which its probability reaches 0.5, as fractions of depth.
+  \item \textbf{Counterfactual activation patching} (RQ2b): for wrong names whose correct
+  counterpart is defined in the repository, the clean prompt inserts that definition as a
+  comment before the target. We patch the residual stream, attention or MLP output, or a
+  single head, of one layer at a time from the clean run into the original, and measure the
+  share of the change in $\text{logit(correct)} - \text{logit(wrong)}$ it
+  recovers~\cite{zhang2024patching}. Pairs whose names share their first token are skipped.
+  \item \textbf{Attention knockout and steering} (RQ2b): we zero (knockout) or multiply
+  (steering) the attention from the decision position to earlier mentions of a name, in
+  early, middle, late or all layers, and compare with the same edit at random positions.
+  \item \textbf{Linear probes} (RQ2c): logistic probes predict, from the last prompt token,
+  whether the generation will pass, and, from the position before an attribute name,
+  whether that attribute exists on the object. Existence labels come from static analysis
+  of the repository snapshot and cover reads whose object resolves (\texttt{self},
+  repository classes and modules, the standard library, including imported submodules such
+as \texttt{urllib.request}). Folds are grouped by repository,
+  the layer and penalty are chosen by nested cross-validation, and probes must beat the
+  token's own log-probability, a metadata baseline, and, for the early probe, a
+  prompt-text classifier, a UniXcoder embedding and the other models' states and
+  outcomes~\cite{hewitt2019control}. Probes are linear by design: the question is whether
+  the model represents a property in a form that a linear read-out, like its own later
+  layers or a steering edit, can use, and a more expressive probe can learn the task
+  itself rather than read it~\cite{hewitt2019control,alain2017understanding}. We check
+  that this choice does not hide information by fitting a one-hidden-layer MLP probe on the
+  same reads, folds and layers (\Cref{sec:rq2}). Probes are scored by AUROC, which does
+  not depend on a threshold or on the base rate of the rare positive class; where a
+  threshold is needed (the \rqiv{} gate), it is chosen on dev for the cost at hand.
+  \item \textbf{Direction ablation, amplification and replacement} (RQ2c): we take the
+  cross-fitted difference-in-means direction between missing and existing attributes at
+  the probe's layer, remove it (mean ablation, directional
+  ablation~\cite{arditi2024refusal}) or shift the state along it by multiples of the class
+  gap, against random directions of equal norm, and record which name the model then
+  writes and whether it is a real member of the object.
+\end{itemize}
+
+\subsection{Context conditions}
+\label{sec:design:context}
+\rqiii{} adds repository context to the \rqi{} prompt in three forms that practitioners use,
+alone and in every combination, plus an upper bound and a control (\Cref{tab:rq3:conditions}).
+All segments are built from the target's own repository snapshot, so no retrieval corpus
+crosses splits. Each of RAG, CAG and KAG is filled to about 8,000 characters (KAG and CAG
+are back-filled from further files when the graph or the import neighbourhood is
+smaller), so the three differ in content rather than length. Segments are inserted at one
+anchor (after the repository-context header for instruction-tuned models, after the
+fill-in-the-middle prefix for StarCoder2), so the no-context part of the prompt is
+byte-identical across conditions. Retrieved chunks that contain at least half of the
+ground truth's lines are dropped. The 1--2\% of prompts that exceed a model's context are
+scaled down for generation and skipped in the same-token test.
+
+\begin{table}[t]
+\caption{Context conditions of \rqiii.}
+\label{tab:rq3:conditions}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lll}
+\toprule
+Condition & What is inserted & Size \\
+\midrule
+None (C0) & nothing: the file window of \rqi & --- \\
+RAG & BM25-retrieved functions, classes and 40-line windows of the same repository, excluding the target's file & $\approx$8,000 chars \\
+CAG & modules the file imports, then modules that import it, then files in the same directory & $\approx$8,000 chars \\
+KAG & serialised repository graph: class bases, attributes, method signatures, first docstring line, call and inheritance edges & $\approx$8,000 chars \\
+Combinations & CAG+RAG, KAG+RAG, KAG+CAG, KAG+CAG+RAG, and KAG+CAG+RAG in reversed order & 2--3 segments \\
+Oracle & definitions of the target's real dependencies (upper bound) & median $\approx$1,000 chars \\
+Noise & code from another repository, length-matched to one, two or three segments (control) & matched \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+We analyse each condition twice. The \emph{same-token test} holds the generation fixed:
+it teacher-forces the C0 generation up to each \rqi{} failing token and replays that
+position under every condition's prompt. It measures the gap (logit of the correct token
+minus the emitted one, where \rqi{} aligned the failing token to the ground truth: 1,430 of
+3,356 test cases), the logit and tuned lens per layer, late-layer direct attribution split
+by prompt part (file, generated prefix, each inserted segment), knockout of attention to
+all inserted tokens, and residual-stream patching from the condition's run into the C0
+run. \emph{Free generation} regenerates every target under every condition and evaluates
+it with the oracle of \Cref{sec:design:evaluation}. For each target whose outcome flips
+(fix: fail to pass; break: pass to fail) or whose code changes with the same outcome
+(neutral), we find the first token where the condition's output leaves C0's and pass that
+divergence point through the same-token machinery under C0, the condition, and matched
+noise (\emph{fix attribution}).
+
+\subsection{Repair}
+\label{sec:design:repair}
+\rqiv{} turns the \rqii{} findings into three repair arms, each compared with controls that
+isolate the mechanism from a generic edit.
+\begin{itemize}
+  \item \textbf{Probe-gated steering} (training-free). At every attribute read, the
+  cross-fitted attribute-exists probe of RQ2c scores the residual stream; when it flags a
+  missing attribute, the state is pushed toward ``exists'' along the RQ2c direction and the
+  name is regenerated. The push is two class gaps, the peak of the RQ2c dose--response
+  curve. The gate threshold maximises $F_1$ on the pooled development split, the criterion
+  suited to a rare positive class~\cite{saito2015precision} ($p \geq 0.47$: precision
+  0.79, recall 0.42, firing on 0.85\% of reads); Youden's $J$, which ignores the base
+  rate, would fire at precision 0.13. Controls: the same push without a gate, along a
+  random direction, and under a random gate and a log-probability gate, both matched to
+  the probe gate's measured firing rate per model. Directional ablation of the
+  direction~\cite{arditi2024refusal} is reported as a published baseline; RQ2c predicts
+  it has no effect.
+  \item \textbf{Guidance on trigger}. When the same gate fires, the model regenerates the
+  line with a hint listing the object's real members. A static baseline constrains every
+  attribute read to real members whenever the object resolves, with no gate. A second use
+  of the trigger gives a target an \rqiii{} context condition only if the probe fires
+  anywhere in its no-edit generation, tested against 10,000 random triggers of the same
+  rate drawn within each model. Because this arm was added after the test results, it is
+  confirmed on a separate sample with the threshold, the conditions and a one-sided
+  permutation test fixed in advance: 600 targets (150 per stratum) from 83 training-pool
+  repositories that neither the probe nor the LoRA data used, all passing their own tests,
+  sized for 80\% power at the test-split effect.
+  \item \textbf{Layer-targeted LoRA}~\cite{hu2022lora}. Adapters on the last third of the
+  layers, where \rqii{} locates the correcting information (and CodeLlama's middle third,
+  where it decides), against all-layer adapters with the same number of trainable
+  parameters and adapters on a random band, trained on 6,000 examples per model from the
+  training pool, for all five models.
+\end{itemize}
+Every steering arm is paired with a no-edit run through the same inference path and the
+same hardware, because generations differ by 1--4\% between runs even without an edit (GPU
+nondeterminism), and by 22--42\% when the paired runs use different GPU types; the random
+controls absorb the remaining floor. Outcomes are pass rate, fixes and
+breaks, and the shift between failure classes; mechanism checks repeat the \rqi{}
+attribution, attention and probe readouts on repaired tokens. General ability is measured
+on HumanEval~\cite{chen2021codex} and MBPP~\cite{austin2021mbpp} as a paired difference
+against the base model with a bootstrap CI and McNemar's test, without a fixed
+non-inferiority margin. Thresholds and strengths are set on the development split, and the
+test split is evaluated once.
+
+\subsection{Case studies}
+\label{sec:design:case}
+\rqv{} applies the \rqi--\rqii{} readouts to three decisions other than correctness, on
+the frozen test targets, as proofs of concept. Each case contrasts two kinds of token and
+reports (i) a linear probe on the residual stream with repository-grouped five-fold
+cross-fitting and the layer chosen inside each training fold, compared with the token's
+own log-probability by a repository bootstrap of the AUROC difference (2,000 resamples),
+as in RQ2c; and (ii) where the decision is made: direct logit attribution of attention and
+of MLPs summed over the last third of the layers (\rqi) and tuned-lens commitment (RQ2a).
+The attribution and commitment differences use 20,000 repository-bootstrap resamples and
+two-sided bootstrap $p$-values. Within each use case, the tests of one contrast are
+Holm-corrected~\cite{holm1979simple}: 15 for library selection (three readouts, five
+models), 15 for its control, 2 for memorisation, and 20 probe-vs.-log-probability tests
+for detection.
+\begin{itemize}
+  \item \textbf{Library selection.} The file context already fixes the libraries, so each
+  target is also generated with its skeleton alone (signature and docstring; for instruct
+  models, the \rqi{} instruction plus ``including the imports it needs''), the setting in
+  which package hallucination is measured~\cite{spracklen2025packages}. Every imported
+  top-level module is labelled standard library, repository (any module or package name
+  in the repository at its snapshot), PyPI (the PyPI index on 23~November~2026, with
+  common import-to-distribution name mappings), or otherwise invented. A name squatted
+  after the models' release counts as real, so invented counts are lower bounds. The
+  analysed token is the first token of each module name, first occurrence per generation;
+  the contrast is invented vs.\ PyPI, with invented vs.\ repository modules as a control.
+  \item \textbf{Memorisation.} Only StarCoder2's training data is public. A generated token
+  is memorised if it lies in a window of at least 50 StarCoder2 tokens, the threshold of
+  \citet{carlini2023quantifying}, that occurs verbatim in The Stack (deduplicated
+  Python)~\cite{kocetkov2022stack} and not in the generation's own prompt; 32-token
+  windows~\cite{biderman2023emergent} serve as a sensitivity setting. Windows are matched
+  exactly through 64-bit hashes against all 13.0M files. Both the file-context and the
+  skeleton-only generations are used; in every sequence with a memorised span, up to five
+  memorised and five composed tokens (outside any matched window) are drawn with a fixed
+  seed.
+  \item \textbf{Detection.} Each instruct model reads, after its own file-context prompt
+  for a target, the human-written original and the code each of the five models generated
+  for it, all in the same code fence, so that only the code differs. The probe uses the
+  residual stream averaged over the code tokens; the baseline is their mean
+  log-probability, the standard zero-shot detection signal~\cite{gehrmann2019gltr,mitchell2023detectgpt}.
+  StarCoder2 is a generator but not a reader, because its fill-in-the-middle prompt takes
+  a body rather than a whole unit.
+\end{itemize}
+
+\subsection{Statistical analysis}
+\label{sec:design:stats}
+\paragraph{Sample size.}
+The quotas were fixed in advance from the pilot generations (498 targets, five
+models)\footnote{Script \texttt{rg5.study.power} in the replication package recomputes this
+analysis from the pilot data.}. Pass rates are compared on the same targets (between
+models, context conditions and repair arms) with McNemar's test, whose power depends on the
+share of discordant pairs; in the pilot, pairs of models disagreed on 11--16\% of targets.
+Passing clusters only weakly in repositories (intraclass correlation 0--0.02 per model), so
+with at most three function or five class targets per repository and stratum the design
+effect~\cite{kish1965survey} is at most 1.04 within a stratum and 1.13 over the test split.
+With the conservative values (16\% discordance, ICC 0.02) and the sample-size formula of
+\citet{connor1987sample}, 250 targets per stratum detect a 7-point difference at 80\% power
+and $\alpha = .05$ (9 points at the Bonferroni level $.05/7$ of the seven context contrasts
+first planned per model and stratum), and the 968 test targets detect 3.8 points (4.8). A
+5-point difference within a stratum would need about 810 targets, more than the class
+strata could supply. The token-level analyses are not sized separately: their units are the
+failures the models produce on these targets. For them we report effect sizes with
+repository-bootstrap CIs, and where we conclude that an effect is absent or negligible, we
+state the largest effect the interval still allows~\cite{lakens2017equivalence}, so that
+``no difference'' is not confused with ``too little data''.
+
+\paragraph{Models and corrections.}
+Failure rates (\rqi) are modelled with mixed-effects logistic regression with crossed
+random intercepts for repository and target. Error--control differences in \rqi{} are
+modelled with $y \sim \textit{error} \times \textit{in\_prompt} + \textit{model} + (1 \mid
+\textit{repo})$, once as is and once with a spline in the token's final log-probability
+(equal confidence). \rqii{} reports per-model error--control differences and causal effects
+with 95\% bootstrap CIs over repositories (2,000 resamples), causal effects net of the
+same edit at random positions or directions. Tests are corrected with Benjamini--Hochberg~\cite{benjamini1995controlling}
+across models, measures and error classes, and a sensitivity analysis drops pairs where
+the replay did not reproduce the generated token. \rqiii{} reports
+condition effects paired on the same targets and tokens, with repository-bootstrap CIs.
+Paired comparisons of repair arms (\rqiv) use the exact McNemar test with Holm
+correction~\cite{holm1979simple} over the arms of each table.
+Probe comparisons use a bootstrap over repositories.

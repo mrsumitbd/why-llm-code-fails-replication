@@ -1,0 +1,334 @@
+{
+ "contrast": {
+  "pos": "rq5:invented",
+  "neg": "rq5:pypi",
+  "kind": []
+ },
+ "models": {
+  "codellama-7b": {
+   "n": 379,
+   "n_pos": 26,
+   "n_repos": 91,
+   "n_repos_with_pos": 15,
+   "replay_agrees": 0.9947,
+   "logprob_auroc": 0.596,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.8221,
+     "neg_mean": 0.768,
+     "diff": 0.0541,
+     "ci95": [
+      0.0091,
+      0.1148
+     ],
+     "p_two_sided": 0.0219,
+     "n_boot": 20000
+    },
+    "commit_depth_tuned": {
+     "pos_mean": 0.7043,
+     "neg_mean": 0.5938,
+     "diff": 0.1105,
+     "ci95": [
+      0.0305,
+      0.2322
+     ],
+     "p_two_sided": 0.0056,
+     "n_boot": 20000
+    },
+    "attn_late": {
+     "pos_mean": 6.5613,
+     "neg_mean": 3.208,
+     "diff": 3.3533,
+     "ci95": [
+      1.1204,
+      4.5988
+     ],
+     "p_two_sided": 0.0006,
+     "n_boot": 20000
+    },
+    "mlp_late": {
+     "pos_mean": 5.6791,
+     "neg_mean": 10.776,
+     "diff": -5.0969,
+     "ci95": [
+      -6.9602,
+      -1.632
+     ],
+     "p_two_sided": 0.0021,
+     "n_boot": 20000
+    },
+    "final_logprob": {
+     "pos_mean": -0.7345,
+     "neg_mean": -0.5104,
+     "diff": -0.2241,
+     "ci95": [
+      -0.5223,
+      0.0899
+     ],
+     "p_two_sided": 0.1371,
+     "n_boot": 20000
+    }
+   }
+  },
+  "deepseek-coder-6.7b": {
+   "n": 384,
+   "n_pos": 45,
+   "n_repos": 90,
+   "n_repos_with_pos": 25,
+   "replay_agrees": 0.9896,
+   "logprob_auroc": 0.6759,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.8792,
+     "neg_mean": 0.7978,
+     "diff": 0.0814,
+     "ci95": [
+      0.0419,
+      0.1274
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "commit_depth_tuned": {
+     "pos_mean": 0.7937,
+     "neg_mean": 0.6881,
+     "diff": 0.1056,
+     "ci95": [
+      0.0425,
+      0.1785
+     ],
+     "p_two_sided": 0.0003,
+     "n_boot": 20000
+    },
+    "attn_late": {
+     "pos_mean": 17.3433,
+     "neg_mean": 9.9157,
+     "diff": 7.4276,
+     "ci95": [
+      5.1417,
+      9.3584
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "mlp_late": {
+     "pos_mean": 3.5264,
+     "neg_mean": 12.9811,
+     "diff": -9.4547,
+     "ci95": [
+      -10.749,
+      -8.068
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "final_logprob": {
+     "pos_mean": -0.5965,
+     "neg_mean": -0.2718,
+     "diff": -0.3247,
+     "ci95": [
+      -0.4991,
+      -0.1833
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    }
+   }
+  },
+  "llama31-8b": {
+   "n": 537,
+   "n_pos": 25,
+   "n_repos": 98,
+   "n_repos_with_pos": 15,
+   "replay_agrees": 0.9888,
+   "logprob_auroc": 0.5982,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.9187,
+     "neg_mean": 0.8751,
+     "diff": 0.0436,
+     "ci95": [
+      0.0052,
+      0.0829
+     ],
+     "p_two_sided": 0.0244,
+     "n_boot": 20000
+    },
+    "commit_depth_tuned": {
+     "pos_mean": 0.8738,
+     "neg_mean": 0.7397,
+     "diff": 0.134,
+     "ci95": [
+      0.0547,
+      0.218
+     ],
+     "p_two_sided": 0.0011,
+     "n_boot": 20000
+    },
+    "attn_late": {
+     "pos_mean": 10.8183,
+     "neg_mean": 5.426,
+     "diff": 5.3923,
+     "ci95": [
+      4.2345,
+      6.6114
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "mlp_late": {
+     "pos_mean": 5.2534,
+     "neg_mean": 9.9581,
+     "diff": -4.7047,
+     "ci95": [
+      -6.1339,
+      -3.2576
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "final_logprob": {
+     "pos_mean": -1.0056,
+     "neg_mean": -0.7944,
+     "diff": -0.2112,
+     "ci95": [
+      -0.5443,
+      0.0734
+     ],
+     "p_two_sided": 0.1476,
+     "n_boot": 20000
+    }
+   }
+  },
+  "qwen25-coder-7b": {
+   "n": 424,
+   "n_pos": 33,
+   "n_repos": 91,
+   "n_repos_with_pos": 17,
+   "replay_agrees": 0.9906,
+   "logprob_auroc": 0.561,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.9329,
+     "neg_mean": 0.903,
+     "diff": 0.0299,
+     "ci95": [
+      0.0142,
+      0.0548
+     ],
+     "p_two_sided": 0.0001,
+     "n_boot": 20000
+    },
+    "commit_depth_tuned": {
+     "pos_mean": 0.8864,
+     "neg_mean": 0.7808,
+     "diff": 0.1056,
+     "ci95": [
+      0.0664,
+      0.1519
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "attn_late": {
+     "pos_mean": 15.3009,
+     "neg_mean": 5.7349,
+     "diff": 9.566,
+     "ci95": [
+      6.5743,
+      11.0443
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "mlp_late": {
+     "pos_mean": 5.7307,
+     "neg_mean": 15.956,
+     "diff": -10.2253,
+     "ci95": [
+      -11.974,
+      -8.8248
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "final_logprob": {
+     "pos_mean": -0.7428,
+     "neg_mean": -0.5239,
+     "diff": -0.2189,
+     "ci95": [
+      -0.6179,
+      -0.0279
+     ],
+     "p_two_sided": 0.0204,
+     "n_boot": 20000
+    }
+   }
+  },
+  "starcoder2-7b": {
+   "n": 242,
+   "n_pos": 29,
+   "n_repos": 75,
+   "n_repos_with_pos": 24,
+   "replay_agrees": 0.9793,
+   "logprob_auroc": 0.5739,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.8998,
+     "neg_mean": 0.9083,
+     "diff": -0.0085,
+     "ci95": [
+      -0.0394,
+      0.0227
+     ],
+     "p_two_sided": 0.6064,
+     "n_boot": 20000
+    },
+    "commit_depth_tuned": {
+     "pos_mean": 0.8039,
+     "neg_mean": 0.7374,
+     "diff": 0.0665,
+     "ci95": [
+      0.016,
+      0.118
+     ],
+     "p_two_sided": 0.01,
+     "n_boot": 20000
+    },
+    "attn_late": {
+     "pos_mean": 9.5382,
+     "neg_mean": 4.5523,
+     "diff": 4.9859,
+     "ci95": [
+      3.3416,
+      6.6096
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "mlp_late": {
+     "pos_mean": 4.3978,
+     "neg_mean": 8.484,
+     "diff": -4.0862,
+     "ci95": [
+      -5.0173,
+      -3.0899
+     ],
+     "p_two_sided": 0.0,
+     "n_boot": 20000
+    },
+    "final_logprob": {
+     "pos_mean": -1.4486,
+     "neg_mean": -1.2021,
+     "diff": -0.2465,
+     "ci95": [
+      -0.6306,
+      0.1273
+     ],
+     "p_two_sided": 0.1948,
+     "n_boot": 20000
+    }
+   }
+  }
+ }
+}

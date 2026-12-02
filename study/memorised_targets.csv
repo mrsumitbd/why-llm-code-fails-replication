@@ -1,0 +1,12 @@
+target_id,split,repo,file,qualname,granularity,n_tokens,n_memorised,example_stack_file
+d760b586fdeb36b4,test,simchowitzlabpublic/nano-world-model,src/diffusion/respace.py,SpacedDiffusion,class,549,481,Baughn/nixgan/jax-diffusion/jax-guided-diffusion/lib/respace.py
+cb71d04ae8ea7e97,test,simchowitzlabpublic/nano-world-model,src/models/nanowm.py,TimestepEmbedder,class,468,120,Hramchenko/image2ddim/ldm/modules/diffusionmodules/util.py
+5d3ff3913bf42097,test,simchowitzlabpublic/nano-world-model,src/models/nanowm.py,Attention,class,613,126,TarzanZhao/alpa/tests/torch_frontend/test_zhen.py
+f81574d0aeb13d11,test,hermes-labs-ai/zer0dex,src/zer0dex/server.py,Mem0Handler,class,912,53,carstenfuchs/LoST/lost/server.py
+16eae4b83c255103,test,EdoardoFiore/StreamingCommunity-downloader,app/auth/deps.py,AuthMiddleware,class,604,54,teaglebuilt/bocadillo/bocadillo/middleware.py
+e8b7fb86074eaaa4,test,redis/fastapi-redis-sdk,src/redis_fastapi/ratelimit.py,RateLimitMiddleware,class,563,59,Constructionware/aspireAPI/aspire/core/reactor.py
+5e23ad8a3ce144c0,test,claude-world/trend-pulse,src/trend_pulse/plugins/sources/threads.py,ThreadsSource,class,970,51,Cjwpython/pygvm/pygvm/client.py
+69d0be1328186fa6,test,claude-world/trend-pulse,src/trend_pulse/plugins/sources/xiaohongshu.py,XiaohongshuSource,class,1300,50,Cjwpython/pygvm/pygvm/client.py
+8a8ef8d477d1a010,dev,EDF-Lab/ts-icl,src/tsicl/model/encoder/blocks/attention.py,Attention,class,1221,74,openclimatefix/perceiver-pytorch/perceiver_pytorch/layers.py
+b68eedf9e245b137,dev,EDF-Lab/ts-icl,src/tsicl/model/encoder/utils/utils.py,DiagonalGaussianDistribution,class,636,59,samedii/latent-diffusion/ldm/modules/distributions/distributions.py
+789e7075019c9b6a,dev,HKUDS/AutoSwarm,src/autoswarm/wire.py,RPC,class,1331,53,unazed/small-HTTP-server/proj2/webserver.py

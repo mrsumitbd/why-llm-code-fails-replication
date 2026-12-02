@@ -1,0 +1,411 @@
+{
+ "vs_base": {
+  "rq4_lora_all": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.2552,
+    "pass_arm": 0.2913,
+    "fixes": 63,
+    "breaks": 28,
+    "mcnemar_p": 0.0003,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0362,
+     "ci95": [
+      0.0161,
+      0.0562
+     ]
+    },
+    "attributeerror_control": 156,
+    "attributeerror_arm": 134
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.2975,
+    "pass_arm": 0.3151,
+    "fixes": 52,
+    "breaks": 35,
+    "mcnemar_p": 0.0857,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0176,
+     "ci95": [
+      0.0,
+      0.036
+     ]
+    },
+    "attributeerror_control": 111,
+    "attributeerror_arm": 129
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2717,
+    "pass_arm": 0.2707,
+    "fixes": 53,
+    "breaks": 54,
+    "mcnemar_p": 1.0,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.001,
+     "ci95": [
+      -0.0235,
+      0.0212
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 134
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.312,
+    "pass_arm": 0.3182,
+    "fixes": 48,
+    "breaks": 42,
+    "mcnemar_p": 0.5984,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0062,
+     "ci95": [
+      -0.0125,
+      0.0259
+     ]
+    },
+    "attributeerror_control": 133,
+    "attributeerror_arm": 120
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2459,
+    "pass_arm": 0.251,
+    "fixes": 43,
+    "breaks": 38,
+    "mcnemar_p": 0.657,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0052,
+     "ci95": [
+      -0.015,
+      0.0253
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 137
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2764,
+    "pass_arm": 0.2893,
+    "fixes": 259,
+    "breaks": 197,
+    "mcnemar_p": 0.0042,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": 0.0128,
+     "ci95": [
+      0.0016,
+      0.0235
+     ]
+    },
+    "attributeerror_control": 666,
+    "attributeerror_arm": 654
+   }
+  },
+  "rq4_lora_random": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.2552,
+    "pass_arm": 0.2913,
+    "fixes": 67,
+    "breaks": 32,
+    "mcnemar_p": 0.0006,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0362,
+     "ci95": [
+      0.0168,
+      0.0562
+     ]
+    },
+    "attributeerror_control": 156,
+    "attributeerror_arm": 119
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.2975,
+    "pass_arm": 0.3182,
+    "fixes": 54,
+    "breaks": 34,
+    "mcnemar_p": 0.0422,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0207,
+     "ci95": [
+      0.0022,
+      0.0382
+     ]
+    },
+    "attributeerror_control": 111,
+    "attributeerror_arm": 118
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2717,
+    "pass_arm": 0.2634,
+    "fixes": 56,
+    "breaks": 64,
+    "mcnemar_p": 0.523,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0083,
+     "ci95": [
+      -0.0303,
+      0.012
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 118
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.312,
+    "pass_arm": 0.3295,
+    "fixes": 60,
+    "breaks": 43,
+    "mcnemar_p": 0.1145,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0176,
+     "ci95": [
+      -0.0033,
+      0.0399
+     ]
+    },
+    "attributeerror_control": 133,
+    "attributeerror_arm": 127
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2459,
+    "pass_arm": 0.2562,
+    "fixes": 43,
+    "breaks": 33,
+    "mcnemar_p": 0.3019,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0103,
+     "ci95": [
+      -0.0102,
+      0.0299
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 148
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2764,
+    "pass_arm": 0.2917,
+    "fixes": 280,
+    "breaks": 206,
+    "mcnemar_p": 0.0009,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": 0.0153,
+     "ci95": [
+      0.0053,
+      0.0251
+     ]
+    },
+    "attributeerror_control": 666,
+    "attributeerror_arm": 630
+   }
+  },
+  "rq4_lora_targeted": {
+   "codellama-7b": {
+    "n": 968,
+    "pass_control": 0.2552,
+    "pass_arm": 0.282,
+    "fixes": 64,
+    "breaks": 38,
+    "mcnemar_p": 0.0129,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0269,
+     "ci95": [
+      0.006,
+      0.0479
+     ]
+    },
+    "attributeerror_control": 156,
+    "attributeerror_arm": 137
+   },
+   "deepseek-coder-6.7b": {
+    "n": 968,
+    "pass_control": 0.2975,
+    "pass_arm": 0.3202,
+    "fixes": 44,
+    "breaks": 22,
+    "mcnemar_p": 0.0092,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0227,
+     "ci95": [
+      0.0064,
+      0.0399
+     ]
+    },
+    "attributeerror_control": 111,
+    "attributeerror_arm": 115
+   },
+   "llama31-8b": {
+    "n": 968,
+    "pass_control": 0.2717,
+    "pass_arm": 0.2696,
+    "fixes": 37,
+    "breaks": 39,
+    "mcnemar_p": 0.9088,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0021,
+     "ci95": [
+      -0.0199,
+      0.015
+     ]
+    },
+    "attributeerror_control": 127,
+    "attributeerror_arm": 135
+   },
+   "qwen25-coder-7b": {
+    "n": 968,
+    "pass_control": 0.312,
+    "pass_arm": 0.3068,
+    "fixes": 36,
+    "breaks": 41,
+    "mcnemar_p": 0.6488,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": -0.0052,
+     "ci95": [
+      -0.0239,
+      0.0147
+     ]
+    },
+    "attributeerror_control": 133,
+    "attributeerror_arm": 125
+   },
+   "starcoder2-7b": {
+    "n": 968,
+    "pass_control": 0.2459,
+    "pass_arm": 0.2479,
+    "fixes": 27,
+    "breaks": 25,
+    "mcnemar_p": 0.8899,
+    "diff": {
+     "n": 968,
+     "repos": 124,
+     "mean": 0.0021,
+     "ci95": [
+      -0.0147,
+      0.0177
+     ]
+    },
+    "attributeerror_control": 139,
+    "attributeerror_arm": 130
+   },
+   "pooled": {
+    "n": 4840,
+    "pass_control": 0.2764,
+    "pass_arm": 0.2853,
+    "fixes": 208,
+    "breaks": 165,
+    "mcnemar_p": 0.0295,
+    "diff": {
+     "n": 4840,
+     "repos": 124,
+     "mean": 0.0089,
+     "ci95": [
+      -0.0002,
+      0.0178
+     ]
+    },
+    "attributeerror_control": 666,
+    "attributeerror_arm": 642
+   }
+  }
+ },
+ "between": {
+  "rq4_lora_all|rq4_lora_random": {
+   "n": 4840,
+   "pass_control": 0.2893,
+   "pass_arm": 0.2917,
+   "fixes": 141,
+   "breaks": 129,
+   "mcnemar_p": 0.5033,
+   "diff": {
+    "n": 4840,
+    "repos": 124,
+    "mean": 0.0025,
+    "ci95": [
+     -0.0043,
+     0.0089
+    ]
+   },
+   "attributeerror_control": 654,
+   "attributeerror_arm": 630
+  },
+  "rq4_lora_all|rq4_lora_targeted": {
+   "n": 4840,
+   "pass_control": 0.2893,
+   "pass_arm": 0.2853,
+   "fixes": 193,
+   "breaks": 212,
+   "mcnemar_p": 0.3711,
+   "diff": {
+    "n": 4840,
+    "repos": 124,
+    "mean": -0.0039,
+    "ci95": [
+     -0.0135,
+     0.005
+    ]
+   },
+   "attributeerror_control": 654,
+   "attributeerror_arm": 642
+  },
+  "rq4_lora_random|rq4_lora_targeted": {
+   "n": 4840,
+   "pass_control": 0.2917,
+   "pass_arm": 0.2853,
+   "fixes": 194,
+   "breaks": 225,
+   "mcnemar_p": 0.1427,
+   "diff": {
+    "n": 4840,
+    "repos": 124,
+    "mean": -0.0064,
+    "ci95": [
+     -0.0149,
+     0.0018
+    ]
+   },
+   "attributeerror_control": 630,
+   "attributeerror_arm": 642
+  }
+ }
+}

@@ -1,0 +1,182 @@
+\section{RQ4: Can the Mechanism Repair the Code Before It Enters the Codebase?}
+\label{sec:rq4}
+\paragraph{Motivation.}
+\rqii{} identifies three properties a repair can build on. The model represents that an
+attribute does not exist (AUROC 0.86--0.94; clearly above the model's own confidence in
+StarCoder2, Llama and DeepSeek) but does not use the representation, so a
+training-free fix must amplify rather than remove it; a global push toward ``exists'' also
+lowers real names, so it needs a trigger, for which the probe itself is a candidate.
+Information that corrects a wrong name enters through late layers, so post-training can be
+restricted to the last third of the network (and the middle for CodeLlama). The
+pre-generation signal reflects shared task difficulty, so an early trigger can flag hard
+tasks but not a model's specific failure. The steering effect in \rqii{} (at strength 2,
+wrong names switch to a real member 5.3 points more often than under the opposite push,
+clearest in Llama and absent in DeepSeek and CodeLlama) is evidence that the
+representation is causally meaningful, not yet a repair. \rqiii{} adds that context alone does not repair:
+it makes the model doubt a wrong token but rarely supplies the right one.
+\paragraph{Approach.}
+Three arms (\Cref{sec:design:repair}): probe-gated steering along the RQ2c direction,
+guidance with the object's real members when the probe fires, and LoRA restricted to the
+layers \rqii{} identifies, each against controls that apply the same kind of edit without
+the mechanism (random direction, matched random and log-probability gates, all-layer and
+random-band adapters), plus directional ablation and static member-constrained decoding
+as baselines. The gate (a cross-fitted logistic probe on the RQ2c attribute reads) and the
+direction are fitted on the corrected RQ2c labels; the gate fires at $p \geq 0.127$, the
+threshold that maximises $F_1$ on the pooled development split.
+\paragraph{Results.}
+All arms are compared with their paired control on the same targets; the test split is
+evaluated once with settings fixed on dev, and intervals are 95\% bootstrap CIs over
+repositories.
+
+\subsection{Training-free arms: the model's knowledge cannot be used from outside}
+
+\paragraph{Probe-gated steering changes names but not outcomes.}
+On test the gate fires at 3,474 of 105,216 attribute decision points (3.3\%) and the push
+changes the emitted name at 543 of them (16\%), against 232 of 3,553 (7\%) for a random
+direction under the same gate and 128 of 3,779 (3\%) for the same push at random positions
+of matched rate: the probe finds positions where the push acts. The changed names do not
+make the code pass: 5 fixes against 6 breaks (\Cref{tab:rq4:steer}), and the interval
+($-0.0$ pp [$-0.2$, $+0.1$]) rules out a gain larger than 0.1 pp. Its controls are no
+better: a random direction under the same gate gives 2 / 2, a log-probability gate of
+matched rate 10 / 14, and the random gate 1 / 10, with 7 of its breaks on targets the
+push edited. Without the gate, the push toward ``exists'' tends to
+harm ($-0.5$ pp [$-0.9$, $-0.1$], 33 / 57, $p = .015$, Holm-adjusted $.09$). This is consistent with the
+``missing'' direction marking a doubtful name without carrying which member is right:
+moving along it pushes the model away from the wrong name, not toward the correct one.
+
+\paragraph{Abliteration is harmful where the direction sits on the decision path.}
+Removing the direction from every layer lowers the pass rate by 1.7 pp (134 fixes, 218
+breaks; dev $-2.0$ pp, $p = .01$). The harm comes from CodeLlama ($-3.4$ pp [$-5.4$, $-1.5$])
+and Llama ($-3.5$ pp [$-5.6$, $-1.4$]); DeepSeek, Qwen and StarCoder2 are unaffected. These
+are the two models whose name decision \rqii{} placed at or next to the probe's layer, so
+there the direction carries information the computation uses, even though it is not the
+error signal itself.
+
+\begin{table}[t]
+\caption{Training-free arms and baselines on test (968 targets $\times$ 5 models, 4,840
+pairs per arm), each against the no-edit run through the same inference path. $p$: exact
+McNemar test, Holm-adjusted over the eight rows.}
+\label{tab:rq4:steer}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+Arm & Pass-rate diff. [95\% CI] & Fixes / breaks & McNemar $p$ (Holm) & Tokens changed \\
+\midrule
+Probe-gated steering & $-0.0$ [$-0.2$, $+0.1$] & 5 / 6 & 1.0 & 543 \\
+Random direction, same gate & $+0.0$ [$-0.1$, $+0.1$] & 2 / 2 & 1.0 & 232 \\
+Random gate, matched rate & $-0.2$ [$-0.3$, $-0.1$] & 1 / 10 & .08 & 128 \\
+Log-probability gate, matched rate & $-0.1$ [$-0.3$, $+0.1$] & 10 / 14 & 1.0 & 1,336 \\
+Ungated push & $-0.5$ [$-0.9$, $-0.1$] & 33 / 57 & .09 & 3,394 \\
+Guidance on trigger & $-0.0$ [$-0.1$, $+0.0$] & 0 / 2 & 1.0 & 54 hints \\
+Static member constraint & $-0.0$ [$-0.2$, $+0.0$] & 1 / 3 & 1.0 & 93 \\
+Directional ablation & $-1.7$ [$-2.7$, $-0.9$] & 134 / 218 & $<$.001 & all positions \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\paragraph{Static information reaches only what the model already gets right.}
+The member hint is given 54 times and the static constraint changes 93 tokens; neither changes
+the pass rate. Only 9\% of attribute reads in the dev ground truth resolve statically, and
+on those the models already write real members; the static constraint removes 12
+AttributeErrors on test, but those targets still fail for other reasons.
+
+\paragraph{The probe as a trigger for context.}
+Used as a switch rather than a direction, the probe helps. A target receives an \rqiii{}
+context condition only if the probe fires anywhere in its no-edit generation (27\% of
+targets); otherwise it keeps the plain generation. Against 10,000 random triggers of the
+same rate drawn within each model, the probe trigger nets more fixes than breaks on test
+in seven of eight conditions (KAG $+40$, 58 / 18, $p = .0001$; KAG+CAG+RAG $+47$,
+$p = .0001$; oracle $+33$, $p = .07$); dev, a third of the size, points the same way
+without reaching significance (KAG+CAG $+11$, $p = .06$). We therefore confirmed the
+result on 600 further targets from 83 training-pool repositories that neither the probe
+nor the LoRA data had seen (150 per stratum, all passing their own tests; 600 targets give
+80\% power at the test effect with a margin for its inflation), with the conditions, the
+threshold rule and the one-sided permutation test fixed in advance.\footnote{The
+confirmation was pre-registered with a gate fitted before the RQ2c labeller was corrected;
+it confirmed as well (KAG $+15$, $p = .004$; KAG+CAG+RAG $+30$, $p = .0004$). We report the
+gate fitted on the corrected labels throughout.} Both conditions confirm
+(\Cref{tab:rq4:trigger}): the triggered 27\% of targets gain from context two to three
+times more often than they lose. For KAG, the trigger is the only way context helps at
+all; with all three segments, context on every target still repairs about as much
+(+55 against +47), at 141 breaks instead of 26.
+
+\begin{table}[t]
+\caption{Probe-triggered context on the pre-registered confirmation sample (600 targets
+$\times$ 5 models; all 3,000 pairs). Net = fixes $-$ breaks against the plain
+generation; $p$ against 10,000 random triggers of the same rate per model.}
+\label{tab:rq4:trigger}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+Context & Probe trigger: net (fixes / breaks) & One-sided $p$ & Every target: net (fixes / breaks) \\
+\midrule
+KAG & $+21$ (43 / 22) & .002 & $+1$ (130 / 129) \\
+KAG+CAG+RAG & $+47$ (73 / 26) & .0001 & $+55$ (196 / 141) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\subsection{Layer-targeted LoRA repairs a little, wherever it is trained}
+
+LoRA raises the pass rate by 0.9--1.5 pp (\Cref{tab:rq4:lora}), driven by CodeLlama
+(+2.7 to +3.6 pp) and DeepSeek (+1.8 to +2.3 pp); Qwen, Llama and StarCoder2 do not move.
+The band \rqii{} points to repairs no more than all layers or a random band with the same
+number of trainable parameters: paired against each other on the same targets, every
+difference includes zero (targeted $-$ random: $-0.6$ pp [$-1.5$, $+0.2$]), and the
+intervals rule out an advantage of the targeted band larger than 0.2 pp over the random
+band and 0.5 pp over all layers (targeted $-$ all: $-0.4$ pp [$-1.4$, $+0.5$]). None of the
+variants costs general ability measurably: on HumanEval and MBPP pooled (664 problems),
+the only interval below zero is Qwen's random band ($-3.3$ pp [$-6.0$, $-0.5$]), and
+CodeLlama gains 3.5--4.5 pp under every variant.
+
+\begin{table}[t]
+\caption{LoRA variants on the repository targets (test, 4,840 pairs, against the base
+model's generation) and on HumanEval + MBPP (664 problems; range over models of the
+paired difference).}
+\label{tab:rq4:lora}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+Variant & Pass-rate diff. [95\% CI] & Fixes / breaks & McNemar $p$ (Holm) & HumanEval+MBPP \\
+\midrule
+Targeted band & $+0.9$ [$-0.0$, $+1.8$] & 208 / 165 & .03 & $-2.1$ to $+4.4$ \\
+All layers & $+1.3$ [$+0.2$, $+2.4$] & 259 / 197 & .008 & $-1.2$ to $+4.5$ \\
+Random band & $+1.5$ [$+0.5$, $+2.5$] & 280 / 206 & .003 & $-3.3$ to $+3.5$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\paragraph{Why: LoRA flattens confidence through the late read-out.}
+Replaying every \rqi{} failing token through the base and the LoRA weights shows what
+changed. LoRA lowers the wrong token's log-probability by 0.4--0.7, but a correct control
+token loses 60--85\% as much; the late-MLP support that \rqi{} found missing at failing
+tokens drops at failing and control tokens alike. In the four instruct models the gap
+between the correct and the wrong token grows by 1.0--4.7 log-probability, yet the
+correct token becomes top-1 in at most 6.6\% of cases: as with repository context in
+\rqiii, the model is made to doubt, not given the answer, and the repairs are near-ties
+that the general shift tips over. Where the change happens explains why localisation buys
+nothing: with targeted or all-layer adapters the change in direct attribution sits in the
+trained layers, but with a random earlier band the trained layers barely change their own
+output ($-0.03$ to $-0.31$) and the untouched later layers carry the change (CodeLlama
+$-1.8$, DeepSeek $-6.5$ outside the band). The late layers read the residual stream, so
+training any band changes what they read. StarCoder2, whose gap shrinks under all three
+variants, gains nothing.
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep}{\textbf{Answer to RQ4.}
+The mechanism does not turn into a repair. Every model knows when an attribute does not
+exist, and a probe can find the positions where the model is about to write one, but
+pushing the model along that representation changes names without fixing code, and
+removing it harms the two models whose decision runs through it. Static member
+information reaches only names the model already gets right. LoRA repairs 0.9--1.5 pp
+without measurable cost, but the layers \rqii{} singles out do no better than any other
+band, because fine-tuning anywhere lowers confidence through the same late read-out
+rather than supplying the missing information. Where the probe does help is as a trigger:
+adding repository context only where it fires repairs two to three times more often than
+it breaks, confirmed on a held-out sample. The probe tells when the model needs more
+context, not which way to steer it.}}

@@ -1,0 +1,17 @@
+{
+  "frozen": {
+    "dataset": "mrahman2025/pyrepo-snapshots-2026",
+    "dataset_revision": "003e218077a8a2d0a8a5bff672579e7b83338705",
+    "passing_repos": 1328
+  },
+  "seed": 20261112,
+  "excluded_pilot": 24,
+  "pilot_not_in_frozen": [],
+  "excluded_unlicensed": 133,
+  "eligible": 1171,
+  "splits": {
+    "train": 976,
+    "test": 150,
+    "dev": 45
+  }
+}

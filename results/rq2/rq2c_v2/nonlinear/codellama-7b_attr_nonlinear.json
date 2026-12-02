@@ -1,0 +1,26 @@
+{
+ "model": "codellama-7b",
+ "n": 3470,
+ "n_missing": 100,
+ "layers": [
+  18,
+  14,
+  16,
+  14,
+  30
+ ],
+ "linear_auroc": 0.8701,
+ "mlp_auroc": 0.8609,
+ "mlp_minus_linear": {
+  "diff": -0.0092,
+  "ci95": [
+   -0.0433,
+   0.0299
+  ],
+  "p_one_sided": 0.6485
+ },
+ "linear_shuffled_auroc": 0.5012,
+ "mlp_shuffled_auroc": 0.5628,
+ "linear_selectivity": 0.3689,
+ "mlp_selectivity": 0.2981
+}

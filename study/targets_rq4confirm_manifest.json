@@ -1,0 +1,26 @@
+{
+  "split": "train",
+  "seed": 20261121,
+  "quota_per_stratum": 150,
+  "max_per_repo_and_stratum": {
+    "function": 3,
+    "class": 5
+  },
+  "dependency_thresholds": {
+    "function": 2.0,
+    "class": 7.0
+  },
+  "thresholds_from": "test+dev pools",
+  "pool_repos": 976,
+  "pool_repos_with_candidates": 885,
+  "repos_sampled": 83,
+  "targets": 600,
+  "per_stratum": {
+    "function:few": 150,
+    "function:many": 150,
+    "class:few": 150,
+    "class:many": 150
+  },
+  "excluded": 7253,
+  "short": {}
+}

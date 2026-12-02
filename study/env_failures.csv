@@ -1,0 +1,75 @@
+full_name,split,stage,cause,detail
+abkafi1234/MLatelier,dev,coverage:timeout,timeout,
+elophanto/EloPhanto,dev,fetch:resolve_or_download,resolve_offline,ERROR: No matching distribution found for rapidocr-onnxruntime==1.4.4
+Axiomatic-AI/ax-prover-base,pilot,coverage:interrupted,other,17 errors in 4.86s
+Auriti-Labs/geo-optimizer-skill,test,coverage:internal_error,coverage_clash,"1 failed, 2020 passed, 35 skipped, 75 warnings, 515 errors in 604.10s (0:10:04)"
+Climate-Vision/ClimateVision,test,coverage:usage_error,system_lib,E   ImportError: libGL.so.1: cannot open shared object file: No such file or directory
+aws-bench/aws-bench,test,build:offline_install,resolve_offline,"cause: Because ninja was not found in the provided package locations and you require ninja>=1.8.2, we can conclude that your requirements are unsatisfiable."
+hidingwill/AbletonBridge,test,fetch:resolve_or_download,system_lib,× Encountered error while generating package metadata.
+kap-sh/capo,test,coverage:usage_error,module_not_found,E   ModuleNotFoundError: No module named 'capo_s3'
+spaceqat/fatqat,test,coverage:usage_error,pytest_plugin_or_args,"ERROR: Error importing plugin ""scipy_doctest"": No module named 'scipy_doctest'"
+AHEKOT/ComfyUI_HYWorld2,train,build:offline_install,git_url_dep,error: Failed to download and build `utils3d @ git+https://github.com/EasternJournalist/utils3d.git@c5daf6f6c244d251f252102d09e9b7bcef791a38`
+AI-Safety-Institute/transect,train,coverage:timeout,timeout,
+AgentCombo/Mandol,train,build:offline_install,other,error: Failed to download `flash-attn @ https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3/flash_attn-2.8.3+cu12torch2.8cxx11abiTRUE-cp312-cp312-linux_x86_64.whl`
+AgriciDaniel/claude-blog,train,coverage:timeout,timeout,
+Aratako/Irodori-TTS-Server,train,fetch:resolve_or_download,other,ValueError: Memoryview is too large
+Axellwppr/motion_tracking,train,fetch:resolve_or_download,resolve_offline,"And because active-adaptation==0.0.0 depends on torch==2.10.0, we can conclude that active-adaptation==0.0.0 cannot be used."
+ClickHouse/nerve,train,fetch:resolve_or_download,resolve_offline,ERROR: No matching distribution found for lazyllm==1.2.2
+EurekaClaw/EurekaClaw,train,coverage:interrupted,module_not_found,"1 warning, 2 errors in 23.34s"
+Gen-416/AgXRAW,train,coverage:interrupted,other,"1 skipped, 1 error in 6.63s"
+Kookiejarz/Auto_XDP,train,fetch:checkout,other,
+NVIDIA/structured-data-models,train,fetch:resolve_or_download,resolve_offline,error: No solution found when resolving dependencies
+NVlabs/alpamayo1.5,train,coverage:interrupted,module_not_found,2 errors in 0.32s
+NVlabs/alpamayo2,train,coverage:interrupted,module_not_found,1 error in 0.31s
+NadirRouter/NadirClaw,train,coverage:timeout,timeout,
+P0luz/Ombre-Brain,train,coverage:internal_error,coverage_clash,"2850 passed, 116 skipped, 5 warnings, 124 errors in 242.09s (0:04:02)"
+SirhanMacx/Claw-ED,train,coverage:timeout,timeout,
+Slackness1/StockRadar,train,fetch:resolve_or_download,other,cause: Metadata field Name not found
+Synthefy/synthefy-nori,train,fetch:resolve_or_download,resolve_offline,error: No solution found when resolving dependencies for split (markers: python_full_version >= '3.14' and sys_platform == 'linux')
+ThinkFlowLab/system1-agents,train,fetch:resolve_or_download,git_url_dep,error: Failed to resolve dependencies for package `openjiuwen==0.1.18`
+ThreatRecall/zettelforge,train,coverage:timeout,timeout,
+Yinsongxu/LLM2Jev,train,build:offline_install,timeout,nvidia-smi command not found. Ensure NVIDIA drivers are installed.
+adamchainz/profiling-explorer,train,coverage:usage_error,other,ERROR: Unknown config option: DJANGO_SETTINGS_MODULE
+agenticfabriq/mnemiq,train,coverage:timeout,timeout,
+agentscope-ai/TuFT,train,coverage:interrupted,module_not_found,!!!!!!!!!!!!!!!!!!! Interrupted: 27 errors during collection !!!!!!!!!!!!!!!!!!!
+andimarafioti/faster-qwen3-tts,train,coverage:interrupted,system_lib,1 error in 30.40s
+anime-song/tsumugi,train,fetch:resolve_or_download,resolve_offline,error: No solution found when resolving dependencies
+aws-samples/sample-serverless-architecture-cimd-with-cognito,train,coverage:interrupted,module_not_found,2 errors in 1.85s
+blixvip/easyedit,train,fetch:checkout,other,
+bndct-devops/tome,train,coverage:usage_error,coverage_clash,E   (Background on this error at: https://sqlalche.me/e/21/e3q8)
+borhen68/TokenTamer,train,coverage:interrupted,timeout,"1 warning, 1 error in 133.23s (0:02:13)"
+bufbuild/protobuf-py,train,fetch:resolve_or_download,resolve_offline,"cause: Because googleapis-googleapis-bufbuild-py was not found in the package registry and you require googleapis-googleapis-bufbuild-py==0.7.0.1.20261015202054+8ac61b9e5023, we can conclude that your"
+ccf/agentcairn,train,coverage:timeout,timeout,
+cornellsh/codex-proxy,train,coverage:usage_error,module_not_found,E   ModuleNotFoundError: No module named 'requests'
+deepfounder-ai/castor,train,coverage:timeout,timeout,
+developmentseed/lazycogs,train,coverage:timeout,timeout,
+dlt-hub/dlthub-ai-harness,train,coverage:interrupted,module_not_found,1 error in 4.07s
+electkismet/eltdx,train,build:offline_install,resolve_offline,"cause: Because puccinialin was not found in the provided package locations and you require puccinialin, we can conclude that your requirements are unsatisfiable."
+fast-collections/fast-collections,train,coverage:usage_error,module_not_found,E   ModuleNotFoundError: No module named 'fast_collections.fast_collections'
+garycli/garycli,train,fetch:build_backends,resolve_offline,ERROR: No matching distribution found for gary-not-a-pip-package
+goduni/unihttp,train,coverage:interrupted,module_not_found,"1 skipped, 25 errors in 1.75s"
+kappa90/dinobase,train,coverage:timeout,timeout,
+keltokhy/jgrep,train,fetch:resolve_or_download,other,error: Distribution not found at: file:///scratch/mrahman2/rg5/study/src/jevkit-core
+knowsuchagency/mcp2cli,train,coverage:interrupted,timeout,1 error in 133.86s (0:02:13)
+komalharshita/DevPath,train,coverage:timeout,timeout,
+last9/gpu-telemetry,train,coverage:interrupted,other,2 errors in 4.51s
+luuquangvu/blueprints-updater,train,coverage:usage_error,module_not_found,E   ModuleNotFoundError: No module named 'homeassistant'
+lyonzin/knowledge-rag,train,coverage:internal_error,coverage_clash,"480 passed, 14 skipped, 5 deselected, 5 warnings, 1576 errors in 245.60s (0:04:05)"
+mts-ai/OpenAutoNLU,train,fetch:resolve_or_download,resolve_offline,"cause: Because seqeval==1.2.2 has inconsistent metadata and open-autonlu==1.0.0 depends on seqeval==1.2.2, we can conclude that open-autonlu==1.0.0 cannot be used."
+n24q02m/crg,train,coverage:interrupted,other,!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
+nominal-io/instro,train,build:offline_install,resolve_offline,"cause: Because puccinialin was not found in the provided package locations and you require puccinialin, we can conclude that your requirements are unsatisfiable."
+r0b0tlab/hermes-concurrent-agents,train,build:offline_install,timeout,error: <urlopen error [Errno 110] Connection timed out>
+simonw/chartroom,train,coverage:interrupted,module_not_found,1 error in 2.83s
+sld272/Ximalaya-Downloader-Next,train,coverage:internal_error,coverage_clash,"349 passed, 1 skipped, 5 warnings, 181 errors in 65.57s (0:01:05)"
+softpudding/OpenBrowser,train,build:offline_install,git_url_dep,error: Failed to download and build `litellm @ git+https://github.com/softpudding/litellm.git@363075400d97a5252fd2eb60c4f8d44bb529057c`
+stanford-star/plurel,train,coverage:usage_error,pytest_plugin_or_args,python -m pytest: error: unrecognized arguments: -n --dist
+staskh/trading_skills,train,coverage:timeout,timeout,
+tate233/todolist,train,fetch:resolve_or_download,resolve_offline,"cause: Because markdown==3.10.2 has no publish time and there are no versions of markdown, we can conclude that markdown>=3.5,<4 cannot be used."
+thetahealth/mirobody-eval,train,fetch:resolve_or_download,resolve_offline,ERROR: No matching distribution found for pyppmd==1.1.1
+tirth8205/code-review-graph,train,coverage:interrupted,coverage_clash,
+ubermenchh/anki-cli,train,coverage:internal_error,coverage_clash,"650 passed, 3521 errors in 548.56s (0:09:08)"
+upbit-official/upbit-sdk-python,train,fetch:resolve_or_download,other,
+vmware-skills/VMware-AIops,train,fetch:resolve_or_download,other,error: Distribution not found at: file:///scratch/mrahman2/rg5/study/src/VMware-Monitor
+wuwangzhang1216/abliterix,train,build:offline_install,resolve_offline,"cause: Because nose was not found in the provided package locations and you require nose>=1.0, we can conclude that your requirements are unsatisfiable."
+yantrikos/yantrikdb-hermes-plugin,train,coverage:internal_error,coverage_clash,"104 passed, 3 skipped, 4 xfailed, 837 errors in 118.55s (0:01:58)"
+zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships,train,build:offline_install,timeout,error: <urlopen error [Errno 110] Connection timed out>

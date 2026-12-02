@@ -1,0 +1,124 @@
+\section{RQ5: Beyond Generation}
+\label{sec:rq5}
+\paragraph{Motivation.}
+\rqi--\rqiv{} use mechanistic interpretability to explain and repair functional failures.
+The same tools may help with other questions practitioners ask about LLM-generated code.
+As a proof of concept, we ask whether they give a mechanistic account in three use cases.
+\emph{Library selection}: models import packages that do not exist, which attackers can
+register under the hallucinated name~\cite{spracklen2025packages}, and the imports they
+choose are not always robust~\cite{latendresse_TSE2026}. \emph{Memorisation}: a model can
+reproduce code it was trained on rather than compose new code~\cite{carlini2023quantifying},
+which matters for licensing and for evaluation on contaminated data. \emph{Detection}:
+detectors of LLM-generated code are built for one model and do not transfer to
+others~\cite{suh2024empirical,rahman2026automatic}, and it is unclear what signal they rely on.
+Each case asks whether the model's internal state separates the two kinds of decision
+better than the model's own confidence does, and where in the model the difference arises.
+We keep each case to a proof of concept: one contrast, the probe and attribution
+readouts of \rqi{} and \rqii, and no repair.
+
+\paragraph{Approach.} See \Cref{sec:design:case}.
+
+\paragraph{Results: library selection.}
+With the file as context, the file's imports already fix the libraries: only 134 of 4,688
+test generations write any import, and every package they import exists. Without
+context (signature and docstring only), the five models write 8,053 distinct imports for
+the 968 test targets, and 158 name a module that exists nowhere: not in the standard
+library, the repository or PyPI. Most are guesses at the project's own modules (for
+example \texttt{linear\_issue\_chunk\_metadata} for a class named
+\texttt{LinearIssueChunkMetadata}) rather than invented third-party packages.
+\Cref{tab:rq5:library} compares the first token of invented and real third-party module
+names. In every model a probe on the residual stream separates them far better than the
+token's log-probability (AUROC 0.83--0.94 against 0.56--0.68), the invented names receive
+more late attention and less late MLP support, and the tuned lens settles them 7--13\% of
+depth later. Real packages are recalled from the weights; invented names are assembled
+from the prompt.
+
+\begin{table}[t]
+\centering
+\caption{\rqv, library selection (test, no repository context): invented vs.\ real PyPI
+module names, at the name's first token. AUROC of a cross-fitted probe and of the token's
+log-probability; attribution is the direct logit attribution of attention and of MLPs over
+the last third of the layers (logits), commitment the tuned-lens depth from which the
+token stays top-1 (fraction of depth). Invented minus real, with 95\% repository-bootstrap
+CIs (20,000 resamples); all 15 differences remain significant after Holm correction.}
+\label{tab:rq5:library}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Model & Invented / real & Probe & Log-prob & Late attention & Late MLP & Commitment \\
+\midrule
+Qwen & 33 / 391 & 0.91 & 0.56 & $+9.6$ [6.6, 11.0] & $-10.2$ [$-12.0$, $-8.8$] & $+0.11$ [0.07, 0.15] \\
+DeepSeek & 45 / 339 & 0.94 & 0.68 & $+7.4$ [5.1, 9.4] & $-9.5$ [$-10.7$, $-8.1$] & $+0.11$ [0.04, 0.18] \\
+CodeLlama & 26 / 353 & 0.87 & 0.60 & $+3.4$ [1.1, 4.6] & $-5.1$ [$-7.0$, $-1.6$] & $+0.11$ [0.03, 0.23] \\
+StarCoder2 & 29 / 213 & 0.83 & 0.57 & $+5.0$ [3.3, 6.6] & $-4.1$ [$-5.0$, $-3.1$] & $+0.07$ [0.02, 0.12] \\
+Llama & 25 / 512 & 0.94 & 0.60 & $+5.4$ [4.2, 6.6] & $-4.7$ [$-6.1$, $-3.3$] & $+0.13$ [0.05, 0.22] \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+The probe gain over log-probability is $+0.26$ to $+0.35$ AUROC, every CI above zero
+(smallest: Qwen, $+0.35$ [0.10, 0.47]). A control limits what this shows.
+Compared with real modules of the repository itself, which are also project-specific
+names built from the context, invented names are no longer separable: the probe reaches
+0.58--0.78 with every CI including zero, and none of the 15 attention, MLP and commitment
+differences survives Holm correction (smallest adjusted $p = .18$; uncorrected, only
+Qwen's attention and MLP and DeepSeek's MLP intervals exclude zero). The internal state therefore
+encodes whether a name is \emph{recalled} or \emph{composed}, not whether it exists. Because
+invented names arise by composition, this is still a usable flag, but it is not knowledge
+of non-existence, unlike the attribute probe of \rqii.
+
+\paragraph{Results: memorisation.}
+We scanned all of The Stack's deduplicated Python files~\cite{kocetkov2022stack} (13.0M
+files, 19.4B StarCoder2 tokens). In the file context, StarCoder2 reproduces a span of 50
+or more tokens in 8 of 3,555 generated sequences (0.2\%); without context, in 45 of 1,266
+generations (3.6\%). On the 53 sequences that contain one, a probe separates 265 memorised
+from 261 composed tokens of the same sequences with AUROC 0.90, against 0.50 for
+log-probability ($+0.39$ [0.30, 0.50], 37 repositories); memorised tokens are highly
+probable, but so are most composed tokens. The probe works from layer 4--6 of 32.
+Memorised tokens receive more late MLP support ($+2.8$ [1.8, 3.9] logits) and less late
+attention ($-2.2$ [$-3.3$, $-1.3$]): reproduction is recall from the weights, the mirror
+image of invented imports.
+
+\paragraph{Results: detection.}
+\Cref{tab:rq5:detect} shows how well each instruct model, reading code after its own
+file-context prompt, separates the human-written original from the code each model
+generated for the same targets. On code from another model, which is the realistic
+setting for a detector, the probe beats likelihood, the standard zero-shot detection
+signal~\cite{gehrmann2019gltr,mitchell2023detectgpt}, in all 16 reader--generator pairs, by
+$+0.08$ to $+0.19$ AUROC with every CI above zero (smallest: Llama reading
+Qwen, $+0.08$ [0.07, 0.10]); shuffled labels give 0.48--0.53. On a reader's own
+code, likelihood already reaches 0.89--0.94 and the probe adds $+0.02$ to $+0.05$. All
+20 gains remain significant after Holm correction (adjusted $p \le .01$). The
+probes for other models' code choose middle layers (10--14 of 32; 18 of 28 for
+Qwen), while those for the reader's own code choose the last layers (30 of 32):
+whether code reads as machine-written is represented mid-network, before the output that
+likelihood measures.
+
+\begin{table}[t]
+\centering
+\caption{\rqv, detection (test): probe AUROC / log-probability AUROC for human-written
+vs.\ generated code of the same targets, by reader (rows) and generator (columns); about
+900 targets from 124 repositories per cell. Diagonal: the reader's own code.}
+\label{tab:rq5:detect}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Reader $\backslash$ generator & Qwen & DeepSeek & CodeLlama & StarCoder2 & Llama \\
+\midrule
+Qwen & \textit{0.95 / 0.94} & 0.94 / 0.81 & 0.96 / 0.79 & 0.95 / 0.76 & 0.97 / 0.78 \\
+DeepSeek & 0.92 / 0.81 & \textit{0.95 / 0.92} & 0.94 / 0.78 & 0.93 / 0.75 & 0.94 / 0.75 \\
+CodeLlama & 0.92 / 0.80 & 0.90 / 0.80 & \textit{0.93 / 0.89} & 0.93 / 0.79 & 0.92 / 0.76 \\
+Llama & 0.92 / 0.83 & 0.91 / 0.80 & 0.94 / 0.80 & 0.93 / 0.78 & \textit{0.93 / 0.91} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep}{\textbf{Answer to RQ5.} Yes, as a
+proof of concept in all three use cases. The model's internal state separates invented
+from real imports (AUROC 0.83--0.94), memorised from composed code (0.90) and generated
+from human-written code (0.90--0.97 across models), each time well above the model's own
+likelihood. Attribution explains the first two: invented names are composed by attention
+from the prompt and reproduced code is recalled by MLPs. The import signal, however,
+reflects composition rather than knowledge that a package does not exist.}}

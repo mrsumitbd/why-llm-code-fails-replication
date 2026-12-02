@@ -1,0 +1,206 @@
+\section{RQ1: How Do Open-Weight LLMs Fail at Code Generation, and What Writes the Failing Token?}
+\label{sec:rq1}
+
+\paragraph{Motivation.}
+Studies of closed models report that generated code almost always parses but often fails
+to run, with \texttt{AttributeError} and \texttt{TypeError} as the dominant
+failures~\cite{rahman2025realclasseval}. Failure rates and taxonomies of this kind are
+already published for many models, and on their own they say nothing about why a model
+fails. We therefore use the outcome taxonomy only as a sampling frame: it tells us which
+failures can be traced to a token the model wrote. The question this RQ answers is what,
+inside the model, writes that token.
+
+\paragraph{Approach.}
+We classify every generation as described in \Cref{sec:design:evaluation}, locate the
+failing token (\Cref{sec:design:tokens}) and pair it with a matched control. We replay each
+generation and read, at the failing and control positions, the direct logit attribution
+(DLA) of attention and MLP outputs summed over the last third of the layers, the
+attention mass of every late head on earlier mentions of the emitted identifier and on the
+prompt, and, for wrong names whose correct counterpart is known, the attention on the
+correct name (\Cref{sec:design:mi}). For each outcome and measure we fit
+$y \sim \textit{error} \times \textit{in\_prompt} + \textit{model} + (1 \mid
+\textit{repo})$ and report the error effect separately for names that do and do not occur
+in the prompt, with Benjamini--Hochberg correction over all tests. A second fit adds a
+spline in the token's final log-probability, which compares error and control tokens at
+equal confidence. The test split is confirmatory and dev is the replication.
+
+\subsection{What fails}
+\Cref{tab:rq1:outcomes} shows the outcomes on the test split. The five models pass
+24.5--31.2\% of the targets (dev 23.8--32.2\%) and fail in nearly the same mix: about a
+quarter of the generations run but behave wrongly, 28--31\% crash in code the model
+generated, and 12--13\% crash outside it, because the rest of the repository expects an
+interface the generated code does not provide. Open-weight models do produce code that
+does not parse, but rarely (0.1--1.8\%). One failure we did not anticipate is the
+repetition loop, in which the model repeats itself until the budget runs out; it is
+frequent only for StarCoder2 (7.3\%). \texttt{AttributeError} is the most frequent
+exception in every model, followed by \texttt{TypeError}, as for closed
+models~\cite{rahman2025realclasseval}.
+
+Because the models fail in the same mix, the outcome distribution alone cannot tell them
+apart, let alone explain them. Of the failures, 3,356 failing tokens on test and 1,015 on
+dev can be located in the generated code. All but 24 and 6 of them are paired with a control
+from a passing generation (3,332 and 1,009 pairs); these are the units of
+the analyses below and in \rqii.
+
+\begin{table}[t]
+\caption{Outcomes per model on the test split (968 targets, 124 repositories; \% of the
+model's generations). Crash in generated code combines errors raised in a generated line
+and errors raised deeper in a call through generated code. Degenerate combines repetition
+loops and truncation.}
+\label{tab:rq1:outcomes}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Outcome & Qwen & DeepSeek & CodeLlama & Llama & StarCoder2 \\
+\midrule
+Pass & 31.2 & 29.8 & 25.4 & 27.2 & 24.5 \\
+Wrong behaviour (assertion) & 26.9 & 26.9 & 25.9 & 26.7 & 25.3 \\
+Crash in generated code & 27.5 & 28.2 & 31.1 & 30.3 & 28.2 \\
+Interface mismatch (crash outside generated code) & 12.4 & 13.1 & 13.2 & 12.7 & 12.2 \\
+Syntax error & 0.1 & 0.3 & 0.8 & 1.3 & 1.8 \\
+Degenerate (repetition loop, truncated) & 0.5 & 0.4 & 2.2 & 1.3 & 7.9 \\
+No code (prose, no target) & 0.5 & 0.6 & 0.8 & 0.0 & 0.0 \\
+Timeout & 0.9 & 0.7 & 0.5 & 0.5 & 0.2 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\paragraph{The target matters more than the model.}
+A logistic mixed model with crossed random intercepts for repository and target confirms
+that the models differ in how often they pass but not in how they fail. Against Qwen, the
+odds of passing are 0.78 for DeepSeek [0.53, 1.15], 0.49 for Llama, 0.35 for CodeLlama and
+0.29 for StarCoder2 (paired McNemar with Holm correction: Qwen and DeepSeek each beat
+CodeLlama and StarCoder2, Qwen beats Llama, $q \leq .001$). For wrong behaviour, crashes and
+interface mismatches, no pairwise model contrast survives Holm correction across all 80
+contrasts. The models separate only on rare, degenerate outcomes, which we fit with Firth
+logistic regression and repository-cluster bootstrap CIs: StarCoder2 loops at 17.6 times
+the odds of Qwen [8.1, 57.1], and the three models with the most genuine syntax errors
+have odds ratios of 5.7--11.9 against Qwen. Difficulty sits in the target: the target
+random-intercept SD is 2.0--6.9 on the logit scale across outcomes, against 0--0.6 for
+the repository, 581 targets (60\%) fail in all five models and 143 (15\%) pass in all
+five. Population-averaged (GEE) estimates give functions 2.35 [1.61, 3.42] times the odds of
+passing of classes, and targets with many dependencies 0.41 [0.31, 0.54] times the odds of
+those with few. The median split is not what drives this: with the dependency count
+itself, each doubling multiplies the odds of passing by 0.61 [0.53, 0.71], the top third of
+targets by dependencies has 0.30 [0.21, 0.43] times the odds of the bottom third, and the
+model odds ratios do not change in the second decimal (dev: 0.59 and 0.28). Because
+the failure mix is shared, the behavioural layer cannot explain the failures; the
+mechanism below has to.
+
+\subsection{What writes the failing token}
+
+\paragraph{Copy versus recall is not what makes a token wrong.}
+We place each token in a source class: does its identifier occur in the prompt, and does
+late attention or late MLP push it more? Errors and controls fall into these classes in
+almost the same proportions (\Cref{tab:rq1:source}). The differences are significant on
+test but small (odds ratios 0.84--1.22), and none replicates on dev. Failing tokens are
+copied from the context and recalled from the parameters at about the rate correct tokens
+are; the difference lies in how strongly either route supports them.
+
+\begin{table}[t]
+\caption{Source class of failing and control tokens (test). OR: odds ratio, error vs.\
+control, with 95\% CI (GEE with repository clusters); $q$: Benjamini--Hochberg.}
+\label{tab:rq1:source}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Source class & Errors (\%) & Controls (\%) & OR [95\% CI] & $q$ (test) & $q$ (dev) \\
+\midrule
+In prompt, attention writes it (copy) & 39 & 36 & 1.17 [1.07, 1.27] & $<$.001 & .26 \\
+In prompt, MLPs write it (recall over context) & 30 & 32 & 0.90 [0.82, 1.00] & .041 & .35 \\
+Not in prompt, MLPs write it (recall) & 21 & 24 & 0.84 [0.78, 0.91] & $<$.001 & .069 \\
+Not in prompt, attention writes it (compose) & 10 & 8 & 1.22 [1.02, 1.47] & .040 & .15 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\paragraph{Late MLPs withhold support from crashing tokens.}
+At tokens that make the generated code crash, the MLPs of the last third of the network
+push the emitted token far less than at matched correct tokens (\Cref{tab:rq1:mlp}): by
+2.72 logits when the name is not in the prompt and 2.09 when it is. The same deficit
+appears for crashes deeper in a call through generated code ($-3.07$) and, for names not in
+the prompt, for interface mismatches ($-1.61$). The crashing token is also less confident
+($-0.21$ log-probability on test, $-0.23$ to $-0.29$ on dev) and becomes the logit-lens top
+prediction later (+0.03 to +0.08 of depth). At equal confidence the MLP deficit remains on
+test for every crash type ($-1.81$ for names not in the prompt, $q \approx 10^{-6}$), so it
+is more than ``uncertain tokens get less support''. On dev the point estimates point the
+same way, but with a quarter of the cases none survives correction. Since confidence is
+partly produced by the MLP support itself, the equal-confidence fit is a conservative
+lower bound.
+
+\begin{table}[t]
+\caption{Late-MLP DLA, error minus control, in logits ($\pm$1.96\,SE; --- = not
+significant after correction). Test / dev case counts in parentheses.}
+\label{tab:rq1:mlp}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llrrrr}
+\toprule
+Crash type & In prompt & Test & Test, equal conf. & Dev & Dev, equal conf. \\
+\midrule
+Raised in generated code (1,190 / 316) & no & $-2.72 \pm 0.64$ & $-1.81 \pm 0.64$ & $-2.46 \pm 1.17$ & --- \\
+Raised in generated code & yes & $-2.09 \pm 0.52$ & $-0.87 \pm 0.55$ & $-2.05 \pm 1.00$ & --- \\
+Deeper, via generated code (199 / 98) & yes & $-3.07 \pm 1.19$ & $-2.34 \pm 1.24$ & $-3.31 \pm 1.67$ & --- \\
+Outside generated code (615 / 195) & no & $-1.61 \pm 0.89$ & $-1.54 \pm 0.87$ & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\paragraph{Late attention has no focused source for the crashing token.}
+At a crashing token whose name is in the prompt, the strongest late head puts 0.17 less
+attention mass on earlier mentions of that identifier than at a control (dev 0.22), and
+attention spreads slightly more over the prompt as a whole (+0.01 to +0.05). This effect
+survives at equal confidence on both splits ($-0.05$ test, $-0.10$ dev). Correct tokens
+get a sharp attention read of an earlier mention, MLP support, or both; crashing tokens get
+neither. They come out of diffuse context.
+
+\paragraph{Wrong-name errors do not look at the correct name.}
+For wrong-name crashes whose correct name is in the prompt (90 on test, 26 on dev), the
+peak late-head attention on the correct name is 0.21 (dev 0.14), against 0.66 (dev 0.63)
+that a passing generation pays to its own correct name ($p = 9\times10^{-14}$; dev
+$7\times10^{-10}$). Within the same failing token, the correct name gets no more attention
+than the wrong one ($-0.09$ on test, level on dev). The model does not read the right name
+and then override it: it does not retrieve it at all. \rqii{} tests this causally.
+
+\paragraph{Wrong behaviour has no token-level signature.}
+For code that runs but behaves wrongly (1,271 tokens on test), the first token that departs
+from the original implementation looks almost like a control: only a small confidence drop
+($-0.08$) and a small attention drop on earlier mentions ($-0.03$) pass correction. The
+decision that makes code behave wrongly is probably taken before the visible divergence,
+for example when the model commits to an algorithm. \rqii{} returns to this with early
+probes and the tuned lens.
+
+\paragraph{Models agree on where they fail more than on how.}
+On test, 263 targets fail with a located token in at least three models, but only 44 fail
+at the same token in every failing model. Treating the models as raters of each target's
+source class, agreement is low: Krippendorff's $\alpha = 0.30$ [0.25, 0.35] over the 375
+targets where at least two models fail with a located token (105 repositories; dev 0.24
+[0.15, 0.32], 121 targets), and 0.30 [0.25, 0.35] when at least three fail. We use
+$\alpha$ rather than Fleiss' $\kappa$ because the number of failing models varies from
+target to target, which $\alpha$ handles in a single coefficient~\cite{hayes2007answering};
+intervals are repository-bootstrap CIs. Agreement is well below the 0.667 that
+\citet{krippendorff2004content} sets for even tentative agreement. The mechanism above holds in
+all five models, but which route a given failure takes is model-specific.
+
+\paragraph{Replication.}
+On dev, the late-MLP deficit, the attention drop on earlier mentions (also at equal
+confidence), the lower confidence and later commitment of crashes in generated code, and
+the correct-name result replicate. The MLP deficit at equal confidence (same direction, a
+quarter of the sample), the small source-class differences and the within-token
+correct-versus-wrong comparison do not.
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep}{\textbf{Answer to RQ1.}
+The five models pass 24--32\% of real-repository targets and fail in nearly the same mix:
+wrong behaviour, crashes in generated code (mostly \texttt{AttributeError}), interface
+mismatches, and rare syntax errors and repetition loops. Inside the model, a token that
+makes the code crash is backed by neither of the two routes that produce correct
+identifiers: late MLPs give it 2--3 logits less support, and late attention does not lock
+onto an earlier mention of it. In wrong-name errors the model barely attends to the
+correct name even when it is in the prompt. Copying versus recalling is not what separates
+wrong from right tokens; weak support on both routes is. Wrong behaviour leaves no
+signature at the token where the code diverges.}}

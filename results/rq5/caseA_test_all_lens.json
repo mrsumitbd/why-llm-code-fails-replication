@@ -1,0 +1,686 @@
+{
+ "contrast": {
+  "pos": "rq5:invented",
+  "neg": "rq5:pypi",
+  "kind": []
+ },
+ "models": {
+  "codellama-7b": {
+   "n": 379,
+   "n_pos": 26,
+   "n_repos": 91,
+   "n_repos_with_pos": 15,
+   "replay_agrees": 0.9947,
+   "logprob_auroc": 0.596,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.8221,
+     "neg_mean": 0.768,
+     "diff": 0.0541,
+     "ci95": [
+      0.0101,
+      0.1132
+     ]
+    },
+    "commit_depth_tuned": {
+     "pos_mean": 0.7043,
+     "neg_mean": 0.5938,
+     "diff": 0.1105,
+     "ci95": [
+      0.0298,
+      0.2284
+     ]
+    },
+    "attn_late": {
+     "pos_mean": 6.5613,
+     "neg_mean": 3.208,
+     "diff": 3.3533,
+     "ci95": [
+      1.1471,
+      4.5463
+     ]
+    },
+    "mlp_late": {
+     "pos_mean": 5.6791,
+     "neg_mean": 10.776,
+     "diff": -5.0969,
+     "ci95": [
+      -6.8991,
+      -1.6329
+     ]
+    },
+    "final_logprob": {
+     "pos_mean": -0.7345,
+     "neg_mean": -0.5104,
+     "diff": -0.2241,
+     "ci95": [
+      -0.5137,
+      0.1052
+     ]
+    }
+   },
+   "per_layer": {
+    "0": {
+     "auroc": 0.8141,
+     "shuffled": 0.4854
+    },
+    "2": {
+     "auroc": 0.7992,
+     "shuffled": 0.3647
+    },
+    "4": {
+     "auroc": 0.8071,
+     "shuffled": 0.3712
+    },
+    "6": {
+     "auroc": 0.8478,
+     "shuffled": 0.3387
+    },
+    "8": {
+     "auroc": 0.8798,
+     "shuffled": 0.4403
+    },
+    "10": {
+     "auroc": 0.8588,
+     "shuffled": 0.4197
+    },
+    "12": {
+     "auroc": 0.8804,
+     "shuffled": 0.5405
+    },
+    "14": {
+     "auroc": 0.904,
+     "shuffled": 0.494
+    },
+    "16": {
+     "auroc": 0.9236,
+     "shuffled": 0.4112
+    },
+    "18": {
+     "auroc": 0.9307,
+     "shuffled": 0.3664
+    },
+    "20": {
+     "auroc": 0.9297,
+     "shuffled": 0.3394
+    },
+    "22": {
+     "auroc": 0.9178,
+     "shuffled": 0.3358
+    },
+    "24": {
+     "auroc": 0.9129,
+     "shuffled": 0.3467
+    },
+    "26": {
+     "auroc": 0.9159,
+     "shuffled": 0.3515
+    },
+    "28": {
+     "auroc": 0.9169,
+     "shuffled": 0.31
+    },
+    "30": {
+     "auroc": 0.919,
+     "shuffled": 0.3338
+    }
+   },
+   "probe_auroc_nested": 0.872,
+   "layers_chosen": [
+    18,
+    14,
+    10,
+    18,
+    18
+   ],
+   "probe_vs_logprob": {
+    "diff": 0.276,
+    "ci95": [
+     0.1551,
+     0.4596
+    ],
+    "p_one_sided": 0.0005
+   }
+  },
+  "deepseek-coder-6.7b": {
+   "n": 384,
+   "n_pos": 45,
+   "n_repos": 90,
+   "n_repos_with_pos": 25,
+   "replay_agrees": 0.9896,
+   "logprob_auroc": 0.6759,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.8792,
+     "neg_mean": 0.7978,
+     "diff": 0.0814,
+     "ci95": [
+      0.0418,
+      0.1288
+     ]
+    },
+    "commit_depth_tuned": {
+     "pos_mean": 0.7937,
+     "neg_mean": 0.6881,
+     "diff": 0.1056,
+     "ci95": [
+      0.0441,
+      0.1777
+     ]
+    },
+    "attn_late": {
+     "pos_mean": 17.3433,
+     "neg_mean": 9.9157,
+     "diff": 7.4276,
+     "ci95": [
+      5.2141,
+      9.32
+     ]
+    },
+    "mlp_late": {
+     "pos_mean": 3.5264,
+     "neg_mean": 12.9811,
+     "diff": -9.4547,
+     "ci95": [
+      -10.7387,
+      -8.0845
+     ]
+    },
+    "final_logprob": {
+     "pos_mean": -0.5965,
+     "neg_mean": -0.2718,
+     "diff": -0.3247,
+     "ci95": [
+      -0.4994,
+      -0.1909
+     ]
+    }
+   },
+   "per_layer": {
+    "0": {
+     "auroc": 0.7923,
+     "shuffled": 0.476
+    },
+    "2": {
+     "auroc": 0.829,
+     "shuffled": 0.4054
+    },
+    "4": {
+     "auroc": 0.8694,
+     "shuffled": 0.4143
+    },
+    "6": {
+     "auroc": 0.8671,
+     "shuffled": 0.4621
+    },
+    "8": {
+     "auroc": 0.9253,
+     "shuffled": 0.4385
+    },
+    "10": {
+     "auroc": 0.9443,
+     "shuffled": 0.3887
+    },
+    "12": {
+     "auroc": 0.9339,
+     "shuffled": 0.4355
+    },
+    "14": {
+     "auroc": 0.9269,
+     "shuffled": 0.4821
+    },
+    "16": {
+     "auroc": 0.9269,
+     "shuffled": 0.4491
+    },
+    "18": {
+     "auroc": 0.925,
+     "shuffled": 0.4172
+    },
+    "20": {
+     "auroc": 0.9306,
+     "shuffled": 0.4031
+    },
+    "22": {
+     "auroc": 0.936,
+     "shuffled": 0.382
+    },
+    "24": {
+     "auroc": 0.941,
+     "shuffled": 0.4318
+    },
+    "26": {
+     "auroc": 0.9466,
+     "shuffled": 0.4524
+    },
+    "28": {
+     "auroc": 0.95,
+     "shuffled": 0.4857
+    },
+    "30": {
+     "auroc": 0.9451,
+     "shuffled": 0.4644
+    }
+   },
+   "probe_auroc_nested": 0.9354,
+   "layers_chosen": [
+    26,
+    28,
+    30,
+    28,
+    22
+   ],
+   "probe_vs_logprob": {
+    "diff": 0.2596,
+    "ci95": [
+     0.1479,
+     0.3536
+    ],
+    "p_one_sided": 0.0
+   }
+  },
+  "llama31-8b": {
+   "n": 537,
+   "n_pos": 25,
+   "n_repos": 98,
+   "n_repos_with_pos": 15,
+   "replay_agrees": 0.9888,
+   "logprob_auroc": 0.5982,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.9187,
+     "neg_mean": 0.8751,
+     "diff": 0.0436,
+     "ci95": [
+      0.0063,
+      0.0813
+     ]
+    },
+    "commit_depth_tuned": {
+     "pos_mean": 0.8738,
+     "neg_mean": 0.7397,
+     "diff": 0.134,
+     "ci95": [
+      0.0568,
+      0.218
+     ]
+    },
+    "attn_late": {
+     "pos_mean": 10.8183,
+     "neg_mean": 5.426,
+     "diff": 5.3923,
+     "ci95": [
+      4.25,
+      6.5642
+     ]
+    },
+    "mlp_late": {
+     "pos_mean": 5.2534,
+     "neg_mean": 9.9581,
+     "diff": -4.7047,
+     "ci95": [
+      -6.1173,
+      -3.2181
+     ]
+    },
+    "final_logprob": {
+     "pos_mean": -1.0056,
+     "neg_mean": -0.7944,
+     "diff": -0.2112,
+     "ci95": [
+      -0.5498,
+      0.0676
+     ]
+    }
+   },
+   "per_layer": {
+    "0": {
+     "auroc": 0.8598,
+     "shuffled": 0.6098
+    },
+    "2": {
+     "auroc": 0.861,
+     "shuffled": 0.627
+    },
+    "4": {
+     "auroc": 0.8534,
+     "shuffled": 0.5885
+    },
+    "6": {
+     "auroc": 0.818,
+     "shuffled": 0.5508
+    },
+    "8": {
+     "auroc": 0.8262,
+     "shuffled": 0.4741
+    },
+    "10": {
+     "auroc": 0.8361,
+     "shuffled": 0.4631
+    },
+    "12": {
+     "auroc": 0.8709,
+     "shuffled": 0.5048
+    },
+    "14": {
+     "auroc": 0.9021,
+     "shuffled": 0.5739
+    },
+    "16": {
+     "auroc": 0.9138,
+     "shuffled": 0.6845
+    },
+    "18": {
+     "auroc": 0.9277,
+     "shuffled": 0.7278
+    },
+    "20": {
+     "auroc": 0.9321,
+     "shuffled": 0.721
+    },
+    "22": {
+     "auroc": 0.9402,
+     "shuffled": 0.733
+    },
+    "24": {
+     "auroc": 0.9473,
+     "shuffled": 0.7307
+    },
+    "26": {
+     "auroc": 0.9499,
+     "shuffled": 0.7331
+    },
+    "28": {
+     "auroc": 0.9496,
+     "shuffled": 0.6972
+    },
+    "30": {
+     "auroc": 0.9502,
+     "shuffled": 0.7107
+    }
+   },
+   "probe_auroc_nested": 0.9415,
+   "layers_chosen": [
+    22,
+    28,
+    28,
+    26,
+    24
+   ],
+   "probe_vs_logprob": {
+    "diff": 0.3432,
+    "ci95": [
+     0.1979,
+     0.4717
+    ],
+    "p_one_sided": 0.0005
+   }
+  },
+  "qwen25-coder-7b": {
+   "n": 424,
+   "n_pos": 33,
+   "n_repos": 91,
+   "n_repos_with_pos": 17,
+   "replay_agrees": 0.9906,
+   "logprob_auroc": 0.561,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.9329,
+     "neg_mean": 0.903,
+     "diff": 0.0299,
+     "ci95": [
+      0.0144,
+      0.0549
+     ]
+    },
+    "commit_depth_tuned": {
+     "pos_mean": 0.8864,
+     "neg_mean": 0.7808,
+     "diff": 0.1056,
+     "ci95": [
+      0.0686,
+      0.1521
+     ]
+    },
+    "attn_late": {
+     "pos_mean": 15.3009,
+     "neg_mean": 5.7349,
+     "diff": 9.566,
+     "ci95": [
+      6.4476,
+      11.1002
+     ]
+    },
+    "mlp_late": {
+     "pos_mean": 5.7307,
+     "neg_mean": 15.956,
+     "diff": -10.2253,
+     "ci95": [
+      -11.9444,
+      -8.7592
+     ]
+    },
+    "final_logprob": {
+     "pos_mean": -0.7428,
+     "neg_mean": -0.5239,
+     "diff": -0.2189,
+     "ci95": [
+      -0.6227,
+      -0.0227
+     ]
+    }
+   },
+   "per_layer": {
+    "0": {
+     "auroc": 0.8855,
+     "shuffled": 0.2883
+    },
+    "2": {
+     "auroc": 0.9008,
+     "shuffled": 0.2763
+    },
+    "4": {
+     "auroc": 0.8735,
+     "shuffled": 0.3141
+    },
+    "6": {
+     "auroc": 0.8546,
+     "shuffled": 0.2728
+    },
+    "8": {
+     "auroc": 0.8672,
+     "shuffled": 0.2854
+    },
+    "10": {
+     "auroc": 0.8765,
+     "shuffled": 0.294
+    },
+    "12": {
+     "auroc": 0.883,
+     "shuffled": 0.3068
+    },
+    "14": {
+     "auroc": 0.894,
+     "shuffled": 0.3112
+    },
+    "16": {
+     "auroc": 0.9027,
+     "shuffled": 0.3208
+    },
+    "18": {
+     "auroc": 0.9189,
+     "shuffled": 0.3379
+    },
+    "20": {
+     "auroc": 0.9259,
+     "shuffled": 0.3049
+    },
+    "22": {
+     "auroc": 0.9258,
+     "shuffled": 0.3781
+    },
+    "24": {
+     "auroc": 0.9084,
+     "shuffled": 0.3859
+    },
+    "26": {
+     "auroc": 0.9008,
+     "shuffled": 0.3529
+    }
+   },
+   "probe_auroc_nested": 0.9082,
+   "layers_chosen": [
+    20,
+    20,
+    20,
+    20,
+    4
+   ],
+   "probe_vs_logprob": {
+    "diff": 0.3472,
+    "ci95": [
+     0.0973,
+     0.4655
+    ],
+    "p_one_sided": 0.003
+   }
+  },
+  "starcoder2-7b": {
+   "n": 242,
+   "n_pos": 29,
+   "n_repos": 75,
+   "n_repos_with_pos": 24,
+   "replay_agrees": 0.9793,
+   "logprob_auroc": 0.5739,
+   "where": {
+    "commit_depth": {
+     "pos_mean": 0.8998,
+     "neg_mean": 0.9083,
+     "diff": -0.0085,
+     "ci95": [
+      -0.0409,
+      0.0224
+     ]
+    },
+    "commit_depth_tuned": {
+     "pos_mean": 0.8039,
+     "neg_mean": 0.7374,
+     "diff": 0.0665,
+     "ci95": [
+      0.016,
+      0.1183
+     ]
+    },
+    "attn_late": {
+     "pos_mean": 9.5382,
+     "neg_mean": 4.5523,
+     "diff": 4.9859,
+     "ci95": [
+      3.3456,
+      6.7112
+     ]
+    },
+    "mlp_late": {
+     "pos_mean": 4.3978,
+     "neg_mean": 8.484,
+     "diff": -4.0862,
+     "ci95": [
+      -5.0079,
+      -3.0499
+     ]
+    },
+    "final_logprob": {
+     "pos_mean": -1.4486,
+     "neg_mean": -1.2021,
+     "diff": -0.2465,
+     "ci95": [
+      -0.6249,
+      0.1437
+     ]
+    }
+   },
+   "per_layer": {
+    "0": {
+     "auroc": 0.74,
+     "shuffled": 0.5325
+    },
+    "2": {
+     "auroc": 0.7703,
+     "shuffled": 0.5043
+    },
+    "4": {
+     "auroc": 0.7416,
+     "shuffled": 0.5431
+    },
+    "6": {
+     "auroc": 0.7759,
+     "shuffled": 0.5427
+    },
+    "8": {
+     "auroc": 0.7967,
+     "shuffled": 0.5632
+    },
+    "10": {
+     "auroc": 0.7899,
+     "shuffled": 0.5537
+    },
+    "12": {
+     "auroc": 0.8096,
+     "shuffled": 0.5308
+    },
+    "14": {
+     "auroc": 0.8326,
+     "shuffled": 0.5054
+    },
+    "16": {
+     "auroc": 0.8219,
+     "shuffled": 0.4751
+    },
+    "18": {
+     "auroc": 0.8404,
+     "shuffled": 0.4586
+    },
+    "20": {
+     "auroc": 0.8713,
+     "shuffled": 0.487
+    },
+    "22": {
+     "auroc": 0.8549,
+     "shuffled": 0.508
+    },
+    "24": {
+     "auroc": 0.8299,
+     "shuffled": 0.4705
+    },
+    "26": {
+     "auroc": 0.814,
+     "shuffled": 0.5096
+    },
+    "28": {
+     "auroc": 0.8213,
+     "shuffled": 0.5216
+    },
+    "30": {
+     "auroc": 0.8148,
+     "shuffled": 0.5441
+    }
+   },
+   "probe_auroc_nested": 0.8345,
+   "layers_chosen": [
+    20,
+    20,
+    20,
+    6,
+    20
+   ],
+   "probe_vs_logprob": {
+    "diff": 0.2606,
+    "ci95": [
+     0.1293,
+     0.3912
+    ],
+    "p_one_sided": 0.0005
+   }
+  }
+ }
+}

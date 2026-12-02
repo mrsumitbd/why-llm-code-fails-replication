@@ -1,0 +1,29 @@
+\section{Conclusion}
+\label{sec:conclusion}
+We traced the failures of five open-weight LLMs on code generation for Python repositories
+created after their training cut-offs, from the outcome of the tests back to the token
+and the components that produced it. The models fail in the same mix, and the mechanism is
+shared: a token that makes code crash is backed neither by the late MLP layers that recall
+correct identifiers nor by a focused late attention read of the context, and in wrong-name
+errors the model barely looks at the correct name even when it is in the prompt. Causal
+tests confirm the account. Wrong tokens settle later, information that could correct them
+enters late and diffusely, and every model represents that an attribute does not exist
+without using that representation.
+
+The account explains why the common remedies help so little. Repository context makes
+the model doubt a wrong token but rarely supplies the right one, and its fixes look like
+its breaks inside the model. Steering along the representation the model does not use
+changes names without fixing code, and fine-tuning the layers where the failure becomes
+visible repairs no more than fine-tuning any others. What works is to use the model's
+internal signal as a trigger: adding context only where the probe fires repairs two to
+three times more targets than it breaks, on a sample fixed in advance. The same tools give
+a mechanistic view of library choice, memorisation and the detectability of generated
+code (\rqv).
+
+For practitioners, the results argue for measuring context and repair by fixes and breaks
+against matched controls rather than by net pass rates, and for reading the model's own
+state to decide when to retrieve or regenerate. For researchers, they show that a
+faithful lens and causal controls change the conclusions one draws from a model's
+internals, and that knowing where a failure becomes visible is not the same as knowing
+where it can be fixed. Larger models, other languages and agentic settings, where the
+model can act on its own uncertainty, are the next places to test the account.

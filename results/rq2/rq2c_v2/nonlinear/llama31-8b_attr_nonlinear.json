@@ -1,0 +1,26 @@
+{
+ "model": "llama31-8b",
+ "n": 3882,
+ "n_missing": 85,
+ "layers": [
+  26,
+  14,
+  30,
+  26,
+  30
+ ],
+ "linear_auroc": 0.8831,
+ "mlp_auroc": 0.8164,
+ "mlp_minus_linear": {
+  "diff": -0.0667,
+  "ci95": [
+   -0.1098,
+   -0.026
+  ],
+  "p_one_sided": 0.9995
+ },
+ "linear_shuffled_auroc": 0.4713,
+ "mlp_shuffled_auroc": 0.5416,
+ "linear_selectivity": 0.4118,
+ "mlp_selectivity": 0.2748
+}

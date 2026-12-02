@@ -1,0 +1,7063 @@
+{
+ "all": {
+  "breakdown": [
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "mlp_late",
+    "n": 692,
+    "repos": 122,
+    "mean": -0.7394,
+    "ci95": [
+     -1.0955,
+     -0.381
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "attn_late",
+    "n": 692,
+    "repos": 122,
+    "mean": -0.7345,
+    "ci95": [
+     -1.2069,
+     -0.2964
+    ],
+    "p": 0.0025,
+    "q": 0.00666
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "final_logprob",
+    "n": 692,
+    "repos": 122,
+    "mean": -0.1114,
+    "ci95": [
+     -0.1545,
+     -0.0671
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "first_top1_frac",
+    "n": 692,
+    "repos": 122,
+    "mean": 0.0587,
+    "ci95": [
+     0.04,
+     0.0786
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "attn_emitted_mean",
+    "n": 692,
+    "repos": 122,
+    "mean": -0.0041,
+    "ci95": [
+     -0.0055,
+     -0.0026
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "attn_emitted_max",
+    "n": 692,
+    "repos": 122,
+    "mean": -0.1082,
+    "ci95": [
+     -0.1438,
+     -0.0733
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "attn_prompt_mean",
+    "n": 692,
+    "repos": 122,
+    "mean": 0.0093,
+    "ci95": [
+     0.0053,
+     0.0127
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "mlp_late",
+    "n": 502,
+    "repos": 117,
+    "mean": -0.8232,
+    "ci95": [
+     -1.2015,
+     -0.4131
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "attn_late",
+    "n": 502,
+    "repos": 117,
+    "mean": -0.5198,
+    "ci95": [
+     -0.998,
+     -0.0616
+    ],
+    "p": 0.0265,
+    "q": 0.05695
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "final_logprob",
+    "n": 502,
+    "repos": 117,
+    "mean": -0.0913,
+    "ci95": [
+     -0.1429,
+     -0.0417
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "first_top1_frac",
+    "n": 502,
+    "repos": 117,
+    "mean": 0.0571,
+    "ci95": [
+     0.0317,
+     0.0821
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 502,
+    "repos": 117,
+    "mean": -0.003,
+    "ci95": [
+     -0.0044,
+     -0.0011
+    ],
+    "p": 0.0045000000000000005,
+    "q": 0.01125
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 502,
+    "repos": 117,
+    "mean": -0.0824,
+    "ci95": [
+     -0.1195,
+     -0.0455
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 502,
+    "repos": 117,
+    "mean": 0.0056,
+    "ci95": [
+     0.0018,
+     0.009
+    ],
+    "p": 0.0015,
+    "q": 0.00422
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "mlp_late",
+    "n": 190,
+    "repos": 88,
+    "mean": -0.5179,
+    "ci95": [
+     -1.3454,
+     0.4124
+    ],
+    "p": 0.2755,
+    "q": 0.38134
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_late",
+    "n": 190,
+    "repos": 88,
+    "mean": -1.3018,
+    "ci95": [
+     -2.1972,
+     -0.4411
+    ],
+    "p": 0.0095,
+    "q": 0.0226
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "final_logprob",
+    "n": 190,
+    "repos": 88,
+    "mean": -0.1643,
+    "ci95": [
+     -0.2524,
+     -0.0747
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "first_top1_frac",
+    "n": 190,
+    "repos": 88,
+    "mean": 0.063,
+    "ci95": [
+     0.0326,
+     0.0929
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 190,
+    "repos": 88,
+    "mean": -0.0073,
+    "ci95": [
+     -0.0094,
+     -0.0052
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 190,
+    "repos": 88,
+    "mean": -0.1761,
+    "ci95": [
+     -0.2433,
+     -0.1119
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 190,
+    "repos": 88,
+    "mean": 0.019,
+    "ci95": [
+     0.0124,
+     0.0255
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "mlp_late",
+    "n": 43,
+    "repos": 31,
+    "mean": -0.5329,
+    "ci95": [
+     -2.0,
+     1.084
+    ],
+    "p": 0.4745,
+    "q": 0.58418
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_late",
+    "n": 43,
+    "repos": 31,
+    "mean": -2.0794,
+    "ci95": [
+     -4.158,
+     -0.2356
+    ],
+    "p": 0.029500000000000002,
+    "q": 0.06231
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "final_logprob",
+    "n": 43,
+    "repos": 31,
+    "mean": -0.1406,
+    "ci95": [
+     -0.2463,
+     -0.053
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "first_top1_frac",
+    "n": 43,
+    "repos": 31,
+    "mean": 0.069,
+    "ci95": [
+     0.0069,
+     0.1286
+    ],
+    "p": 0.035500000000000004,
+    "q": 0.07248
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_mean",
+    "n": 43,
+    "repos": 31,
+    "mean": -0.0139,
+    "ci95": [
+     -0.0202,
+     -0.0087
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_max",
+    "n": 43,
+    "repos": 31,
+    "mean": -0.3175,
+    "ci95": [
+     -0.4617,
+     -0.1894
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_prompt_mean",
+    "n": 43,
+    "repos": 31,
+    "mean": 0.0243,
+    "ci95": [
+     0.0064,
+     0.043
+    ],
+    "p": 0.0115,
+    "q": 0.02683
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "mlp_late",
+    "n": 127,
+    "repos": 74,
+    "mean": -0.7443,
+    "ci95": [
+     -1.6575,
+     0.1088
+    ],
+    "p": 0.0935,
+    "q": 0.16362
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_late",
+    "n": 127,
+    "repos": 74,
+    "mean": 0.6027,
+    "ci95": [
+     -0.4148,
+     1.6044
+    ],
+    "p": 0.2215,
+    "q": 0.32111
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "final_logprob",
+    "n": 127,
+    "repos": 74,
+    "mean": 0.0148,
+    "ci95": [
+     -0.0981,
+     0.1295
+    ],
+    "p": 0.8184999999999999,
+    "q": 0.87023
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "first_top1_frac",
+    "n": 127,
+    "repos": 74,
+    "mean": 0.0108,
+    "ci95": [
+     -0.0352,
+     0.0559
+    ],
+    "p": 0.6405,
+    "q": 0.73328
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_mean",
+    "n": 127,
+    "repos": 74,
+    "mean": -0.001,
+    "ci95": [
+     -0.0031,
+     0.0012
+    ],
+    "p": 0.4055,
+    "q": 0.5121
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_max",
+    "n": 127,
+    "repos": 74,
+    "mean": 0.0008,
+    "ci95": [
+     -0.0812,
+     0.0815
+    ],
+    "p": 0.9534999999999999,
+    "q": 0.96933
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_prompt_mean",
+    "n": 127,
+    "repos": 74,
+    "mean": -0.0037,
+    "ci95": [
+     -0.011,
+     0.0029
+    ],
+    "p": 0.2855,
+    "q": 0.39268
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "mlp_late",
+    "n": 258,
+    "repos": 94,
+    "mean": -1.4341,
+    "ci95": [
+     -2.0603,
+     -0.8053
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_late",
+    "n": 258,
+    "repos": 94,
+    "mean": -1.978,
+    "ci95": [
+     -2.838,
+     -1.1241
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "final_logprob",
+    "n": 258,
+    "repos": 94,
+    "mean": -0.2292,
+    "ci95": [
+     -0.2842,
+     -0.1748
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "first_top1_frac",
+    "n": 258,
+    "repos": 94,
+    "mean": 0.1096,
+    "ci95": [
+     0.083,
+     0.1376
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_mean",
+    "n": 258,
+    "repos": 94,
+    "mean": -0.0076,
+    "ci95": [
+     -0.0107,
+     -0.0039
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_max",
+    "n": 258,
+    "repos": 94,
+    "mean": -0.2077,
+    "ci95": [
+     -0.2708,
+     -0.1462
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_prompt_mean",
+    "n": 258,
+    "repos": 94,
+    "mean": 0.0233,
+    "ci95": [
+     0.0169,
+     0.0291
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "mlp_late",
+    "n": 251,
+    "repos": 101,
+    "mean": -0.1186,
+    "ci95": [
+     -0.7462,
+     0.5531
+    ],
+    "p": 0.7565,
+    "q": 0.82961
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_late",
+    "n": 251,
+    "repos": 101,
+    "mean": 0.0942,
+    "ci95": [
+     -0.5362,
+     0.6944
+    ],
+    "p": 0.7815,
+    "q": 0.84829
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "final_logprob",
+    "n": 251,
+    "repos": 101,
+    "mean": -0.046,
+    "ci95": [
+     -0.121,
+     0.0281
+    ],
+    "p": 0.2135,
+    "q": 0.31322
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "first_top1_frac",
+    "n": 251,
+    "repos": 101,
+    "mean": 0.0286,
+    "ci95": [
+     -0.0073,
+     0.0641
+    ],
+    "p": 0.1165,
+    "q": 0.19821
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_mean",
+    "n": 251,
+    "repos": 101,
+    "mean": -0.0006,
+    "ci95": [
+     -0.002,
+     0.0006
+    ],
+    "p": 0.3285,
+    "q": 0.4398
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_max",
+    "n": 251,
+    "repos": 101,
+    "mean": -0.0261,
+    "ci95": [
+     -0.0744,
+     0.0221
+    ],
+    "p": 0.2715,
+    "q": 0.37794
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_prompt_mean",
+    "n": 251,
+    "repos": 101,
+    "mean": 0.0003,
+    "ci95": [
+     -0.0041,
+     0.0044
+    ],
+    "p": 0.8855,
+    "q": 0.92318
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "mlp_late",
+    "n": 661,
+    "repos": 119,
+    "mean": -1.905,
+    "ci95": [
+     -2.5087,
+     -1.3186
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "attn_late",
+    "n": 661,
+    "repos": 119,
+    "mean": -0.1866,
+    "ci95": [
+     -0.7846,
+     0.4017
+    ],
+    "p": 0.5135,
+    "q": 0.62591
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "final_logprob",
+    "n": 661,
+    "repos": 119,
+    "mean": -0.0802,
+    "ci95": [
+     -0.1128,
+     -0.047
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "first_top1_frac",
+    "n": 661,
+    "repos": 119,
+    "mean": 0.0214,
+    "ci95": [
+     0.0005,
+     0.0417
+    ],
+    "p": 0.0435,
+    "q": 0.08526
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "attn_emitted_mean",
+    "n": 661,
+    "repos": 119,
+    "mean": -0.0024,
+    "ci95": [
+     -0.0037,
+     -0.0011
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "attn_emitted_max",
+    "n": 661,
+    "repos": 119,
+    "mean": -0.0722,
+    "ci95": [
+     -0.1029,
+     -0.041
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "attn_prompt_mean",
+    "n": 661,
+    "repos": 119,
+    "mean": 0.0028,
+    "ci95": [
+     -0.0033,
+     0.0092
+    ],
+    "p": 0.3695,
+    "q": 0.47646
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "mlp_late",
+    "n": 446,
+    "repos": 113,
+    "mean": -1.4285,
+    "ci95": [
+     -2.066,
+     -0.7722
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "attn_late",
+    "n": 446,
+    "repos": 113,
+    "mean": -0.2769,
+    "ci95": [
+     -0.9593,
+     0.3824
+    ],
+    "p": 0.4185,
+    "q": 0.52581
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "final_logprob",
+    "n": 446,
+    "repos": 113,
+    "mean": -0.0686,
+    "ci95": [
+     -0.108,
+     -0.0292
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "first_top1_frac",
+    "n": 446,
+    "repos": 113,
+    "mean": 0.0265,
+    "ci95": [
+     0.0028,
+     0.0494
+    ],
+    "p": 0.0345,
+    "q": 0.07163
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 446,
+    "repos": 113,
+    "mean": -0.0028,
+    "ci95": [
+     -0.0046,
+     -0.001
+    ],
+    "p": 0.0035,
+    "q": 0.00903
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 446,
+    "repos": 113,
+    "mean": -0.0964,
+    "ci95": [
+     -0.1357,
+     -0.0577
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 446,
+    "repos": 113,
+    "mean": 0.0013,
+    "ci95": [
+     -0.0056,
+     0.0082
+    ],
+    "p": 0.7244999999999999,
+    "q": 0.80177
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "mlp_late",
+    "n": 215,
+    "repos": 97,
+    "mean": -2.8933,
+    "ci95": [
+     -4.1847,
+     -1.7051
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_late",
+    "n": 215,
+    "repos": 97,
+    "mean": 0.0007,
+    "ci95": [
+     -1.0695,
+     1.0824
+    ],
+    "p": 0.9714999999999999,
+    "q": 0.98354
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "final_logprob",
+    "n": 215,
+    "repos": 97,
+    "mean": -0.1042,
+    "ci95": [
+     -0.1751,
+     -0.0386
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "first_top1_frac",
+    "n": 215,
+    "repos": 97,
+    "mean": 0.0109,
+    "ci95": [
+     -0.0337,
+     0.0539
+    ],
+    "p": 0.5934999999999999,
+    "q": 0.69573
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 215,
+    "repos": 97,
+    "mean": -0.0016,
+    "ci95": [
+     -0.0033,
+     0.0
+    ],
+    "p": 0.0525,
+    "q": 0.09971
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 215,
+    "repos": 97,
+    "mean": -0.022,
+    "ci95": [
+     -0.0716,
+     0.0247
+    ],
+    "p": 0.3605,
+    "q": 0.4698
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 215,
+    "repos": 97,
+    "mean": 0.006,
+    "ci95": [
+     -0.005,
+     0.0171
+    ],
+    "p": 0.2885,
+    "q": 0.39268
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "mlp_late",
+    "n": 44,
+    "repos": 33,
+    "mean": -0.2529,
+    "ci95": [
+     -2.9169,
+     2.0281
+    ],
+    "p": 0.8935,
+    "q": 0.92618
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_late",
+    "n": 44,
+    "repos": 33,
+    "mean": -0.7768,
+    "ci95": [
+     -3.2658,
+     1.8608
+    ],
+    "p": 0.5674999999999999,
+    "q": 0.68276
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "final_logprob",
+    "n": 44,
+    "repos": 33,
+    "mean": -0.0461,
+    "ci95": [
+     -0.1156,
+     0.0154
+    ],
+    "p": 0.1375,
+    "q": 0.22163
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "first_top1_frac",
+    "n": 44,
+    "repos": 33,
+    "mean": 0.0547,
+    "ci95": [
+     -0.0138,
+     0.1273
+    ],
+    "p": 0.1225,
+    "q": 0.20557
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_mean",
+    "n": 44,
+    "repos": 33,
+    "mean": -0.0081,
+    "ci95": [
+     -0.0139,
+     -0.0028
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_max",
+    "n": 44,
+    "repos": 33,
+    "mean": -0.1433,
+    "ci95": [
+     -0.2465,
+     -0.0494
+    ],
+    "p": 0.0055,
+    "q": 0.01334
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_prompt_mean",
+    "n": 44,
+    "repos": 33,
+    "mean": 0.0201,
+    "ci95": [
+     -0.0057,
+     0.0436
+    ],
+    "p": 0.1155,
+    "q": 0.19788
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "mlp_late",
+    "n": 127,
+    "repos": 71,
+    "mean": -1.9557,
+    "ci95": [
+     -3.2619,
+     -0.6185
+    ],
+    "p": 0.0035,
+    "q": 0.00903
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_late",
+    "n": 127,
+    "repos": 71,
+    "mean": 0.2192,
+    "ci95": [
+     -1.0763,
+     1.38
+    ],
+    "p": 0.6974999999999999,
+    "q": 0.78031
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "final_logprob",
+    "n": 127,
+    "repos": 71,
+    "mean": -0.0626,
+    "ci95": [
+     -0.1619,
+     0.0242
+    ],
+    "p": 0.1785,
+    "q": 0.27505
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "first_top1_frac",
+    "n": 127,
+    "repos": 71,
+    "mean": -0.0074,
+    "ci95": [
+     -0.0543,
+     0.0412
+    ],
+    "p": 0.7905,
+    "q": 0.85318
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_mean",
+    "n": 127,
+    "repos": 71,
+    "mean": -0.0014,
+    "ci95": [
+     -0.0034,
+     0.0007
+    ],
+    "p": 0.2175,
+    "q": 0.31719
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_max",
+    "n": 127,
+    "repos": 71,
+    "mean": -0.0501,
+    "ci95": [
+     -0.1098,
+     0.0073
+    ],
+    "p": 0.0925,
+    "q": 0.16362
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_prompt_mean",
+    "n": 127,
+    "repos": 71,
+    "mean": -0.0031,
+    "ci95": [
+     -0.0169,
+     0.0108
+    ],
+    "p": 0.6765,
+    "q": 0.76379
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "mlp_late",
+    "n": 227,
+    "repos": 92,
+    "mean": -3.0987,
+    "ci95": [
+     -4.3526,
+     -1.8255
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_late",
+    "n": 227,
+    "repos": 92,
+    "mean": -0.6457,
+    "ci95": [
+     -1.8411,
+     0.5347
+    ],
+    "p": 0.2655,
+    "q": 0.3717
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "final_logprob",
+    "n": 227,
+    "repos": 92,
+    "mean": -0.1529,
+    "ci95": [
+     -0.1987,
+     -0.1027
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "first_top1_frac",
+    "n": 227,
+    "repos": 92,
+    "mean": 0.0625,
+    "ci95": [
+     0.0311,
+     0.0955
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_mean",
+    "n": 227,
+    "repos": 92,
+    "mean": -0.0047,
+    "ci95": [
+     -0.0072,
+     -0.0023
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_max",
+    "n": 227,
+    "repos": 92,
+    "mean": -0.0968,
+    "ci95": [
+     -0.1499,
+     -0.0439
+    ],
+    "p": 0.0025,
+    "q": 0.00666
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_prompt_mean",
+    "n": 227,
+    "repos": 92,
+    "mean": 0.0095,
+    "ci95": [
+     -0.0007,
+     0.0205
+    ],
+    "p": 0.0755,
+    "q": 0.13702
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "mlp_late",
+    "n": 260,
+    "repos": 96,
+    "mean": -1.1187,
+    "ci95": [
+     -2.0743,
+     -0.2034
+    ],
+    "p": 0.0195,
+    "q": 0.04304
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_late",
+    "n": 260,
+    "repos": 96,
+    "mean": 0.1436,
+    "ci95": [
+     -0.6851,
+     0.9524
+    ],
+    "p": 0.7825,
+    "q": 0.84829
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "final_logprob",
+    "n": 260,
+    "repos": 96,
+    "mean": -0.0265,
+    "ci95": [
+     -0.0887,
+     0.0333
+    ],
+    "p": 0.3825,
+    "q": 0.48809
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "first_top1_frac",
+    "n": 260,
+    "repos": 96,
+    "mean": -0.0093,
+    "ci95": [
+     -0.0422,
+     0.0218
+    ],
+    "p": 0.5714999999999999,
+    "q": 0.68301
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_mean",
+    "n": 260,
+    "repos": 96,
+    "mean": 0.0,
+    "ci95": [
+     -0.0017,
+     0.0018
+    ],
+    "p": 0.9904999999999999,
+    "q": 0.9945
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_max",
+    "n": 260,
+    "repos": 96,
+    "mean": -0.048,
+    "ci95": [
+     -0.1031,
+     0.0032
+    ],
+    "p": 0.0635,
+    "q": 0.11876
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_prompt_mean",
+    "n": 260,
+    "repos": 96,
+    "mean": -0.0039,
+    "ci95": [
+     -0.0117,
+     0.0036
+    ],
+    "p": 0.3015,
+    "q": 0.40811
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "mlp_late",
+    "n": 683,
+    "repos": 120,
+    "mean": -1.1069,
+    "ci95": [
+     -1.5195,
+     -0.7072
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "attn_late",
+    "n": 683,
+    "repos": 120,
+    "mean": -0.0851,
+    "ci95": [
+     -0.5942,
+     0.3993
+    ],
+    "p": 0.7264999999999999,
+    "q": 0.80177
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "final_logprob",
+    "n": 683,
+    "repos": 120,
+    "mean": -0.1238,
+    "ci95": [
+     -0.1627,
+     -0.0873
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "first_top1_frac",
+    "n": 683,
+    "repos": 120,
+    "mean": 0.0131,
+    "ci95": [
+     -0.0031,
+     0.0291
+    ],
+    "p": 0.1085,
+    "q": 0.1872
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "attn_emitted_mean",
+    "n": 683,
+    "repos": 120,
+    "mean": -0.0024,
+    "ci95": [
+     -0.0034,
+     -0.0014
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "attn_emitted_max",
+    "n": 683,
+    "repos": 120,
+    "mean": -0.0547,
+    "ci95": [
+     -0.0814,
+     -0.0279
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "attn_prompt_mean",
+    "n": 683,
+    "repos": 120,
+    "mean": 0.0,
+    "ci95": [
+     -0.0037,
+     0.0037
+    ],
+    "p": 0.9894999999999999,
+    "q": 0.9945
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "mlp_late",
+    "n": 480,
+    "repos": 113,
+    "mean": -0.9358,
+    "ci95": [
+     -1.4175,
+     -0.4233
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "attn_late",
+    "n": 480,
+    "repos": 113,
+    "mean": -0.3882,
+    "ci95": [
+     -0.9304,
+     0.1487
+    ],
+    "p": 0.1695,
+    "q": 0.26283
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "final_logprob",
+    "n": 480,
+    "repos": 113,
+    "mean": -0.1454,
+    "ci95": [
+     -0.1894,
+     -0.0959
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "first_top1_frac",
+    "n": 480,
+    "repos": 113,
+    "mean": 0.0166,
+    "ci95": [
+     -0.0043,
+     0.0371
+    ],
+    "p": 0.1185,
+    "q": 0.20022
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 480,
+    "repos": 113,
+    "mean": -0.0029,
+    "ci95": [
+     -0.0041,
+     -0.0016
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 480,
+    "repos": 113,
+    "mean": -0.0683,
+    "ci95": [
+     -0.1008,
+     -0.0358
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 480,
+    "repos": 113,
+    "mean": -0.0022,
+    "ci95": [
+     -0.0062,
+     0.0016
+    ],
+    "p": 0.2545,
+    "q": 0.36042
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "mlp_late",
+    "n": 203,
+    "repos": 96,
+    "mean": -1.5115,
+    "ci95": [
+     -2.1956,
+     -0.8079
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "attn_late",
+    "n": 203,
+    "repos": 96,
+    "mean": 0.6318,
+    "ci95": [
+     -0.1255,
+     1.352
+    ],
+    "p": 0.0975,
+    "q": 0.16941
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "final_logprob",
+    "n": 203,
+    "repos": 96,
+    "mean": -0.0726,
+    "ci95": [
+     -0.1425,
+     0.0018
+    ],
+    "p": 0.0645,
+    "q": 0.11882
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "first_top1_frac",
+    "n": 203,
+    "repos": 96,
+    "mean": 0.0049,
+    "ci95": [
+     -0.0159,
+     0.0244
+    ],
+    "p": 0.6665,
+    "q": 0.75598
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 203,
+    "repos": 96,
+    "mean": -0.0012,
+    "ci95": [
+     -0.0029,
+     0.0006
+    ],
+    "p": 0.2005,
+    "q": 0.2992
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 203,
+    "repos": 96,
+    "mean": -0.0227,
+    "ci95": [
+     -0.0657,
+     0.0244
+    ],
+    "p": 0.3475,
+    "q": 0.4602
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 203,
+    "repos": 96,
+    "mean": 0.0052,
+    "ci95": [
+     -0.0019,
+     0.0127
+    ],
+    "p": 0.1635,
+    "q": 0.25678
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "mlp_late",
+    "n": 39,
+    "repos": 33,
+    "mean": -3.3773,
+    "ci95": [
+     -5.2572,
+     -1.5071
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_late",
+    "n": 39,
+    "repos": 33,
+    "mean": 0.2739,
+    "ci95": [
+     -2.0387,
+     2.3642
+    ],
+    "p": 0.8344999999999999,
+    "q": 0.88126
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "final_logprob",
+    "n": 39,
+    "repos": 33,
+    "mean": -0.1427,
+    "ci95": [
+     -0.2842,
+     -0.0156
+    ],
+    "p": 0.0265,
+    "q": 0.05695
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "first_top1_frac",
+    "n": 39,
+    "repos": 33,
+    "mean": -0.0128,
+    "ci95": [
+     -0.061,
+     0.0414
+    ],
+    "p": 0.6505,
+    "q": 0.74127
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_mean",
+    "n": 39,
+    "repos": 33,
+    "mean": -0.0067,
+    "ci95": [
+     -0.0119,
+     -0.0019
+    ],
+    "p": 0.0055,
+    "q": 0.01334
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_max",
+    "n": 39,
+    "repos": 33,
+    "mean": -0.1897,
+    "ci95": [
+     -0.3125,
+     -0.0732
+    ],
+    "p": 0.0025,
+    "q": 0.00666
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_prompt_mean",
+    "n": 39,
+    "repos": 33,
+    "mean": 0.0177,
+    "ci95": [
+     0.0026,
+     0.0336
+    ],
+    "p": 0.0165,
+    "q": 0.03675
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "mlp_late",
+    "n": 123,
+    "repos": 67,
+    "mean": 0.363,
+    "ci95": [
+     -0.3936,
+     1.1629
+    ],
+    "p": 0.3665,
+    "q": 0.47509
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_late",
+    "n": 123,
+    "repos": 67,
+    "mean": -0.5071,
+    "ci95": [
+     -1.3297,
+     0.355
+    ],
+    "p": 0.2475,
+    "q": 0.35254
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "final_logprob",
+    "n": 123,
+    "repos": 67,
+    "mean": -0.0117,
+    "ci95": [
+     -0.1282,
+     0.0984
+    ],
+    "p": 0.8765,
+    "q": 0.9177
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "first_top1_frac",
+    "n": 123,
+    "repos": 67,
+    "mean": 0.0076,
+    "ci95": [
+     -0.0305,
+     0.048
+    ],
+    "p": 0.7585,
+    "q": 0.82961
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_mean",
+    "n": 123,
+    "repos": 67,
+    "mean": 0.001,
+    "ci95": [
+     -0.0005,
+     0.0027
+    ],
+    "p": 0.1955,
+    "q": 0.29566
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_max",
+    "n": 123,
+    "repos": 67,
+    "mean": 0.0474,
+    "ci95": [
+     -0.0067,
+     0.1028
+    ],
+    "p": 0.0855,
+    "q": 0.15403
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_prompt_mean",
+    "n": 123,
+    "repos": 67,
+    "mean": -0.0038,
+    "ci95": [
+     -0.0102,
+     0.0018
+    ],
+    "p": 0.1835,
+    "q": 0.28098
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "mlp_late",
+    "n": 253,
+    "repos": 94,
+    "mean": -2.1345,
+    "ci95": [
+     -2.6774,
+     -1.5434
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_late",
+    "n": 253,
+    "repos": 94,
+    "mean": -0.0508,
+    "ci95": [
+     -0.8567,
+     0.7204
+    ],
+    "p": 0.9035,
+    "q": 0.92618
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "final_logprob",
+    "n": 253,
+    "repos": 94,
+    "mean": -0.1929,
+    "ci95": [
+     -0.2548,
+     -0.132
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "first_top1_frac",
+    "n": 253,
+    "repos": 94,
+    "mean": 0.0324,
+    "ci95": [
+     0.013,
+     0.0518
+    ],
+    "p": 0.0015,
+    "q": 0.00422
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_mean",
+    "n": 253,
+    "repos": 94,
+    "mean": -0.0055,
+    "ci95": [
+     -0.0076,
+     -0.0033
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_max",
+    "n": 253,
+    "repos": 94,
+    "mean": -0.1327,
+    "ci95": [
+     -0.1839,
+     -0.0796
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_prompt_mean",
+    "n": 253,
+    "repos": 94,
+    "mean": 0.0027,
+    "ci95": [
+     -0.004,
+     0.0096
+    ],
+    "p": 0.4475,
+    "q": 0.55654
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "mlp_late",
+    "n": 256,
+    "repos": 97,
+    "mean": -0.5195,
+    "ci95": [
+     -1.1994,
+     0.1539
+    ],
+    "p": 0.1335,
+    "q": 0.21805
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_late",
+    "n": 256,
+    "repos": 97,
+    "mean": 0.1941,
+    "ci95": [
+     -0.5455,
+     0.8802
+    ],
+    "p": 0.5904999999999999,
+    "q": 0.69554
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "final_logprob",
+    "n": 256,
+    "repos": 97,
+    "mean": -0.0934,
+    "ci95": [
+     -0.1563,
+     -0.0323
+    ],
+    "p": 0.0035,
+    "q": 0.00903
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "first_top1_frac",
+    "n": 256,
+    "repos": 97,
+    "mean": -0.0002,
+    "ci95": [
+     -0.0268,
+     0.0263
+    ],
+    "p": 0.9944999999999999,
+    "q": 0.9945
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_mean",
+    "n": 256,
+    "repos": 97,
+    "mean": -0.0002,
+    "ci95": [
+     -0.0014,
+     0.0009
+    ],
+    "p": 0.7034999999999999,
+    "q": 0.78344
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_max",
+    "n": 256,
+    "repos": 97,
+    "mean": -0.0034,
+    "ci95": [
+     -0.0382,
+     0.0321
+    ],
+    "p": 0.8134999999999999,
+    "q": 0.87023
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_prompt_mean",
+    "n": 256,
+    "repos": 97,
+    "mean": -0.0029,
+    "ci95": [
+     -0.0078,
+     0.0025
+    ],
+    "p": 0.2885,
+    "q": 0.39268
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "mlp_late",
+    "n": 647,
+    "repos": 121,
+    "mean": -1.4017,
+    "ci95": [
+     -1.954,
+     -0.8876
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "attn_late",
+    "n": 647,
+    "repos": 121,
+    "mean": -0.5068,
+    "ci95": [
+     -0.9645,
+     -0.0271
+    ],
+    "p": 0.0415,
+    "q": 0.08266
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "final_logprob",
+    "n": 647,
+    "repos": 121,
+    "mean": -0.1173,
+    "ci95": [
+     -0.1512,
+     -0.0839
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "first_top1_frac",
+    "n": 647,
+    "repos": 121,
+    "mean": 0.0147,
+    "ci95": [
+     0.0045,
+     0.0249
+    ],
+    "p": 0.0045000000000000005,
+    "q": 0.01125
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "attn_emitted_mean",
+    "n": 646,
+    "repos": 121,
+    "mean": -0.0079,
+    "ci95": [
+     -0.0107,
+     -0.0053
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "attn_emitted_max",
+    "n": 646,
+    "repos": 121,
+    "mean": -0.1048,
+    "ci95": [
+     -0.1471,
+     -0.0663
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "attn_prompt_mean",
+    "n": 646,
+    "repos": 121,
+    "mean": 0.0125,
+    "ci95": [
+     0.0036,
+     0.0219
+    ],
+    "p": 0.0055,
+    "q": 0.01334
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "mlp_late",
+    "n": 429,
+    "repos": 110,
+    "mean": -1.1683,
+    "ci95": [
+     -1.825,
+     -0.5149
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "attn_late",
+    "n": 429,
+    "repos": 110,
+    "mean": -0.463,
+    "ci95": [
+     -1.0805,
+     0.1196
+    ],
+    "p": 0.1285,
+    "q": 0.21417
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "final_logprob",
+    "n": 429,
+    "repos": 110,
+    "mean": -0.1058,
+    "ci95": [
+     -0.1456,
+     -0.0677
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "first_top1_frac",
+    "n": 429,
+    "repos": 110,
+    "mean": 0.0132,
+    "ci95": [
+     -0.0005,
+     0.0273
+    ],
+    "p": 0.0595,
+    "q": 0.11213
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 428,
+    "repos": 110,
+    "mean": -0.0076,
+    "ci95": [
+     -0.0108,
+     -0.0045
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 428,
+    "repos": 110,
+    "mean": -0.0809,
+    "ci95": [
+     -0.1296,
+     -0.0325
+    ],
+    "p": 0.0015,
+    "q": 0.00422
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 428,
+    "repos": 110,
+    "mean": 0.0022,
+    "ci95": [
+     -0.0082,
+     0.0131
+    ],
+    "p": 0.6934999999999999,
+    "q": 0.77939
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "mlp_late",
+    "n": 218,
+    "repos": 92,
+    "mean": -1.8611,
+    "ci95": [
+     -2.7888,
+     -0.881
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_late",
+    "n": 218,
+    "repos": 92,
+    "mean": -0.5929,
+    "ci95": [
+     -1.3916,
+     0.1987
+    ],
+    "p": 0.1475,
+    "q": 0.23466
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "final_logprob",
+    "n": 218,
+    "repos": 92,
+    "mean": -0.1398,
+    "ci95": [
+     -0.1953,
+     -0.0841
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "first_top1_frac",
+    "n": 218,
+    "repos": 92,
+    "mean": 0.0177,
+    "ci95": [
+     0.0004,
+     0.0371
+    ],
+    "p": 0.0455,
+    "q": 0.08778
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 218,
+    "repos": 92,
+    "mean": -0.0086,
+    "ci95": [
+     -0.0122,
+     -0.0049
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 218,
+    "repos": 92,
+    "mean": -0.1516,
+    "ci95": [
+     -0.213,
+     -0.0906
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 218,
+    "repos": 92,
+    "mean": 0.0327,
+    "ci95": [
+     0.0167,
+     0.0486
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "mlp_late",
+    "n": 41,
+    "repos": 28,
+    "mean": -4.4798,
+    "ci95": [
+     -6.7906,
+     -2.3207
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_late",
+    "n": 41,
+    "repos": 28,
+    "mean": 1.583,
+    "ci95": [
+     -0.732,
+     4.1356
+    ],
+    "p": 0.1885,
+    "q": 0.28685
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "final_logprob",
+    "n": 41,
+    "repos": 28,
+    "mean": -0.1202,
+    "ci95": [
+     -0.2286,
+     -0.0041
+    ],
+    "p": 0.0405,
+    "q": 0.08133
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "first_top1_frac",
+    "n": 41,
+    "repos": 28,
+    "mean": 0.0723,
+    "ci95": [
+     0.0374,
+     0.1027
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_mean",
+    "n": 41,
+    "repos": 28,
+    "mean": -0.0056,
+    "ci95": [
+     -0.0177,
+     0.0072
+    ],
+    "p": 0.3525,
+    "q": 0.46183
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_max",
+    "n": 41,
+    "repos": 28,
+    "mean": -0.0633,
+    "ci95": [
+     -0.23,
+     0.1114
+    ],
+    "p": 0.4525,
+    "q": 0.55991
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_prompt_mean",
+    "n": 41,
+    "repos": 28,
+    "mean": 0.0117,
+    "ci95": [
+     -0.0286,
+     0.0586
+    ],
+    "p": 0.5744999999999999,
+    "q": 0.68326
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "mlp_late",
+    "n": 120,
+    "repos": 69,
+    "mean": 0.1152,
+    "ci95": [
+     -1.0743,
+     1.2525
+    ],
+    "p": 0.8594999999999999,
+    "q": 0.90377
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_late",
+    "n": 120,
+    "repos": 69,
+    "mean": -0.6256,
+    "ci95": [
+     -1.6686,
+     0.4064
+    ],
+    "p": 0.2475,
+    "q": 0.35254
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "final_logprob",
+    "n": 120,
+    "repos": 69,
+    "mean": -0.0862,
+    "ci95": [
+     -0.1704,
+     -0.0059
+    ],
+    "p": 0.0395,
+    "q": 0.07998
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "first_top1_frac",
+    "n": 120,
+    "repos": 69,
+    "mean": -0.0012,
+    "ci95": [
+     -0.0293,
+     0.0261
+    ],
+    "p": 0.9005,
+    "q": 0.92618
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_mean",
+    "n": 119,
+    "repos": 69,
+    "mean": -0.0033,
+    "ci95": [
+     -0.0081,
+     0.0011
+    ],
+    "p": 0.1345,
+    "q": 0.21823
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_max",
+    "n": 119,
+    "repos": 69,
+    "mean": -0.0218,
+    "ci95": [
+     -0.1111,
+     0.0612
+    ],
+    "p": 0.5984999999999999,
+    "q": 0.69825
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_prompt_mean",
+    "n": 119,
+    "repos": 69,
+    "mean": 0.0007,
+    "ci95": [
+     -0.015,
+     0.0167
+    ],
+    "p": 0.9155,
+    "q": 0.93457
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "mlp_late",
+    "n": 225,
+    "repos": 91,
+    "mean": -2.8872,
+    "ci95": [
+     -3.762,
+     -1.971
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_late",
+    "n": 225,
+    "repos": 91,
+    "mean": -0.9742,
+    "ci95": [
+     -1.8956,
+     -0.068
+    ],
+    "p": 0.035500000000000004,
+    "q": 0.07248
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "final_logprob",
+    "n": 225,
+    "repos": 91,
+    "mean": -0.1995,
+    "ci95": [
+     -0.2513,
+     -0.1521
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "first_top1_frac",
+    "n": 225,
+    "repos": 91,
+    "mean": 0.0395,
+    "ci95": [
+     0.0233,
+     0.0562
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_mean",
+    "n": 225,
+    "repos": 91,
+    "mean": -0.0162,
+    "ci95": [
+     -0.0207,
+     -0.0116
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_max",
+    "n": 225,
+    "repos": 91,
+    "mean": -0.2009,
+    "ci95": [
+     -0.2592,
+     -0.1351
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_prompt_mean",
+    "n": 225,
+    "repos": 91,
+    "mean": 0.0243,
+    "ci95": [
+     0.0051,
+     0.0424
+    ],
+    "p": 0.006500000000000001,
+    "q": 0.01561
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "mlp_late",
+    "n": 260,
+    "repos": 100,
+    "mean": -0.3559,
+    "ci95": [
+     -1.0758,
+     0.3842
+    ],
+    "p": 0.3215,
+    "q": 0.43279
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_late",
+    "n": 260,
+    "repos": 100,
+    "mean": -0.3547,
+    "ci95": [
+     -1.1508,
+     0.4019
+    ],
+    "p": 0.3515,
+    "q": 0.46183
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "final_logprob",
+    "n": 260,
+    "repos": 100,
+    "mean": -0.06,
+    "ci95": [
+     -0.1121,
+     -0.008
+    ],
+    "p": 0.0205,
+    "q": 0.04484
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "first_top1_frac",
+    "n": 260,
+    "repos": 100,
+    "mean": -0.0081,
+    "ci95": [
+     -0.027,
+     0.0104
+    ],
+    "p": 0.3855,
+    "q": 0.48937
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_mean",
+    "n": 260,
+    "repos": 100,
+    "mean": -0.0031,
+    "ci95": [
+     -0.0057,
+     -0.0006
+    ],
+    "p": 0.0165,
+    "q": 0.03675
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_max",
+    "n": 260,
+    "repos": 100,
+    "mean": -0.0659,
+    "ci95": [
+     -0.1177,
+     -0.0143
+    ],
+    "p": 0.0125,
+    "q": 0.02862
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_prompt_mean",
+    "n": 260,
+    "repos": 100,
+    "mean": 0.0077,
+    "ci95": [
+     -0.0028,
+     0.0183
+    ],
+    "p": 0.1425,
+    "q": 0.22819
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "mlp_late",
+    "n": 649,
+    "repos": 122,
+    "mean": -1.3725,
+    "ci95": [
+     -1.8519,
+     -0.9611
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "attn_late",
+    "n": 649,
+    "repos": 122,
+    "mean": 0.3076,
+    "ci95": [
+     -0.1021,
+     0.7312
+    ],
+    "p": 0.1305,
+    "q": 0.21603
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "final_logprob",
+    "n": 649,
+    "repos": 122,
+    "mean": -0.164,
+    "ci95": [
+     -0.2184,
+     -0.1122
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "first_top1_frac",
+    "n": 649,
+    "repos": 122,
+    "mean": 0.0271,
+    "ci95": [
+     0.01,
+     0.0433
+    ],
+    "p": 0.0025,
+    "q": 0.00666
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "attn_emitted_mean",
+    "n": 649,
+    "repos": 122,
+    "mean": -0.0015,
+    "ci95": [
+     -0.0038,
+     0.0006
+    ],
+    "p": 0.1335,
+    "q": 0.21805
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "attn_emitted_max",
+    "n": 649,
+    "repos": 122,
+    "mean": -0.0204,
+    "ci95": [
+     -0.0484,
+     0.0087
+    ],
+    "p": 0.1675,
+    "q": 0.26139
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "attn_prompt_mean",
+    "n": 649,
+    "repos": 122,
+    "mean": 0.0136,
+    "ci95": [
+     0.008,
+     0.0191
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "mlp_late",
+    "n": 451,
+    "repos": 114,
+    "mean": -0.9479,
+    "ci95": [
+     -1.3962,
+     -0.5415
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "attn_late",
+    "n": 451,
+    "repos": 114,
+    "mean": -0.0627,
+    "ci95": [
+     -0.5494,
+     0.4688
+    ],
+    "p": 0.8204999999999999,
+    "q": 0.87023
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "final_logprob",
+    "n": 451,
+    "repos": 114,
+    "mean": -0.1261,
+    "ci95": [
+     -0.1898,
+     -0.0669
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "first_top1_frac",
+    "n": 451,
+    "repos": 114,
+    "mean": 0.0284,
+    "ci95": [
+     0.0105,
+     0.0471
+    ],
+    "p": 0.0045000000000000005,
+    "q": 0.01125
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 451,
+    "repos": 114,
+    "mean": -0.0017,
+    "ci95": [
+     -0.0049,
+     0.0012
+    ],
+    "p": 0.2635,
+    "q": 0.37102
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 451,
+    "repos": 114,
+    "mean": -0.0154,
+    "ci95": [
+     -0.0492,
+     0.0179
+    ],
+    "p": 0.3805,
+    "q": 0.48808
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 451,
+    "repos": 114,
+    "mean": 0.0117,
+    "ci95": [
+     0.0054,
+     0.0181
+    ],
+    "p": 0.0015,
+    "q": 0.00422
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "mlp_late",
+    "n": 198,
+    "repos": 91,
+    "mean": -2.3397,
+    "ci95": [
+     -3.1921,
+     -1.466
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_late",
+    "n": 198,
+    "repos": 91,
+    "mean": 1.1513,
+    "ci95": [
+     0.5179,
+     1.7962
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "final_logprob",
+    "n": 198,
+    "repos": 91,
+    "mean": -0.2502,
+    "ci95": [
+     -0.3624,
+     -0.1323
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "first_top1_frac",
+    "n": 198,
+    "repos": 91,
+    "mean": 0.0241,
+    "ci95": [
+     -0.0092,
+     0.0574
+    ],
+    "p": 0.1535,
+    "q": 0.24263
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 198,
+    "repos": 91,
+    "mean": -0.0012,
+    "ci95": [
+     -0.003,
+     0.0006
+    ],
+    "p": 0.2105,
+    "q": 0.31068
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 198,
+    "repos": 91,
+    "mean": -0.0319,
+    "ci95": [
+     -0.0861,
+     0.0206
+    ],
+    "p": 0.2415,
+    "q": 0.34804
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 198,
+    "repos": 91,
+    "mean": 0.0179,
+    "ci95": [
+     0.0059,
+     0.03
+    ],
+    "p": 0.0025,
+    "q": 0.00666
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "mlp_late",
+    "n": 32,
+    "repos": 24,
+    "mean": -2.6087,
+    "ci95": [
+     -4.6453,
+     -0.3077
+    ],
+    "p": 0.0285,
+    "q": 0.06072
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_late",
+    "n": 32,
+    "repos": 24,
+    "mean": 2.6472,
+    "ci95": [
+     -0.0116,
+     4.7398
+    ],
+    "p": 0.0515,
+    "q": 0.09857
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "final_logprob",
+    "n": 32,
+    "repos": 24,
+    "mean": -0.2077,
+    "ci95": [
+     -0.427,
+     0.0237
+    ],
+    "p": 0.0935,
+    "q": 0.16362
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "first_top1_frac",
+    "n": 32,
+    "repos": 24,
+    "mean": 0.0293,
+    "ci95": [
+     -0.0474,
+     0.1059
+    ],
+    "p": 0.4805,
+    "q": 0.58861
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_mean",
+    "n": 32,
+    "repos": 24,
+    "mean": -0.0019,
+    "ci95": [
+     -0.0095,
+     0.0065
+    ],
+    "p": 0.6164999999999999,
+    "q": 0.71246
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_max",
+    "n": 32,
+    "repos": 24,
+    "mean": 0.047,
+    "ci95": [
+     -0.109,
+     0.2116
+    ],
+    "p": 0.5824999999999999,
+    "q": 0.68943
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_prompt_mean",
+    "n": 32,
+    "repos": 24,
+    "mean": 0.0202,
+    "ci95": [
+     0.0005,
+     0.0394
+    ],
+    "p": 0.0445,
+    "q": 0.08653
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "mlp_late",
+    "n": 118,
+    "repos": 70,
+    "mean": -0.5398,
+    "ci95": [
+     -1.3856,
+     0.321
+    ],
+    "p": 0.2015,
+    "q": 0.2992
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_late",
+    "n": 118,
+    "repos": 70,
+    "mean": -0.2192,
+    "ci95": [
+     -1.0783,
+     0.6895
+    ],
+    "p": 0.6285,
+    "q": 0.72292
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "final_logprob",
+    "n": 118,
+    "repos": 70,
+    "mean": -0.1332,
+    "ci95": [
+     -0.2794,
+     -0.0077
+    ],
+    "p": 0.0435,
+    "q": 0.08526
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "first_top1_frac",
+    "n": 118,
+    "repos": 70,
+    "mean": -0.0045,
+    "ci95": [
+     -0.0395,
+     0.033
+    ],
+    "p": 0.8194999999999999,
+    "q": 0.87023
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_mean",
+    "n": 118,
+    "repos": 70,
+    "mean": 0.0011,
+    "ci95": [
+     -0.0014,
+     0.0039
+    ],
+    "p": 0.4225,
+    "q": 0.52813
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_max",
+    "n": 118,
+    "repos": 70,
+    "mean": -0.0049,
+    "ci95": [
+     -0.0794,
+     0.0654
+    ],
+    "p": 0.9025,
+    "q": 0.92618
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_prompt_mean",
+    "n": 118,
+    "repos": 70,
+    "mean": 0.0092,
+    "ci95": [
+     -0.0007,
+     0.018
+    ],
+    "p": 0.0725,
+    "q": 0.13256
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "mlp_late",
+    "n": 227,
+    "repos": 91,
+    "mean": -2.6115,
+    "ci95": [
+     -3.3511,
+     -1.8585
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_late",
+    "n": 227,
+    "repos": 91,
+    "mean": 0.24,
+    "ci95": [
+     -0.5448,
+     0.9487
+    ],
+    "p": 0.5245,
+    "q": 0.63615
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "final_logprob",
+    "n": 227,
+    "repos": 91,
+    "mean": -0.2666,
+    "ci95": [
+     -0.3505,
+     -0.183
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "first_top1_frac",
+    "n": 227,
+    "repos": 91,
+    "mean": 0.0403,
+    "ci95": [
+     0.0086,
+     0.0725
+    ],
+    "p": 0.0105,
+    "q": 0.02474
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_mean",
+    "n": 227,
+    "repos": 91,
+    "mean": -0.0058,
+    "ci95": [
+     -0.0105,
+     -0.001
+    ],
+    "p": 0.0125,
+    "q": 0.02862
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_max",
+    "n": 227,
+    "repos": 91,
+    "mean": -0.0612,
+    "ci95": [
+     -0.1146,
+     -0.0109
+    ],
+    "p": 0.0145,
+    "q": 0.03289
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_prompt_mean",
+    "n": 227,
+    "repos": 91,
+    "mean": 0.0227,
+    "ci95": [
+     0.0118,
+     0.0335
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "mlp_late",
+    "n": 244,
+    "repos": 97,
+    "mean": -0.3752,
+    "ci95": [
+     -0.9486,
+     0.1848
+    ],
+    "p": 0.1975,
+    "q": 0.29686
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_late",
+    "n": 244,
+    "repos": 97,
+    "mean": 0.3167,
+    "ci95": [
+     -0.3526,
+     0.9815
+    ],
+    "p": 0.3325,
+    "q": 0.44273
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "final_logprob",
+    "n": 244,
+    "repos": 97,
+    "mean": -0.0714,
+    "ci95": [
+     -0.155,
+     0.0092
+    ],
+    "p": 0.0905,
+    "q": 0.16184
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "first_top1_frac",
+    "n": 244,
+    "repos": 97,
+    "mean": 0.0268,
+    "ci95": [
+     0.0018,
+     0.0517
+    ],
+    "p": 0.0335,
+    "q": 0.07015
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_mean",
+    "n": 244,
+    "repos": 97,
+    "mean": 0.0006,
+    "ci95": [
+     -0.0011,
+     0.0028
+    ],
+    "p": 0.5684999999999999,
+    "q": 0.68276
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_max",
+    "n": 244,
+    "repos": 97,
+    "mean": -0.0131,
+    "ci95": [
+     -0.0564,
+     0.0356
+    ],
+    "p": 0.6064999999999999,
+    "q": 0.70423
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_prompt_mean",
+    "n": 244,
+    "repos": 97,
+    "mean": 0.0057,
+    "ci95": [
+     -0.0002,
+     0.0123
+    ],
+    "p": 0.0645,
+    "q": 0.11882
+   }
+  ]
+ },
+ "replay_agrees": {
+  "breakdown": [
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "mlp_late",
+    "n": 682,
+    "repos": 122,
+    "mean": -0.6733,
+    "ci95": [
+     -1.0268,
+     -0.3151
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "attn_late",
+    "n": 682,
+    "repos": 122,
+    "mean": -0.8041,
+    "ci95": [
+     -1.2618,
+     -0.3679
+    ],
+    "p": 0.0015,
+    "q": 0.00418
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "final_logprob",
+    "n": 682,
+    "repos": 122,
+    "mean": -0.1156,
+    "ci95": [
+     -0.1587,
+     -0.0711
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "first_top1_frac",
+    "n": 682,
+    "repos": 122,
+    "mean": 0.0602,
+    "ci95": [
+     0.0411,
+     0.08
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "attn_emitted_mean",
+    "n": 682,
+    "repos": 122,
+    "mean": -0.0042,
+    "ci95": [
+     -0.0056,
+     -0.0027
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "attn_emitted_max",
+    "n": 682,
+    "repos": 122,
+    "mean": -0.1128,
+    "ci95": [
+     -0.1475,
+     -0.079
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "all",
+    "measure": "attn_prompt_mean",
+    "n": 682,
+    "repos": 122,
+    "mean": 0.0096,
+    "ci95": [
+     0.0058,
+     0.0131
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "mlp_late",
+    "n": 494,
+    "repos": 117,
+    "mean": -0.7307,
+    "ci95": [
+     -1.1025,
+     -0.3216
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "attn_late",
+    "n": 494,
+    "repos": 117,
+    "mean": -0.6286,
+    "ci95": [
+     -1.0999,
+     -0.186
+    ],
+    "p": 0.0085,
+    "q": 0.01983
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "final_logprob",
+    "n": 494,
+    "repos": 117,
+    "mean": -0.0991,
+    "ci95": [
+     -0.1495,
+     -0.0495
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "first_top1_frac",
+    "n": 494,
+    "repos": 117,
+    "mean": 0.059,
+    "ci95": [
+     0.0336,
+     0.0842
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 494,
+    "repos": 117,
+    "mean": -0.0031,
+    "ci95": [
+     -0.0046,
+     -0.0012
+    ],
+    "p": 0.0035,
+    "q": 0.00912
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 494,
+    "repos": 117,
+    "mean": -0.09,
+    "ci95": [
+     -0.1259,
+     -0.0524
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 494,
+    "repos": 117,
+    "mean": 0.006,
+    "ci95": [
+     0.0022,
+     0.0095
+    ],
+    "p": 0.0015,
+    "q": 0.00418
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "mlp_late",
+    "n": 188,
+    "repos": 88,
+    "mean": -0.5226,
+    "ci95": [
+     -1.3684,
+     0.4175
+    ],
+    "p": 0.2795,
+    "q": 0.38826
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_late",
+    "n": 188,
+    "repos": 88,
+    "mean": -1.2653,
+    "ci95": [
+     -2.1668,
+     -0.4012
+    ],
+    "p": 0.0165,
+    "q": 0.03546
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "final_logprob",
+    "n": 188,
+    "repos": 88,
+    "mean": -0.1588,
+    "ci95": [
+     -0.2476,
+     -0.0705
+    ],
+    "p": 0.0025,
+    "q": 0.00666
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "first_top1_frac",
+    "n": 188,
+    "repos": 88,
+    "mean": 0.0632,
+    "ci95": [
+     0.0324,
+     0.0936
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 188,
+    "repos": 88,
+    "mean": -0.0072,
+    "ci95": [
+     -0.0093,
+     -0.0052
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 188,
+    "repos": 88,
+    "mean": -0.1728,
+    "ci95": [
+     -0.2386,
+     -0.1078
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 188,
+    "repos": 88,
+    "mean": 0.0192,
+    "ci95": [
+     0.0125,
+     0.0257
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "mlp_late",
+    "n": 42,
+    "repos": 30,
+    "mean": -0.4178,
+    "ci95": [
+     -1.8831,
+     1.1354
+    ],
+    "p": 0.6265,
+    "q": 0.70734
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_late",
+    "n": 42,
+    "repos": 30,
+    "mean": -2.1759,
+    "ci95": [
+     -4.2977,
+     -0.2473
+    ],
+    "p": 0.0265,
+    "q": 0.05502
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "final_logprob",
+    "n": 42,
+    "repos": 30,
+    "mean": -0.1474,
+    "ci95": [
+     -0.2547,
+     -0.0607
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "first_top1_frac",
+    "n": 42,
+    "repos": 30,
+    "mean": 0.0781,
+    "ci95": [
+     0.0133,
+     0.1346
+    ],
+    "p": 0.0165,
+    "q": 0.03546
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_mean",
+    "n": 42,
+    "repos": 30,
+    "mean": -0.0142,
+    "ci95": [
+     -0.0207,
+     -0.0085
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_max",
+    "n": 42,
+    "repos": 30,
+    "mean": -0.3231,
+    "ci95": [
+     -0.4704,
+     -0.1887
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_prompt_mean",
+    "n": 42,
+    "repos": 30,
+    "mean": 0.025,
+    "ci95": [
+     0.0057,
+     0.0438
+    ],
+    "p": 0.0115,
+    "q": 0.02609
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "mlp_late",
+    "n": 123,
+    "repos": 73,
+    "mean": -0.5563,
+    "ci95": [
+     -1.4587,
+     0.314
+    ],
+    "p": 0.2185,
+    "q": 0.33458
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_late",
+    "n": 123,
+    "repos": 73,
+    "mean": 0.3984,
+    "ci95": [
+     -0.6009,
+     1.377
+    ],
+    "p": 0.4235,
+    "q": 0.53209
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "final_logprob",
+    "n": 123,
+    "repos": 73,
+    "mean": -0.0073,
+    "ci95": [
+     -0.1258,
+     0.1073
+    ],
+    "p": 0.8704999999999999,
+    "q": 0.9037
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "first_top1_frac",
+    "n": 123,
+    "repos": 73,
+    "mean": 0.0155,
+    "ci95": [
+     -0.0321,
+     0.0661
+    ],
+    "p": 0.5245,
+    "q": 0.62079
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_mean",
+    "n": 123,
+    "repos": 73,
+    "mean": -0.0014,
+    "ci95": [
+     -0.0035,
+     0.0008
+    ],
+    "p": 0.2295,
+    "q": 0.34495
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_max",
+    "n": 123,
+    "repos": 73,
+    "mean": -0.0152,
+    "ci95": [
+     -0.0973,
+     0.0628
+    ],
+    "p": 0.7484999999999999,
+    "q": 0.82234
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_prompt_mean",
+    "n": 123,
+    "repos": 73,
+    "mean": -0.0031,
+    "ci95": [
+     -0.0105,
+     0.0039
+    ],
+    "p": 0.3855,
+    "q": 0.49449
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "mlp_late",
+    "n": 256,
+    "repos": 94,
+    "mean": -1.457,
+    "ci95": [
+     -2.0831,
+     -0.8178
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_late",
+    "n": 256,
+    "repos": 94,
+    "mean": -1.972,
+    "ci95": [
+     -2.8355,
+     -1.1064
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "final_logprob",
+    "n": 256,
+    "repos": 94,
+    "mean": -0.2265,
+    "ci95": [
+     -0.2809,
+     -0.173
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "first_top1_frac",
+    "n": 256,
+    "repos": 94,
+    "mean": 0.1084,
+    "ci95": [
+     0.082,
+     0.1363
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_mean",
+    "n": 256,
+    "repos": 94,
+    "mean": -0.0077,
+    "ci95": [
+     -0.0108,
+     -0.0039
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_max",
+    "n": 256,
+    "repos": 94,
+    "mean": -0.2098,
+    "ci95": [
+     -0.2731,
+     -0.1471
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_prompt_mean",
+    "n": 256,
+    "repos": 94,
+    "mean": 0.0235,
+    "ci95": [
+     0.0172,
+     0.0294
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "mlp_late",
+    "n": 248,
+    "repos": 100,
+    "mean": -0.0235,
+    "ci95": [
+     -0.6654,
+     0.6408
+    ],
+    "p": 0.9644999999999999,
+    "q": 0.9645
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_late",
+    "n": 248,
+    "repos": 100,
+    "mean": 0.0305,
+    "ci95": [
+     -0.5691,
+     0.598
+    ],
+    "p": 0.9035,
+    "q": 0.9185
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "final_logprob",
+    "n": 248,
+    "repos": 100,
+    "mean": -0.0465,
+    "ci95": [
+     -0.1222,
+     0.0248
+    ],
+    "p": 0.2245,
+    "q": 0.34163
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "first_top1_frac",
+    "n": 248,
+    "repos": 100,
+    "mean": 0.0294,
+    "ci95": [
+     -0.007,
+     0.065
+    ],
+    "p": 0.1215,
+    "q": 0.20529
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_mean",
+    "n": 248,
+    "repos": 100,
+    "mean": -0.0006,
+    "ci95": [
+     -0.0019,
+     0.0007
+    ],
+    "p": 0.3515,
+    "q": 0.46682
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_max",
+    "n": 248,
+    "repos": 100,
+    "mean": -0.0267,
+    "ci95": [
+     -0.0715,
+     0.0214
+    ],
+    "p": 0.2505,
+    "q": 0.36677
+   },
+   {
+    "model": "codellama-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_prompt_mean",
+    "n": 248,
+    "repos": 100,
+    "mean": 0.0005,
+    "ci95": [
+     -0.004,
+     0.0047
+    ],
+    "p": 0.8314999999999999,
+    "q": 0.88126
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "mlp_late",
+    "n": 645,
+    "repos": 119,
+    "mean": -1.9268,
+    "ci95": [
+     -2.5499,
+     -1.3063
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "attn_late",
+    "n": 645,
+    "repos": 119,
+    "mean": -0.2401,
+    "ci95": [
+     -0.8439,
+     0.3648
+    ],
+    "p": 0.4385,
+    "q": 0.54812
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "final_logprob",
+    "n": 645,
+    "repos": 119,
+    "mean": -0.0858,
+    "ci95": [
+     -0.1185,
+     -0.052
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "first_top1_frac",
+    "n": 645,
+    "repos": 119,
+    "mean": 0.0234,
+    "ci95": [
+     0.0017,
+     0.0436
+    ],
+    "p": 0.035500000000000004,
+    "q": 0.07188
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "attn_emitted_mean",
+    "n": 645,
+    "repos": 119,
+    "mean": -0.0026,
+    "ci95": [
+     -0.0039,
+     -0.0013
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "attn_emitted_max",
+    "n": 645,
+    "repos": 119,
+    "mean": -0.0766,
+    "ci95": [
+     -0.1074,
+     -0.0457
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "all",
+    "measure": "attn_prompt_mean",
+    "n": 645,
+    "repos": 119,
+    "mean": 0.0028,
+    "ci95": [
+     -0.0035,
+     0.0094
+    ],
+    "p": 0.3835,
+    "q": 0.49449
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "mlp_late",
+    "n": 435,
+    "repos": 113,
+    "mean": -1.5197,
+    "ci95": [
+     -2.1665,
+     -0.8501
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "attn_late",
+    "n": 435,
+    "repos": 113,
+    "mean": -0.3179,
+    "ci95": [
+     -0.9977,
+     0.3375
+    ],
+    "p": 0.3675,
+    "q": 0.48148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "final_logprob",
+    "n": 435,
+    "repos": 113,
+    "mean": -0.0739,
+    "ci95": [
+     -0.1127,
+     -0.0358
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "first_top1_frac",
+    "n": 435,
+    "repos": 113,
+    "mean": 0.028,
+    "ci95": [
+     0.0047,
+     0.0516
+    ],
+    "p": 0.0195,
+    "q": 0.04119
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 435,
+    "repos": 113,
+    "mean": -0.003,
+    "ci95": [
+     -0.0048,
+     -0.0013
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 435,
+    "repos": 113,
+    "mean": -0.1022,
+    "ci95": [
+     -0.1436,
+     -0.0627
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 435,
+    "repos": 113,
+    "mean": 0.0018,
+    "ci95": [
+     -0.0052,
+     0.0089
+    ],
+    "p": 0.6184999999999999,
+    "q": 0.70154
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "mlp_late",
+    "n": 210,
+    "repos": 96,
+    "mean": -2.7699,
+    "ci95": [
+     -4.0929,
+     -1.4371
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_late",
+    "n": 210,
+    "repos": 96,
+    "mean": -0.0791,
+    "ci95": [
+     -1.2073,
+     1.0179
+    ],
+    "p": 0.9085,
+    "q": 0.91976
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "final_logprob",
+    "n": 210,
+    "repos": 96,
+    "mean": -0.1104,
+    "ci95": [
+     -0.1851,
+     -0.0435
+    ],
+    "p": 0.0015,
+    "q": 0.00418
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "first_top1_frac",
+    "n": 210,
+    "repos": 96,
+    "mean": 0.014,
+    "ci95": [
+     -0.0291,
+     0.0593
+    ],
+    "p": 0.5275,
+    "q": 0.62133
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 210,
+    "repos": 96,
+    "mean": -0.0016,
+    "ci95": [
+     -0.0033,
+     -0.0
+    ],
+    "p": 0.0425,
+    "q": 0.08264
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 210,
+    "repos": 96,
+    "mean": -0.0235,
+    "ci95": [
+     -0.0702,
+     0.0233
+    ],
+    "p": 0.3625,
+    "q": 0.47749
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 210,
+    "repos": 96,
+    "mean": 0.0047,
+    "ci95": [
+     -0.007,
+     0.0163
+    ],
+    "p": 0.4115,
+    "q": 0.51968
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "mlp_late",
+    "n": 44,
+    "repos": 33,
+    "mean": -0.2529,
+    "ci95": [
+     -2.9169,
+     2.0281
+    ],
+    "p": 0.8935,
+    "q": 0.91722
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_late",
+    "n": 44,
+    "repos": 33,
+    "mean": -0.7768,
+    "ci95": [
+     -3.2658,
+     1.8608
+    ],
+    "p": 0.5674999999999999,
+    "q": 0.65895
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "final_logprob",
+    "n": 44,
+    "repos": 33,
+    "mean": -0.0461,
+    "ci95": [
+     -0.1156,
+     0.0154
+    ],
+    "p": 0.1375,
+    "q": 0.2231
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "first_top1_frac",
+    "n": 44,
+    "repos": 33,
+    "mean": 0.0547,
+    "ci95": [
+     -0.0138,
+     0.1273
+    ],
+    "p": 0.1225,
+    "q": 0.20557
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_mean",
+    "n": 44,
+    "repos": 33,
+    "mean": -0.0081,
+    "ci95": [
+     -0.0139,
+     -0.0028
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_max",
+    "n": 44,
+    "repos": 33,
+    "mean": -0.1433,
+    "ci95": [
+     -0.2465,
+     -0.0494
+    ],
+    "p": 0.0055,
+    "q": 0.01375
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_prompt_mean",
+    "n": 44,
+    "repos": 33,
+    "mean": 0.0201,
+    "ci95": [
+     -0.0057,
+     0.0436
+    ],
+    "p": 0.1155,
+    "q": 0.19788
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "mlp_late",
+    "n": 122,
+    "repos": 68,
+    "mean": -1.7592,
+    "ci95": [
+     -3.0151,
+     -0.454
+    ],
+    "p": 0.0085,
+    "q": 0.01983
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_late",
+    "n": 122,
+    "repos": 68,
+    "mean": 0.1758,
+    "ci95": [
+     -1.0759,
+     1.3511
+    ],
+    "p": 0.7945,
+    "q": 0.85001
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "final_logprob",
+    "n": 122,
+    "repos": 68,
+    "mean": -0.0555,
+    "ci95": [
+     -0.1606,
+     0.0324
+    ],
+    "p": 0.2265,
+    "q": 0.34255
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "first_top1_frac",
+    "n": 122,
+    "repos": 68,
+    "mean": -0.0077,
+    "ci95": [
+     -0.0559,
+     0.0394
+    ],
+    "p": 0.7615,
+    "q": 0.82769
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_mean",
+    "n": 122,
+    "repos": 68,
+    "mean": -0.0014,
+    "ci95": [
+     -0.0035,
+     0.0008
+    ],
+    "p": 0.2015,
+    "q": 0.31049
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_max",
+    "n": 122,
+    "repos": 68,
+    "mean": -0.0519,
+    "ci95": [
+     -0.1129,
+     0.007
+    ],
+    "p": 0.0815,
+    "q": 0.14682
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_prompt_mean",
+    "n": 122,
+    "repos": 68,
+    "mean": -0.0033,
+    "ci95": [
+     -0.0176,
+     0.0109
+    ],
+    "p": 0.6665,
+    "q": 0.74224
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "mlp_late",
+    "n": 225,
+    "repos": 92,
+    "mean": -3.1109,
+    "ci95": [
+     -4.3473,
+     -1.8051
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_late",
+    "n": 225,
+    "repos": 92,
+    "mean": -0.6637,
+    "ci95": [
+     -1.8797,
+     0.5214
+    ],
+    "p": 0.2565,
+    "q": 0.36966
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "final_logprob",
+    "n": 225,
+    "repos": 92,
+    "mean": -0.152,
+    "ci95": [
+     -0.1979,
+     -0.1014
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "first_top1_frac",
+    "n": 225,
+    "repos": 92,
+    "mean": 0.0618,
+    "ci95": [
+     0.0301,
+     0.0956
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_mean",
+    "n": 225,
+    "repos": 92,
+    "mean": -0.0048,
+    "ci95": [
+     -0.0073,
+     -0.0023
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_max",
+    "n": 225,
+    "repos": 92,
+    "mean": -0.0974,
+    "ci95": [
+     -0.1506,
+     -0.0441
+    ],
+    "p": 0.0025,
+    "q": 0.00666
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_prompt_mean",
+    "n": 225,
+    "repos": 92,
+    "mean": 0.0096,
+    "ci95": [
+     -0.001,
+     0.0204
+    ],
+    "p": 0.0765,
+    "q": 0.13987
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "mlp_late",
+    "n": 251,
+    "repos": 96,
+    "mean": -1.2416,
+    "ci95": [
+     -2.2499,
+     -0.3137
+    ],
+    "p": 0.0105,
+    "q": 0.02404
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_late",
+    "n": 251,
+    "repos": 96,
+    "mean": 0.0596,
+    "ci95": [
+     -0.746,
+     0.8778
+    ],
+    "p": 0.9404999999999999,
+    "q": 0.94435
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "final_logprob",
+    "n": 251,
+    "repos": 96,
+    "mean": -0.0435,
+    "ci95": [
+     -0.1067,
+     0.019
+    ],
+    "p": 0.1825,
+    "q": 0.29034
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "first_top1_frac",
+    "n": 251,
+    "repos": 96,
+    "mean": -0.0046,
+    "ci95": [
+     -0.0385,
+     0.0275
+    ],
+    "p": 0.7635,
+    "q": 0.82769
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_mean",
+    "n": 251,
+    "repos": 96,
+    "mean": -0.0002,
+    "ci95": [
+     -0.002,
+     0.0015
+    ],
+    "p": 0.7605,
+    "q": 0.82769
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_max",
+    "n": 251,
+    "repos": 96,
+    "mean": -0.0567,
+    "ci95": [
+     -0.1137,
+     -0.0051
+    ],
+    "p": 0.0345,
+    "q": 0.07103
+   },
+   {
+    "model": "deepseek-coder-6.7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_prompt_mean",
+    "n": 251,
+    "repos": 96,
+    "mean": -0.0043,
+    "ci95": [
+     -0.0124,
+     0.0034
+    ],
+    "p": 0.2545,
+    "q": 0.36895
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "mlp_late",
+    "n": 665,
+    "repos": 120,
+    "mean": -1.1906,
+    "ci95": [
+     -1.6001,
+     -0.7879
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "attn_late",
+    "n": 665,
+    "repos": 120,
+    "mean": -0.042,
+    "ci95": [
+     -0.5586,
+     0.4626
+    ],
+    "p": 0.8594999999999999,
+    "q": 0.8999
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "final_logprob",
+    "n": 665,
+    "repos": 120,
+    "mean": -0.1331,
+    "ci95": [
+     -0.169,
+     -0.0988
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "first_top1_frac",
+    "n": 665,
+    "repos": 120,
+    "mean": 0.0156,
+    "ci95": [
+     -0.0003,
+     0.031
+    ],
+    "p": 0.0525,
+    "q": 0.09971
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "attn_emitted_mean",
+    "n": 665,
+    "repos": 120,
+    "mean": -0.0026,
+    "ci95": [
+     -0.0036,
+     -0.0016
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "attn_emitted_max",
+    "n": 665,
+    "repos": 120,
+    "mean": -0.0602,
+    "ci95": [
+     -0.087,
+     -0.0339
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "all",
+    "measure": "attn_prompt_mean",
+    "n": 665,
+    "repos": 120,
+    "mean": 0.0003,
+    "ci95": [
+     -0.0035,
+     0.0041
+    ],
+    "p": 0.8985,
+    "q": 0.91722
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "mlp_late",
+    "n": 468,
+    "repos": 113,
+    "mean": -1.0129,
+    "ci95": [
+     -1.4901,
+     -0.5008
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "attn_late",
+    "n": 468,
+    "repos": 113,
+    "mean": -0.3328,
+    "ci95": [
+     -0.8951,
+     0.2303
+    ],
+    "p": 0.2515,
+    "q": 0.36677
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "final_logprob",
+    "n": 468,
+    "repos": 113,
+    "mean": -0.1551,
+    "ci95": [
+     -0.1943,
+     -0.1121
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "first_top1_frac",
+    "n": 468,
+    "repos": 113,
+    "mean": 0.019,
+    "ci95": [
+     -0.0017,
+     0.0389
+    ],
+    "p": 0.07050000000000001,
+    "q": 0.13085
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 468,
+    "repos": 113,
+    "mean": -0.0032,
+    "ci95": [
+     -0.0044,
+     -0.0019
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 468,
+    "repos": 113,
+    "mean": -0.0771,
+    "ci95": [
+     -0.109,
+     -0.0436
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 468,
+    "repos": 113,
+    "mean": -0.0017,
+    "ci95": [
+     -0.0058,
+     0.0021
+    ],
+    "p": 0.3715,
+    "q": 0.48287
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "mlp_late",
+    "n": 197,
+    "repos": 96,
+    "mean": -1.6126,
+    "ci95": [
+     -2.3187,
+     -0.8981
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "attn_late",
+    "n": 197,
+    "repos": 96,
+    "mean": 0.6488,
+    "ci95": [
+     -0.1129,
+     1.392
+    ],
+    "p": 0.1035,
+    "q": 0.17984
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "final_logprob",
+    "n": 197,
+    "repos": 96,
+    "mean": -0.0809,
+    "ci95": [
+     -0.1511,
+     -0.0047
+    ],
+    "p": 0.0395,
+    "q": 0.07868
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "first_top1_frac",
+    "n": 197,
+    "repos": 96,
+    "mean": 0.0075,
+    "ci95": [
+     -0.0138,
+     0.0263
+    ],
+    "p": 0.4975,
+    "q": 0.59577
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 197,
+    "repos": 96,
+    "mean": -0.0011,
+    "ci95": [
+     -0.0028,
+     0.0007
+    ],
+    "p": 0.2425,
+    "q": 0.35791
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 197,
+    "repos": 96,
+    "mean": -0.0202,
+    "ci95": [
+     -0.0648,
+     0.0283
+    ],
+    "p": 0.4045,
+    "q": 0.51348
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "not_in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 197,
+    "repos": 96,
+    "mean": 0.0051,
+    "ci95": [
+     -0.0023,
+     0.0127
+    ],
+    "p": 0.1895,
+    "q": 0.29761
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "mlp_late",
+    "n": 39,
+    "repos": 33,
+    "mean": -3.3773,
+    "ci95": [
+     -5.2572,
+     -1.5071
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_late",
+    "n": 39,
+    "repos": 33,
+    "mean": 0.2739,
+    "ci95": [
+     -2.0387,
+     2.3642
+    ],
+    "p": 0.8344999999999999,
+    "q": 0.88126
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "final_logprob",
+    "n": 39,
+    "repos": 33,
+    "mean": -0.1427,
+    "ci95": [
+     -0.2842,
+     -0.0156
+    ],
+    "p": 0.0265,
+    "q": 0.05502
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "first_top1_frac",
+    "n": 39,
+    "repos": 33,
+    "mean": -0.0128,
+    "ci95": [
+     -0.061,
+     0.0414
+    ],
+    "p": 0.6505,
+    "q": 0.72773
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_mean",
+    "n": 39,
+    "repos": 33,
+    "mean": -0.0067,
+    "ci95": [
+     -0.0119,
+     -0.0019
+    ],
+    "p": 0.0055,
+    "q": 0.01375
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_max",
+    "n": 39,
+    "repos": 33,
+    "mean": -0.1897,
+    "ci95": [
+     -0.3125,
+     -0.0732
+    ],
+    "p": 0.0025,
+    "q": 0.00666
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_prompt_mean",
+    "n": 39,
+    "repos": 33,
+    "mean": 0.0177,
+    "ci95": [
+     0.0026,
+     0.0336
+    ],
+    "p": 0.0165,
+    "q": 0.03546
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "mlp_late",
+    "n": 116,
+    "repos": 66,
+    "mean": 0.14,
+    "ci95": [
+     -0.6597,
+     0.96
+    ],
+    "p": 0.7284999999999999,
+    "q": 0.80398
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_late",
+    "n": 116,
+    "repos": 66,
+    "mean": -0.497,
+    "ci95": [
+     -1.3963,
+     0.4177
+    ],
+    "p": 0.2805,
+    "q": 0.38826
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "final_logprob",
+    "n": 116,
+    "repos": 66,
+    "mean": -0.0546,
+    "ci95": [
+     -0.1682,
+     0.0446
+    ],
+    "p": 0.3125,
+    "q": 0.42772
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "first_top1_frac",
+    "n": 116,
+    "repos": 66,
+    "mean": 0.0172,
+    "ci95": [
+     -0.0187,
+     0.0534
+    ],
+    "p": 0.3505,
+    "q": 0.46682
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_mean",
+    "n": 116,
+    "repos": 66,
+    "mean": 0.0008,
+    "ci95": [
+     -0.0008,
+     0.0022
+    ],
+    "p": 0.3375,
+    "q": 0.45702
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_max",
+    "n": 116,
+    "repos": 66,
+    "mean": 0.0379,
+    "ci95": [
+     -0.0147,
+     0.0909
+    ],
+    "p": 0.1405,
+    "q": 0.22646
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_prompt_mean",
+    "n": 116,
+    "repos": 66,
+    "mean": -0.0037,
+    "ci95": [
+     -0.0103,
+     0.0026
+    ],
+    "p": 0.2755,
+    "q": 0.38826
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "mlp_late",
+    "n": 251,
+    "repos": 94,
+    "mean": -2.1532,
+    "ci95": [
+     -2.7043,
+     -1.5596
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_late",
+    "n": 251,
+    "repos": 94,
+    "mean": -0.035,
+    "ci95": [
+     -0.8477,
+     0.7532
+    ],
+    "p": 0.9325,
+    "q": 0.94017
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "final_logprob",
+    "n": 251,
+    "repos": 94,
+    "mean": -0.1871,
+    "ci95": [
+     -0.2513,
+     -0.1237
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "first_top1_frac",
+    "n": 251,
+    "repos": 94,
+    "mean": 0.0321,
+    "ci95": [
+     0.0125,
+     0.0518
+    ],
+    "p": 0.0015,
+    "q": 0.00418
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_mean",
+    "n": 251,
+    "repos": 94,
+    "mean": -0.0055,
+    "ci95": [
+     -0.0076,
+     -0.0033
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_max",
+    "n": 251,
+    "repos": 94,
+    "mean": -0.1312,
+    "ci95": [
+     -0.1836,
+     -0.0774
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_prompt_mean",
+    "n": 251,
+    "repos": 94,
+    "mean": 0.0027,
+    "ci95": [
+     -0.0044,
+     0.0096
+    ],
+    "p": 0.4705,
+    "q": 0.57471
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "mlp_late",
+    "n": 248,
+    "repos": 96,
+    "mean": -0.5762,
+    "ci95": [
+     -1.267,
+     0.1414
+    ],
+    "p": 0.1145,
+    "q": 0.19755
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_late",
+    "n": 248,
+    "repos": 96,
+    "mean": 0.2535,
+    "ci95": [
+     -0.4679,
+     0.9527
+    ],
+    "p": 0.4905,
+    "q": 0.5944
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "final_logprob",
+    "n": 248,
+    "repos": 96,
+    "mean": -0.1075,
+    "ci95": [
+     -0.1636,
+     -0.0487
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "first_top1_frac",
+    "n": 248,
+    "repos": 96,
+    "mean": 0.0018,
+    "ci95": [
+     -0.0269,
+     0.0291
+    ],
+    "p": 0.8975,
+    "q": 0.91722
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_mean",
+    "n": 248,
+    "repos": 96,
+    "mean": -0.0004,
+    "ci95": [
+     -0.0016,
+     0.0008
+    ],
+    "p": 0.4525,
+    "q": 0.5571
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_max",
+    "n": 248,
+    "repos": 96,
+    "mean": -0.011,
+    "ci95": [
+     -0.046,
+     0.0251
+    ],
+    "p": 0.5205,
+    "q": 0.61904
+   },
+   {
+    "model": "llama31-8b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_prompt_mean",
+    "n": 248,
+    "repos": 96,
+    "mean": -0.0025,
+    "ci95": [
+     -0.0079,
+     0.0023
+    ],
+    "p": 0.3395,
+    "q": 0.45702
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "mlp_late",
+    "n": 626,
+    "repos": 120,
+    "mean": -1.5476,
+    "ci95": [
+     -2.1217,
+     -0.9857
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "attn_late",
+    "n": 626,
+    "repos": 120,
+    "mean": -0.4368,
+    "ci95": [
+     -0.9318,
+     0.0451
+    ],
+    "p": 0.0895,
+    "q": 0.15775
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "final_logprob",
+    "n": 626,
+    "repos": 120,
+    "mean": -0.1329,
+    "ci95": [
+     -0.1699,
+     -0.0971
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "first_top1_frac",
+    "n": 626,
+    "repos": 120,
+    "mean": 0.0178,
+    "ci95": [
+     0.0066,
+     0.0283
+    ],
+    "p": 0.0025,
+    "q": 0.00666
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "attn_emitted_mean",
+    "n": 625,
+    "repos": 120,
+    "mean": -0.0079,
+    "ci95": [
+     -0.0107,
+     -0.0053
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "attn_emitted_max",
+    "n": 625,
+    "repos": 120,
+    "mean": -0.0996,
+    "ci95": [
+     -0.1417,
+     -0.0595
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "all",
+    "measure": "attn_prompt_mean",
+    "n": 625,
+    "repos": 120,
+    "mean": 0.0123,
+    "ci95": [
+     0.0029,
+     0.0218
+    ],
+    "p": 0.0085,
+    "q": 0.01983
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "mlp_late",
+    "n": 410,
+    "repos": 107,
+    "mean": -1.3639,
+    "ci95": [
+     -2.0397,
+     -0.7051
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "attn_late",
+    "n": 410,
+    "repos": 107,
+    "mean": -0.3478,
+    "ci95": [
+     -0.9815,
+     0.292
+    ],
+    "p": 0.2835,
+    "q": 0.39021
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "final_logprob",
+    "n": 410,
+    "repos": 107,
+    "mean": -0.1268,
+    "ci95": [
+     -0.1694,
+     -0.0867
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "first_top1_frac",
+    "n": 410,
+    "repos": 107,
+    "mean": 0.0173,
+    "ci95": [
+     0.0038,
+     0.0323
+    ],
+    "p": 0.0145,
+    "q": 0.032
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 409,
+    "repos": 107,
+    "mean": -0.0076,
+    "ci95": [
+     -0.0108,
+     -0.0043
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 409,
+    "repos": 107,
+    "mean": -0.0732,
+    "ci95": [
+     -0.1209,
+     -0.0242
+    ],
+    "p": 0.006500000000000001,
+    "q": 0.01577
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 409,
+    "repos": 107,
+    "mean": 0.0015,
+    "ci95": [
+     -0.0094,
+     0.0121
+    ],
+    "p": 0.7795,
+    "q": 0.83762
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "mlp_late",
+    "n": 216,
+    "repos": 92,
+    "mean": -1.8963,
+    "ci95": [
+     -2.813,
+     -0.9115
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_late",
+    "n": 216,
+    "repos": 92,
+    "mean": -0.6058,
+    "ci95": [
+     -1.3974,
+     0.1778
+    ],
+    "p": 0.1265,
+    "q": 0.20941
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "final_logprob",
+    "n": 216,
+    "repos": 92,
+    "mean": -0.1445,
+    "ci95": [
+     -0.202,
+     -0.0868
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "first_top1_frac",
+    "n": 216,
+    "repos": 92,
+    "mean": 0.0187,
+    "ci95": [
+     0.0011,
+     0.0378
+    ],
+    "p": 0.0365,
+    "q": 0.0733
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 216,
+    "repos": 92,
+    "mean": -0.0086,
+    "ci95": [
+     -0.0122,
+     -0.0048
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 216,
+    "repos": 92,
+    "mean": -0.1496,
+    "ci95": [
+     -0.2118,
+     -0.0888
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 216,
+    "repos": 92,
+    "mean": 0.0328,
+    "ci95": [
+     0.0167,
+     0.0488
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "mlp_late",
+    "n": 41,
+    "repos": 28,
+    "mean": -4.4798,
+    "ci95": [
+     -6.7906,
+     -2.3207
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_late",
+    "n": 41,
+    "repos": 28,
+    "mean": 1.583,
+    "ci95": [
+     -0.732,
+     4.1356
+    ],
+    "p": 0.1885,
+    "q": 0.29761
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "final_logprob",
+    "n": 41,
+    "repos": 28,
+    "mean": -0.1202,
+    "ci95": [
+     -0.2286,
+     -0.0041
+    ],
+    "p": 0.0405,
+    "q": 0.08002
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "first_top1_frac",
+    "n": 41,
+    "repos": 28,
+    "mean": 0.0723,
+    "ci95": [
+     0.0374,
+     0.1027
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_mean",
+    "n": 41,
+    "repos": 28,
+    "mean": -0.0056,
+    "ci95": [
+     -0.0177,
+     0.0072
+    ],
+    "p": 0.3525,
+    "q": 0.46682
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_max",
+    "n": 41,
+    "repos": 28,
+    "mean": -0.0633,
+    "ci95": [
+     -0.23,
+     0.1114
+    ],
+    "p": 0.4525,
+    "q": 0.5571
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_prompt_mean",
+    "n": 41,
+    "repos": 28,
+    "mean": 0.0117,
+    "ci95": [
+     -0.0286,
+     0.0586
+    ],
+    "p": 0.5744999999999999,
+    "q": 0.66393
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "mlp_late",
+    "n": 115,
+    "repos": 68,
+    "mean": -0.093,
+    "ci95": [
+     -1.3073,
+     1.1254
+    ],
+    "p": 0.8634999999999999,
+    "q": 0.90024
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_late",
+    "n": 115,
+    "repos": 68,
+    "mean": -0.5471,
+    "ci95": [
+     -1.715,
+     0.5605
+    ],
+    "p": 0.3385,
+    "q": 0.45702
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "final_logprob",
+    "n": 115,
+    "repos": 68,
+    "mean": -0.1244,
+    "ci95": [
+     -0.2219,
+     -0.0335
+    ],
+    "p": 0.0085,
+    "q": 0.01983
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "first_top1_frac",
+    "n": 115,
+    "repos": 68,
+    "mean": 0.005,
+    "ci95": [
+     -0.0246,
+     0.0325
+    ],
+    "p": 0.7094999999999999,
+    "q": 0.78655
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_mean",
+    "n": 114,
+    "repos": 68,
+    "mean": -0.0035,
+    "ci95": [
+     -0.0083,
+     0.0009
+    ],
+    "p": 0.1165,
+    "q": 0.19821
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_max",
+    "n": 114,
+    "repos": 68,
+    "mean": -0.0205,
+    "ci95": [
+     -0.1047,
+     0.0635
+    ],
+    "p": 0.6154999999999999,
+    "q": 0.70138
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_prompt_mean",
+    "n": 114,
+    "repos": 68,
+    "mean": -0.0021,
+    "ci95": [
+     -0.0187,
+     0.0136
+    ],
+    "p": 0.8254999999999999,
+    "q": 0.87934
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "mlp_late",
+    "n": 223,
+    "repos": 91,
+    "mean": -2.963,
+    "ci95": [
+     -3.8609,
+     -2.0289
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_late",
+    "n": 223,
+    "repos": 91,
+    "mean": -0.9025,
+    "ci95": [
+     -1.8344,
+     0.0285
+    ],
+    "p": 0.0565,
+    "q": 0.10648
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "final_logprob",
+    "n": 223,
+    "repos": 91,
+    "mean": -0.2026,
+    "ci95": [
+     -0.2528,
+     -0.1574
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "first_top1_frac",
+    "n": 223,
+    "repos": 91,
+    "mean": 0.041,
+    "ci95": [
+     0.0247,
+     0.0574
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_mean",
+    "n": 223,
+    "repos": 91,
+    "mean": -0.0163,
+    "ci95": [
+     -0.0208,
+     -0.0118
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_max",
+    "n": 223,
+    "repos": 91,
+    "mean": -0.2035,
+    "ci95": [
+     -0.2619,
+     -0.1381
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_prompt_mean",
+    "n": 223,
+    "repos": 91,
+    "mean": 0.0253,
+    "ci95": [
+     0.0061,
+     0.0434
+    ],
+    "p": 0.006500000000000001,
+    "q": 0.01577
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "mlp_late",
+    "n": 246,
+    "repos": 99,
+    "mean": -0.4827,
+    "ci95": [
+     -1.2494,
+     0.2888
+    ],
+    "p": 0.2315,
+    "q": 0.34584
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_late",
+    "n": 246,
+    "repos": 99,
+    "mean": -0.276,
+    "ci95": [
+     -1.0942,
+     0.5263
+    ],
+    "p": 0.4985,
+    "q": 0.59577
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "final_logprob",
+    "n": 246,
+    "repos": 99,
+    "mean": -0.0759,
+    "ci95": [
+     -0.1391,
+     -0.0187
+    ],
+    "p": 0.0105,
+    "q": 0.02404
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "first_top1_frac",
+    "n": 246,
+    "repos": 99,
+    "mean": -0.006,
+    "ci95": [
+     -0.0267,
+     0.014
+    ],
+    "p": 0.5555,
+    "q": 0.64808
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_mean",
+    "n": 246,
+    "repos": 99,
+    "mean": -0.0025,
+    "ci95": [
+     -0.0053,
+     0.0002
+    ],
+    "p": 0.0735,
+    "q": 0.13539
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_max",
+    "n": 246,
+    "repos": 99,
+    "mean": -0.048,
+    "ci95": [
+     -0.1036,
+     0.0055
+    ],
+    "p": 0.0815,
+    "q": 0.14682
+   },
+   {
+    "model": "qwen25-coder-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_prompt_mean",
+    "n": 246,
+    "repos": 99,
+    "mean": 0.0071,
+    "ci95": [
+     -0.0045,
+     0.0183
+    ],
+    "p": 0.2015,
+    "q": 0.31049
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "mlp_late",
+    "n": 633,
+    "repos": 122,
+    "mean": -1.3549,
+    "ci95": [
+     -1.8391,
+     -0.9226
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "attn_late",
+    "n": 633,
+    "repos": 122,
+    "mean": 0.3243,
+    "ci95": [
+     -0.1031,
+     0.7539
+    ],
+    "p": 0.1285,
+    "q": 0.21129
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "final_logprob",
+    "n": 633,
+    "repos": 122,
+    "mean": -0.1578,
+    "ci95": [
+     -0.2075,
+     -0.1078
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "first_top1_frac",
+    "n": 633,
+    "repos": 122,
+    "mean": 0.0258,
+    "ci95": [
+     0.0084,
+     0.0424
+    ],
+    "p": 0.0055,
+    "q": 0.01375
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "attn_emitted_mean",
+    "n": 633,
+    "repos": 122,
+    "mean": -0.0016,
+    "ci95": [
+     -0.0039,
+     0.0006
+    ],
+    "p": 0.1365,
+    "q": 0.22295
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "attn_emitted_max",
+    "n": 633,
+    "repos": 122,
+    "mean": -0.0224,
+    "ci95": [
+     -0.0502,
+     0.006
+    ],
+    "p": 0.1245,
+    "q": 0.2075
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "all",
+    "measure": "attn_prompt_mean",
+    "n": 633,
+    "repos": 122,
+    "mean": 0.0132,
+    "ci95": [
+     0.0074,
+     0.0185
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "mlp_late",
+    "n": 439,
+    "repos": 114,
+    "mean": -0.9475,
+    "ci95": [
+     -1.4081,
+     -0.5262
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "attn_late",
+    "n": 439,
+    "repos": 114,
+    "mean": -0.0486,
+    "ci95": [
+     -0.5511,
+     0.4956
+    ],
+    "p": 0.8574999999999999,
+    "q": 0.8999
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "final_logprob",
+    "n": 439,
+    "repos": 114,
+    "mean": -0.1237,
+    "ci95": [
+     -0.1861,
+     -0.0649
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "first_top1_frac",
+    "n": 439,
+    "repos": 114,
+    "mean": 0.0273,
+    "ci95": [
+     0.0092,
+     0.0462
+    ],
+    "p": 0.0055,
+    "q": 0.01375
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 439,
+    "repos": 114,
+    "mean": -0.0017,
+    "ci95": [
+     -0.0049,
+     0.0013
+    ],
+    "p": 0.2685,
+    "q": 0.38246
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 439,
+    "repos": 114,
+    "mean": -0.0185,
+    "ci95": [
+     -0.0521,
+     0.0154
+    ],
+    "p": 0.2785,
+    "q": 0.38826
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 439,
+    "repos": 114,
+    "mean": 0.0115,
+    "ci95": [
+     0.0049,
+     0.0178
+    ],
+    "p": 0.0015,
+    "q": 0.00418
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "mlp_late",
+    "n": 194,
+    "repos": 91,
+    "mean": -2.2768,
+    "ci95": [
+     -3.1459,
+     -1.3778
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_late",
+    "n": 194,
+    "repos": 91,
+    "mean": 1.1681,
+    "ci95": [
+     0.5388,
+     1.7813
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "final_logprob",
+    "n": 194,
+    "repos": 91,
+    "mean": -0.2351,
+    "ci95": [
+     -0.3448,
+     -0.1199
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "first_top1_frac",
+    "n": 194,
+    "repos": 91,
+    "mean": 0.0224,
+    "ci95": [
+     -0.0118,
+     0.0569
+    ],
+    "p": 0.1965,
+    "q": 0.30664
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_mean",
+    "n": 194,
+    "repos": 91,
+    "mean": -0.0011,
+    "ci95": [
+     -0.0029,
+     0.0007
+    ],
+    "p": 0.2415,
+    "q": 0.35791
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_emitted_max",
+    "n": 194,
+    "repos": 91,
+    "mean": -0.0314,
+    "ci95": [
+     -0.0872,
+     0.0214
+    ],
+    "p": 0.2645,
+    "q": 0.37896
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "not_in_prompt",
+    "measure": "attn_prompt_mean",
+    "n": 194,
+    "repos": 91,
+    "mean": 0.017,
+    "ci95": [
+     0.0059,
+     0.0284
+    ],
+    "p": 0.0035,
+    "q": 0.00912
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "mlp_late",
+    "n": 31,
+    "repos": 23,
+    "mean": -2.6108,
+    "ci95": [
+     -4.8545,
+     -0.0017
+    ],
+    "p": 0.0505,
+    "q": 0.09666
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_late",
+    "n": 31,
+    "repos": 23,
+    "mean": 2.785,
+    "ci95": [
+     0.1705,
+     4.9225
+    ],
+    "p": 0.0425,
+    "q": 0.08264
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "final_logprob",
+    "n": 31,
+    "repos": 23,
+    "mean": -0.2141,
+    "ci95": [
+     -0.449,
+     0.0223
+    ],
+    "p": 0.0865,
+    "q": 0.15357
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "first_top1_frac",
+    "n": 31,
+    "repos": 23,
+    "mean": 0.0292,
+    "ci95": [
+     -0.0502,
+     0.115
+    ],
+    "p": 0.4715,
+    "q": 0.57471
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_mean",
+    "n": 31,
+    "repos": 23,
+    "mean": -0.0019,
+    "ci95": [
+     -0.0101,
+     0.0065
+    ],
+    "p": 0.6395,
+    "q": 0.7187
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_emitted_max",
+    "n": 31,
+    "repos": 23,
+    "mean": 0.0485,
+    "ci95": [
+     -0.1171,
+     0.2188
+    ],
+    "p": 0.5984999999999999,
+    "q": 0.6852
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:deeper_via_generated",
+    "measure": "attn_prompt_mean",
+    "n": 31,
+    "repos": 23,
+    "mean": 0.0246,
+    "ci95": [
+     0.0062,
+     0.0434
+    ],
+    "p": 0.006500000000000001,
+    "q": 0.01577
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "mlp_late",
+    "n": 116,
+    "repos": 69,
+    "mean": -0.5661,
+    "ci95": [
+     -1.4188,
+     0.2854
+    ],
+    "p": 0.1815,
+    "q": 0.29034
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_late",
+    "n": 116,
+    "repos": 69,
+    "mean": -0.2403,
+    "ci95": [
+     -1.1371,
+     0.6749
+    ],
+    "p": 0.5964999999999999,
+    "q": 0.6852
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "final_logprob",
+    "n": 116,
+    "repos": 69,
+    "mean": -0.1432,
+    "ci95": [
+     -0.2846,
+     -0.0088
+    ],
+    "p": 0.035500000000000004,
+    "q": 0.07188
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "first_top1_frac",
+    "n": 116,
+    "repos": 69,
+    "mean": -0.0032,
+    "ci95": [
+     -0.0384,
+     0.0366
+    ],
+    "p": 0.8755,
+    "q": 0.90505
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_mean",
+    "n": 116,
+    "repos": 69,
+    "mean": 0.0011,
+    "ci95": [
+     -0.0015,
+     0.0039
+    ],
+    "p": 0.3975,
+    "q": 0.50723
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_emitted_max",
+    "n": 116,
+    "repos": 69,
+    "mean": -0.0104,
+    "ci95": [
+     -0.0815,
+     0.0588
+    ],
+    "p": 0.7785,
+    "q": 0.83762
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:outside_generated",
+    "measure": "attn_prompt_mean",
+    "n": 116,
+    "repos": 69,
+    "mean": 0.0086,
+    "ci95": [
+     -0.0014,
+     0.0175
+    ],
+    "p": 0.0845,
+    "q": 0.15111
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "mlp_late",
+    "n": 222,
+    "repos": 91,
+    "mean": -2.5879,
+    "ci95": [
+     -3.336,
+     -1.8364
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_late",
+    "n": 222,
+    "repos": 91,
+    "mean": 0.3306,
+    "ci95": [
+     -0.4802,
+     1.0356
+    ],
+    "p": 0.3725,
+    "q": 0.48287
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "final_logprob",
+    "n": 222,
+    "repos": 91,
+    "mean": -0.244,
+    "ci95": [
+     -0.3275,
+     -0.1619
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "first_top1_frac",
+    "n": 222,
+    "repos": 91,
+    "mean": 0.0379,
+    "ci95": [
+     0.0059,
+     0.0706
+    ],
+    "p": 0.0175,
+    "q": 0.03728
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_mean",
+    "n": 222,
+    "repos": 91,
+    "mean": -0.0059,
+    "ci95": [
+     -0.0106,
+     -0.0009
+    ],
+    "p": 0.0125,
+    "q": 0.02784
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_emitted_max",
+    "n": 222,
+    "repos": 91,
+    "mean": -0.0618,
+    "ci95": [
+     -0.1149,
+     -0.0108
+    ],
+    "p": 0.0125,
+    "q": 0.02784
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:runtime:raised_in_generated",
+    "measure": "attn_prompt_mean",
+    "n": 222,
+    "repos": 91,
+    "mean": 0.0207,
+    "ci95": [
+     0.0103,
+     0.0316
+    ],
+    "p": 0.0005,
+    "q": 0.00148
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "mlp_late",
+    "n": 236,
+    "repos": 96,
+    "mean": -0.3276,
+    "ci95": [
+     -0.9294,
+     0.2429
+    ],
+    "p": 0.2805,
+    "q": 0.38826
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_late",
+    "n": 236,
+    "repos": 96,
+    "mean": 0.2727,
+    "ci95": [
+     -0.4331,
+     0.932
+    ],
+    "p": 0.4505,
+    "q": 0.5571
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "final_logprob",
+    "n": 236,
+    "repos": 96,
+    "mean": -0.0694,
+    "ci95": [
+     -0.1495,
+     0.0139
+    ],
+    "p": 0.0925,
+    "q": 0.16188
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "first_top1_frac",
+    "n": 236,
+    "repos": 96,
+    "mean": 0.0249,
+    "ci95": [
+     0.0011,
+     0.0471
+    ],
+    "p": 0.0435,
+    "q": 0.08392
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_mean",
+    "n": 236,
+    "repos": 96,
+    "mean": 0.0006,
+    "ci95": [
+     -0.0011,
+     0.0029
+    ],
+    "p": 0.5515,
+    "q": 0.6465
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_emitted_max",
+    "n": 236,
+    "repos": 96,
+    "mean": -0.0157,
+    "ci95": [
+     -0.0599,
+     0.0335
+    ],
+    "p": 0.4925,
+    "q": 0.5944
+   },
+   {
+    "model": "starcoder2-7b",
+    "subset": "outcome:wrong_behaviour",
+    "measure": "attn_prompt_mean",
+    "n": 236,
+    "repos": 96,
+    "mean": 0.0059,
+    "ci95": [
+     -0.0001,
+     0.0124
+    ],
+    "p": 0.0575,
+    "q": 0.10754
+   }
+  ]
+ },
+ "conf_adjusted": [
+  {
+   "model": "codellama-7b",
+   "measure": "mlp_late",
+   "n_cases": 693,
+   "effect": -0.3836,
+   "ci95": [
+    -0.7638,
+    -0.0033
+   ],
+   "p": 0.04802229814170777
+  },
+  {
+   "model": "codellama-7b",
+   "measure": "attn_late",
+   "n_cases": 693,
+   "effect": -0.2522,
+   "ci95": [
+    -0.6731,
+    0.1687
+   ],
+   "p": 0.24029698335591576
+  },
+  {
+   "model": "codellama-7b",
+   "measure": "first_top1_frac",
+   "n_cases": 693,
+   "effect": 0.0322,
+   "ci95": [
+    0.0146,
+    0.0498
+   ],
+   "p": 0.00033173869929659485
+  },
+  {
+   "model": "deepseek-coder-6.7b",
+   "measure": "mlp_late",
+   "n_cases": 663,
+   "effect": -1.5482,
+   "ci95": [
+    -2.1283,
+    -0.9681
+   ],
+   "p": 1.6907144427204685e-07
+  },
+  {
+   "model": "deepseek-coder-6.7b",
+   "measure": "attn_late",
+   "n_cases": 663,
+   "effect": 0.2212,
+   "ci95": [
+    -0.3712,
+    0.8136
+   ],
+   "p": 0.46419473864632443
+  },
+  {
+   "model": "deepseek-coder-6.7b",
+   "measure": "first_top1_frac",
+   "n_cases": 663,
+   "effect": -0.0092,
+   "ci95": [
+    -0.0285,
+    0.0101
+   ],
+   "p": 0.3477393589762141
+  },
+  {
+   "model": "llama31-8b",
+   "measure": "mlp_late",
+   "n_cases": 687,
+   "effect": -0.6097,
+   "ci95": [
+    -1.0102,
+    -0.2093
+   ],
+   "p": 0.0028429847396221736
+  },
+  {
+   "model": "llama31-8b",
+   "measure": "attn_late",
+   "n_cases": 687,
+   "effect": 0.1705,
+   "ci95": [
+    -0.3083,
+    0.6492
+   ],
+   "p": 0.4852209731986954
+  },
+  {
+   "model": "llama31-8b",
+   "measure": "first_top1_frac",
+   "n_cases": 687,
+   "effect": -0.0028,
+   "ci95": [
+    -0.0179,
+    0.0123
+   ],
+   "p": 0.7123967247224886
+  },
+  {
+   "model": "qwen25-coder-7b",
+   "measure": "mlp_late",
+   "n_cases": 647,
+   "effect": -0.4944,
+   "ci95": [
+    -0.9984,
+    0.0096
+   ],
+   "p": 0.054509966580029115
+  },
+  {
+   "model": "qwen25-coder-7b",
+   "measure": "attn_late",
+   "n_cases": 647,
+   "effect": -0.0615,
+   "ci95": [
+    -0.5596,
+    0.4366
+   ],
+   "p": 0.808903059853131
+  },
+  {
+   "model": "qwen25-coder-7b",
+   "measure": "first_top1_frac",
+   "n_cases": 647,
+   "effect": -0.0002,
+   "ci95": [
+    -0.0114,
+    0.0111
+   ],
+   "p": 0.975935628191924
+  },
+  {
+   "model": "starcoder2-7b",
+   "measure": "mlp_late",
+   "n_cases": 666,
+   "effect": -1.1212,
+   "ci95": [
+    -1.564,
+    -0.6785
+   ],
+   "p": 6.929868599782711e-07
+  },
+  {
+   "model": "starcoder2-7b",
+   "measure": "attn_late",
+   "n_cases": 666,
+   "effect": 1.0422,
+   "ci95": [
+    0.6063,
+    1.4782
+   ],
+   "p": 2.791281294676881e-06
+  },
+  {
+   "model": "starcoder2-7b",
+   "measure": "first_top1_frac",
+   "n_cases": 666,
+   "effect": 0.0042,
+   "ci95": [
+    -0.0111,
+    0.0195
+   ],
+   "p": 0.5888149001613621
+  }
+ ],
+ "heterogeneity": [
+  {
+   "measure": "mlp_late",
+   "wald_chi2": 10.274,
+   "df": 4,
+   "p": 0.03606094699388644
+  },
+  {
+   "measure": "attn_late",
+   "wald_chi2": 9.668,
+   "df": 4,
+   "p": 0.04639849044342733
+  },
+  {
+   "measure": "final_logprob",
+   "wald_chi2": 7.023,
+   "df": 4,
+   "p": 0.13469663922451752
+  },
+  {
+   "measure": "first_top1_frac",
+   "wald_chi2": 18.584,
+   "df": 4,
+   "p": 0.0009486499413433462
+  }
+ ]
+}

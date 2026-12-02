@@ -1,0 +1,10 @@
+{
+  "dataset": "mrahman2025/pyrepo-snapshots-2026",
+  "dataset_revision": "003e218077a8a2d0a8a5bff672579e7b83338705",
+  "frozen_at": "2026-11-12T04:43:38+00:00",
+  "canonical_builds": 4714,
+  "screened_repos": 4714,
+  "passing_repos": 1328,
+  "missing_repo_id": 0,
+  "unlicensed": 134
+}

@@ -1,0 +1,111 @@
+{
+ "model": "deepseek-coder-6.7b",
+ "n": 3695,
+ "n_missing": 57,
+ "n_repos": 153,
+ "n_repos_with_missing": 31,
+ "first_occurrence_only": true,
+ "logprob_auroc": 0.8719,
+ "layers_chosen": [
+  22,
+  28,
+  24,
+  28,
+  30
+ ],
+ "probe_auroc_nested": 0.9253,
+ "probe_plus_logprob_auroc_nested": 0.9266,
+ "probe_vs_logprob": {
+  "diff": 0.0533,
+  "ci95": [
+   0.0025,
+   0.0951
+  ],
+  "p_one_sided": 0.023
+ },
+ "probe_plus_logprob_vs_logprob": {
+  "diff": 0.0547,
+  "ci95": [
+   0.0055,
+   0.0955
+  ],
+  "p_one_sided": 0.018
+ },
+ "metadata_auroc": 0.8202,
+ "probe_vs_metadata": {
+  "diff": 0.105,
+  "ci95": [
+   0.0273,
+   0.1849
+  ],
+  "p_one_sided": 0.005
+ },
+ "excluded_repos": [],
+ "excluded_targets": [],
+ "per_layer": {
+  "0": {
+   "auroc": 0.6429,
+   "shuffled": 0.4228
+  },
+  "2": {
+   "auroc": 0.6847,
+   "shuffled": 0.3824
+  },
+  "4": {
+   "auroc": 0.7603,
+   "shuffled": 0.4271
+  },
+  "6": {
+   "auroc": 0.804,
+   "shuffled": 0.4271
+  },
+  "8": {
+   "auroc": 0.8023,
+   "shuffled": 0.4012
+  },
+  "10": {
+   "auroc": 0.8216,
+   "shuffled": 0.5046
+  },
+  "12": {
+   "auroc": 0.8494,
+   "shuffled": 0.4986
+  },
+  "14": {
+   "auroc": 0.8562,
+   "shuffled": 0.5161
+  },
+  "16": {
+   "auroc": 0.8842,
+   "shuffled": 0.53
+  },
+  "18": {
+   "auroc": 0.9151,
+   "shuffled": 0.4793
+  },
+  "20": {
+   "auroc": 0.9299,
+   "shuffled": 0.497
+  },
+  "22": {
+   "auroc": 0.9454,
+   "shuffled": 0.4681
+  },
+  "24": {
+   "auroc": 0.9352,
+   "shuffled": 0.4943
+  },
+  "26": {
+   "auroc": 0.9277,
+   "shuffled": 0.5067
+  },
+  "28": {
+   "auroc": 0.9321,
+   "shuffled": 0.5053
+  },
+  "30": {
+   "auroc": 0.9139,
+   "shuffled": 0.4947
+  }
+ }
+}

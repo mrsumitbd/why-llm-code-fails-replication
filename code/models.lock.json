@@ -1,0 +1,7 @@
+{
+  "codellama-7b": "22cb240e0292b0b5ab4c17ccd97aa3a2f799cbed",
+  "deepseek-coder-6.7b": "e5d64addd26a6a1db0f9b863abf6ee3141936807",
+  "llama31-8b": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "qwen25-coder-7b": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "starcoder2-7b": "bb9afde76d7945da5745592525db122d4d729eb1"
+}

@@ -1,0 +1,101 @@
+\section{Threats to Validity}
+\label{sec:threats}
+
+\paragraph{Construct validity.}
+Failing tokens are located from the traceback; wrong behaviour and interface mismatches
+are traced to the first token that departs from the original implementation, a weaker
+proxy reported separately. Only located failures with a matched control are analysed (3,332 tokens on
+test, 1,009 on dev); timeouts, truncations and prose answers are excluded. Attribute-existence labels
+come from static analysis of the repository snapshot and cover only reads whose object
+resolves; dynamic attributes are excluded rather than labelled. Patching and the
+replacement check read the first token of a name: pairs whose names share a first token
+are skipped (26 of 230 counterfactuals), and a replacement counts as a real member when
+its first token starts one. The counterfactual inserts the correct definition as a comment,
+one of several ways the information could reach the model. In \rqiii, a correct token is
+known only for the 1,430 of 3,356 test failing tokens that align with the ground truth,
+segment coverage counts the identifier anywhere in a segment (short identifiers also occur
+in noise), and our RAG, CAG and KAG are one reasonable implementation of each; other
+retrievers or graph serialisations may behave differently.
+In \rqv, ``invented'' imports are checked against today's PyPI index and a name mapping,
+so squatted or unmapped names count as real and invented counts are lower bounds;
+memorisation is checked against The Stack v1 (deduplicated Python), a near-subset of
+StarCoder2's training data, so a match is near-certain training exposure but a miss is not
+proof of absence; and each case has a few hundred positives at most (26--45 invented names
+per model, 265 memorised tokens), enough for a proof of concept but not for per-condition
+analyses.
+
+\paragraph{Internal validity.}
+Direct logit attribution linearises the final norm, and the attention readout covers only
+the last third of the layers; both are observational, which is why \rqii{} tests the
+account causally. The last third is a choice, so we refitted the \rqi{} model with the
+last quarter and the last half of the layers instead: the late-MLP deficit at tokens that
+crash in generated code is $-2.37$ and $-2.97$ logits for names not in the prompt
+($-2.72$ with the last third), $-1.64$ and $-1.98$ at equal confidence ($-1.81$), all with
+$q < .001$, and the dev split shows the same pattern. The \rqiii{} context budget of about 8,000
+characters per segment is also a choice. At half (4,000) and double (16,000) that budget,
+every real context still lowers the wrong token's log-probability in every model (every
+95\% CI above zero), the correct token becomes the top prediction in at most 6\% of
+failing tokens, and all three segments together beat the same amount of noise in all five
+models; a larger budget mostly enlarges the shift. Single segments that do not beat noise
+at one or both budgets are CodeLlama's CAG and KAG, and its RAG at 4,000 (at 8,000,
+too, CodeLlama's noise moves it about as much as real context), StarCoder2's CAG,
+DeepSeek's CAG at 4,000 and Llama's KAG at 16,000. At 16,000, three segments exceed
+the context window of CodeLlama and DeepSeek for most targets, so their combined
+comparison rests on 44--67 targets. Controls are matched on token kind, granularity, relative position and
+whether the name is in the prompt, but not on surrounding code; the equal-confidence
+analyses control for confidence, at the cost of a conservative bias because confidence is
+partly produced by the components we study. The ablation tests one difference-in-means
+direction per model; a multi-dimensional representation could carry more. Edit strengths
+are in class-gap units, which are a much larger edit for StarCoder2, so absolute effect
+sizes at large strengths are not comparable across models. The replay reproduces
+97.9--99.5\% of analysed tokens, and dropping the rest changes no conclusion. Context
+knockout blocks attention to inserted tokens but keeps their positions, so the share it does
+not undo mixes length and position effects with indirect paths. Generations differ by
+1--4\% between runs even without an edit, because of GPU nondeterminism, and by 22--42\%
+across GPU types; every \rqiv{} arm is therefore compared with a paired no-edit run on the
+same hardware and with random controls. The probe-triggered context arm was found after
+the test results were known; we report it only because it confirmed on a pre-registered
+sample.
+
+\paragraph{Conclusion validity.}
+Targets are clustered in repositories; all intervals are repository-bootstrap CIs or come
+from models with a repository random effect, and tests are corrected for multiplicity.
+The causal samples are small: 15--23 patched cases per model on test, 12--22 steered
+wrong names, and 8--25 wrong-name reads per model in the dev ablation. We therefore report
+causal effects as evidence for the mechanism, not as effect sizes for repair, and
+distinguish findings that replicate on dev from those that do not; \rqiii{} drops two dev
+findings that did not hold on test and reports a test-only one as a hypothesis.
+
+\paragraph{External validity.}
+We study five open-weight models of 7--8B parameters and Python only. Larger models,
+other architectures and other languages may route decisions differently, as CodeLlama
+already does within our sample. The repositories were created in 2026, after the models'
+training cut-offs, which restricts the sample to young repositories with at least 50 stars
+and passing test suites. It does not rule out contamination on its own: 11 of the 1,266
+targets contain a span of at least 50 tokens found verbatim in The Stack. The training data
+of the other four models is not public, so we cannot check it directly.
+Dropping the 11 targets changes no \rqiii{} conclusion: pooled test changes are at most
+0.009 logits on the same-token gap, 0.14 points on pass rates and 0.017 on the shares of
+fixes and breaks (paired repository-bootstrap CIs, all near zero; per model at most 0.04
+logits and 0.7 points; every dev interval includes zero).
+Nor does it change any \rqiv{} headline: every pass-rate change is at most 0.1 points
+with repository-bootstrap CIs around zero (e.g.\ directional ablation $+0.05$ [$-0.01$,
+$+0.19$], targeted LoRA $-0.03$ [$-0.13$, $+0.01$]), and the probe-triggered KAG net gain on
+test stays $+27$ ($p = .0003$). The 600-target confirmation sample of \rqiv{} was not
+scanned.
+In \rqi, every mechanism effect keeps its sign and its CI stays on the same side of zero
+(paired repository bootstrap); the late-MLP deficit moves from $-2.72$ to $-2.77$ logits
+(difference $-0.05$ [$-0.13$, $0.00$]) and from $-1.81$ to $-1.87$ at equal confidence, and
+pass rates move by at most 0.2 points per model. Where the deficits change, they grow
+slightly, so memorised code does not drive them.
+In \rqii, no effect changes sign, size or significance: settle-depth differences move by
+at most 0.003 of depth, attention knockout and steering effects by at most about 0.03 on test
+(0.06 on dev, which loses 6--7\% of its units against about 1\% on test, with the same
+pattern in every model), the layer at which patching recovers half the effect is unchanged,
+and the late-MLP deficit is the same in every model on both splits. Refitted without the 571 of
+36,575 attribute labels from these targets, the attribute-exists probe still beats the
+metadata baseline in every model, and its gain over the log-probability (+0.04 to +0.16)
+keeps its CI above zero in StarCoder2 and Llama; of the two models with the smallest gains,
+DeepSeek's CI now overlaps zero and CodeLlama's no longer does. The switch
+effect at two gaps moves from +5.3 to +5.6 points (CI [+1.7, +9.5]), and every other
+strength by at most 0.5 points.

@@ -1,0 +1,288 @@
+\section{RQ2: How Does a Wrong Decision Form Inside the Model?}
+\label{sec:rq2}
+
+\paragraph{Motivation.}
+\rqi{} shows, observationally, that failing tokens lack late-MLP support and a focused
+attention source. Readouts of this kind show what writes a token, not what would happen if
+it were changed. We now test the account causally and ask three questions: when the wrong
+token is settled (RQ2a), where the information that could correct it enters (RQ2b), and
+whether the model represents that its choice is wrong (RQ2c).
+
+\paragraph{Approach.}
+All tests run on the test split and are replicated on dev, for all five models
+(\Cref{tab:rq2:tests}). Intervals are 95\% bootstrap CIs over repositories (2,000
+resamples). Causal effects are reported as the effect of an edit minus the same edit at
+random positions or along random directions of equal norm. Probes use repository-grouped
+nested cross-validation, with the layer and $L_2$ penalty chosen in the inner loop.
+
+\begin{table}[t]
+\caption{RQ2 tests (details in \Cref{sec:design:mi}).}
+\label{tab:rq2:tests}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llll}
+\toprule
+Test & Question & Unit & Baseline or control \\
+\midrule
+Tuned lens & When is the emitted token settled? & error, matched control & logit lens \\
+Counterfactual patching & When and where does a fix enter? & wrong-name error & clean vs.\ corrupted run \\
+Attention knockout, steering & Does copying run through attention? & name token & same edit, random positions \\
+Per-model attribution & Which component falls short, per model? & error--control pair & --- \\
+Early pass/fail probe & Does the prompt state predict failure? & target & metadata, text, embedding \\
+Attribute-exists probe & Is a missing attribute represented? & attribute read & log-probability, metadata \\
+Direction ablation, amplification & Is that representation used? & attribute read & random directions \\
+Replacement check & What does an edit write instead? & wrong attribute read & opposite push \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\subsection{RQ2a: When is the wrong token settled?}
+We read every layer of the \rqi{} replay with the logit lens and with a tuned
+lens~\cite{belrose2023tunedlens} trained per model on training-pool repositories only.
+The tuned lens is far more faithful: its mean KL divergence to the final distribution is
+1.2--2.3 nats against 5.5--10.5 for the logit lens. Under the tuned lens, wrong tokens
+settle later than their matched correct tokens in every model and under all three settle
+measures (\Cref{tab:rq2:lens}), by 6--10\% of the network's depth, about two to three
+layers. The logit lens shows the same direction but only 0.5--6\%, and the difference is
+not significant for Llama on any measure. On dev, the first layer at which the token
+reaches probability 0.5 replicates in all five models (+0.06 to +0.14), and stable top-1 in
+three (the CIs for CodeLlama and Llama touch zero). Restricting to tokens the replay
+reproduces changes every estimate by at most 0.01.
+
+\begin{table}[t]
+\caption{When the emitted token settles, error minus control, as a fraction of depth (test;
+95\% repository-bootstrap CI). Stable: top-1 from this layer to the end. First
+$p\geq.5$: first layer with probability at least 0.5.}
+\label{tab:rq2:lens}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+Model ($n$) & Stable, tuned & Stable, logit & First top-1, tuned & First $p\geq.5$, tuned \\
+\midrule
+Qwen (647) & +.091 [.055, .130] & +.015 [.004, .025] & +.080 [.043, .119] & +.088 [.057, .120] \\
+DeepSeek (661) & +.065 [.034, .095] & +.021 [.001, .042] & +.051 [.021, .079] & +.060 [.031, .087] \\
+CodeLlama (692) & +.082 [.054, .110] & +.059 [.040, .079] & +.074 [.047, .102] & +.096 [.071, .123] \\
+StarCoder2 (649) & +.091 [.059, .125] & +.027 [.010, .043] & +.061 [.028, .095] & +.101 [.061, .140] \\
+Llama (683) & +.090 [.059, .123] & +.013 [$-$.003, .029] & +.057 [.020, .098] & +.086 [.054, .119] \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+The delay belongs to token-level mistakes. Under the tuned lens it is +0.14 to +0.26 of
+depth for wrong names, +0.16 to +0.24 for wrong calls and +0.09 to +0.12 for wrong values,
+while wrong behaviour shows no gap in four models ($-0.003$ to $+0.033$; Llama $+0.05$). In
+behavioural failures the divergent token is as settled as a correct one: the mistake was
+made earlier, at the level of the plan rather than the token, which agrees with \rqi.
+
+\paragraph{The logit lens misplaces decisions in code generation.}
+Under the tuned lens, correct tokens are typically top-1 by about 35\% of depth and stable
+by 50--60\%; the logit lens places the same events at 60--85\%, 17--39\% of depth too late.
+It also understates the error--control gap. Much of the apparent ``late decision'' of code
+models under the logit lens is an artefact of the readout, which matters for any study that
+reads LLMs with it when they generate code.
+
+\paragraph{A group difference, not a usable flag.}
+Wrong tokens settle later as a group, but this does not make the lens trajectory a useful
+error detector. A repository-grouped, cross-validated logistic detector separates wrong
+tokens from their controls at AUROC 0.58--0.62 from confidence alone; adding the tuned-lens
+trajectory changes this by $-0.007$ to $+0.018$, every CI including zero, and lowers it in
+all five models when fitted on test and scored on dev ($-0.03$ to $-0.07$). At the token
+level, the information in the trajectory is largely what the output confidence already
+carries.
+
+\subsection{RQ2b: Where does the correcting information enter?}
+
+\paragraph{Copying runs through late attention, but attention does not decide most names.}
+Knocking out attention from the decision position to earlier mentions of a correctly copied
+name costs log-probability almost only in late layers ($-0.15$ to $-0.42$ late, against
+$-0.00$ to $-0.01$ early; \Cref{tab:rq2:knockout}). Even with all layers knocked out, the
+name stays top-1 in 75--83\% of cases. Steering attention toward the correct name in
+wrong-name errors (late layers, $\times 10$) raises its log-probability by +1.06 to +1.64
+in every model, yet makes it top-1 in only 0--8\% of cases. Early-layer steering does
+nothing.
+
+\begin{table}[t]
+\caption{Attention knockout to earlier mentions of a correctly copied name: change in its
+log-probability, minus the same knockout at random positions (test; 95\% repository-bootstrap
+CI).}
+\label{tab:rq2:knockout}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Early & Mid & Late & All layers & Still top-1 (all layers) \\
+\midrule
+Qwen & $-0.00$ [$-0.00$, $+0.00$] & $-0.01$ [$-0.01$, $-0.00$] & $-0.42$ [$-0.52$, $-0.32$] & $-0.51$ [$-0.63$, $-0.39$] & 80\% \\
+DeepSeek & $-0.01$ [$-0.02$, $-0.00$] & $-0.04$ [$-0.05$, $-0.03$] & $-0.15$ [$-0.20$, $-0.10$] & $-0.41$ [$-0.54$, $-0.31$] & 83\% \\
+CodeLlama & $-0.00$ [$-0.01$, $-0.00$] & $-0.13$ [$-0.16$, $-0.11$] & $-0.17$ [$-0.23$, $-0.11$] & $-0.60$ [$-0.74$, $-0.49$] & 78\% \\
+StarCoder2 & $-0.01$ [$-0.02$, $-0.01$] & $-0.03$ [$-0.04$, $-0.02$] & $-0.41$ [$-0.50$, $-0.32$] & $-0.59$ [$-0.70$, $-0.48$] & 75\% \\
+Llama & $-0.00$ [$-0.01$, $+0.00$] & $-0.16$ [$-0.22$, $-0.11$] & $-0.35$ [$-0.43$, $-0.28$] & $-0.74$ [$-0.89$, $-0.60$] & 75\% \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\paragraph{A correct definition enters late and is spread across components.}
+For wrong names whose correct counterpart is defined in the repository, the clean run
+inserts that definition as a comment before the target. Patching clean residual-stream
+activations into the original run recovers half of the effect only at 63--79\% of depth in
+every model (\Cref{tab:rq2:patching}), close to where wrong tokens settle under the tuned
+lens. When the correct name already appears in the prompt, half-recovery comes 2--8 layers
+earlier. No single head carries more than 0.06--0.11 of the effect, and Llama's L17H25 is
+the only top head that replicates across splits. Knocking out attention to the inserted
+definition in early layers leaves the effect intact (0.97--1.02), late knockout removes
+about half, and all-layer knockout leaves 0.24--0.44. The definition shifts the model
+toward the correct name in 58--90\% of cases but flips its top-1 in only 0--23\%.
+
+\begin{table}[t]
+\caption{Counterfactual patching of wrong-name errors. Recovery: layer at which residual
+patching recovers half the clean--corrupted difference. Knockout: effect left after
+knocking out attention to the inserted definition, by layer band (test).}
+\label{tab:rq2:patching}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Layers & Cases (test / dev) & Recovery 0.5 (test / dev) & Top head & Knockout: early / mid / late / all \\
+\midrule
+Qwen & 28 & 15 / 8 & L22 / L20 & 0.06 & 0.99 / 0.82 / 0.44 / 0.24 \\
+DeepSeek & 32 & 17 / 9 & L23 / L24 & 0.08 & 0.98 / 0.71 / 0.52 / 0.28 \\
+CodeLlama & 32 & 17 / 14 & L20 / L22 & 0.06 & 0.97 / 0.60 / 0.86 / 0.44 \\
+StarCoder2 & 32 & 22 / 5 & L21 / L21 & 0.10 & 1.02 / 0.81 / 0.52 / 0.32 \\
+Llama & 32 & 23 / 11 & L23 / L20 & 0.11 & 0.98 / 0.59 / 0.58 / 0.31 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\paragraph{Per model: a late-MLP deficit everywhere, an attention deficit in CodeLlama.}
+\Cref{tab:rq2:permodel} repeats the \rqi{} attribution per model, one control per case.
+Weak late-MLP support is the effect common to all five models: it is significant in all
+five on test, both when the correct name is in the prompt ($-0.82$ to $-1.43$) and when it
+is not ($-1.51$ to $-2.89$, except CodeLlama), and replicates on dev in four (all but
+CodeLlama). At equal final confidence it remains significant in four models on test
+(Qwen $p = .055$). By error class, wrong calls carry the largest MLP deficits ($-2.9$ to
+$-4.5$, all five) and no attention deficit. The models differ only modestly: on test the
+error $\times$ model interaction is significant for late MLP (Wald $\chi^2(4) = 10.3$,
+$p = .036$), late attention ($9.7$, $p = .046$) and settle depth ($18.6$, $p < .001$); on
+dev, about a third of the size, no heterogeneity is detectable.
+
+\begin{table}[t]
+\caption{Late-layer DLA, wrong minus matched correct token (test; 95\% repository-bootstrap
+CI; * = BH $q < .05$).}
+\label{tab:rq2:permodel}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+Model ($n$) & Late MLP & Late attention & Final log-prob \\
+\midrule
+Qwen (647) & $-1.40$ [$-1.95$, $-0.89$]* & $-0.51$ [$-0.96$, $-0.03$] & $-0.12$* \\
+DeepSeek (661) & $-1.91$ [$-2.51$, $-1.32$]* & $-0.19$ [$-0.78$, $+0.40$] & $-0.08$* \\
+CodeLlama (692) & $-0.74$ [$-1.10$, $-0.38$]* & $-0.73$ [$-1.21$, $-0.30$]* & $-0.11$* \\
+StarCoder2 (649) & $-1.37$ [$-1.85$, $-0.96$]* & $+0.31$ [$-0.10$, $+0.73$] & $-0.16$* \\
+Llama (683) & $-1.11$ [$-1.52$, $-0.71$]* & $-0.09$ [$-0.59$, $+0.40$] & $-0.12$* \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+CodeLlama, the oldest architecture in the study, fails differently. Its wrong tokens are
+short on late attention as well as MLP support ($-0.73$ overall, $-1.30$ for names absent
+from the prompt, where its MLP gap is not significant) and settle latest. Three independent
+tests place its name decision in the middle of the network: attention knockout hurts as
+much in mid layers ($-0.13$) as in late ones ($-0.17$); knocking out the definition late
+leaves 0.86 of the patching effect (others 0.44--0.58), against 0.60 mid; and its
+attribute probe (RQ2c) picks layers 14--16 of 32. It is the one model where the context
+route visibly fails. StarCoder2 shows the opposite: it attends \emph{more} to its wrong
+tokens, also at equal confidence on both splits (+1.04 test, +0.86 dev), so it reads its
+wrong names from the context but copies the wrong thing.
+
+\subsection{RQ2c: Does the model know that its choice is wrong?}
+
+\paragraph{Before generation: a shared difficulty signal.}
+A probe on the last prompt token predicts whether the generation will pass at AUROC
+0.70--0.78, beating a UniXcoder embedding of the prompt by +0.09 to +0.14 and a prompt-text
+classifier by +0.09 to +0.18; the gap replicates on dev. The signal, however, is not the
+model's knowledge of its own failure. Qwen's states predict the other models' failures
+better than their own probes do; given metadata and the other models' outcomes (AUROC
+0.94), a model's own probe adds at most 0.01; and on targets where a model's outcome
+disagrees with the others, its probe is near chance (0.50--0.59). Probe scores correlate
+across models at $\rho$ 0.60--0.82, and seven interpretable target features, dominated by
+length, explain 31--47\% of them. Before writing, every model represents how hard the task
+is, and this representation is shared.
+
+\paragraph{While writing: ``this attribute does not exist''.}
+A probe on the residual stream just before each attribute name flags attributes that do
+not exist on the object, labelled statically from the repository snapshot, at AUROC
+0.86--0.94 (\Cref{tab:rq2:attrprobe}). Every model represents the distinction, but not
+every model represents it better than its own confidence does: the probe beats the
+log-probability by +0.02 to +0.17, with CIs above zero in StarCoder2 (+0.17), Llama
+(+0.10) and DeepSeek (+0.05) and overlapping zero in CodeLlama and Qwen, and beats a
+metadata baseline in every model but Qwen. Adding the log-probability to the probe gains at
+most 0.009. The model's state contains everything its confidence knows about whether the
+attribute exists; in StarCoder2 and Llama it clearly contains more.
+A one-hidden-layer MLP probe on the same reads, folds and layers never does better: it
+ties the linear probe in CodeLlama ($-.009$ [$-.043$, $+.030$]) and Qwen ($-.023$
+[$-.067$, $+.021$]) and is worse in DeepSeek, Llama and StarCoder2 ($-.052$ to $-.067$,
+CIs below zero), with lower selectivity (AUROC minus shuffled-label AUROC; 0.25--0.34
+against 0.32--0.43) in every model~\cite{hewitt2019control}. The property is linearly
+decodable, and the linear probe is the right read-out for it.
+
+\begin{table}[t]
+\caption{Attribute-exists probe (test). Reads: attribute accesses with a static label;
+non-existent reads and their repositories in parentheses. Layers: chosen in the five outer folds.}
+\label{tab:rq2:attrprobe}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrl}
+\toprule
+Model & Reads & Missing (repos) & Log-prob & Probe & Probe $-$ log-prob [CI] & Probe $-$ metadata [CI] & Layers \\
+\midrule
+StarCoder2 & 2,935 & 125 (52) & .769 & .936 & +.167 [.104, .230] & +.183 [.117, .243] & 22--28 / 32 \\
+DeepSeek & 3,695 & 57 (31) & .872 & .925 & +.053 [.003, .095] & +.105 [.027, .185] & 22--30 / 32 \\
+Llama & 3,882 & 85 (43) & .784 & .883 & +.099 [.021, .176] & +.103 [.029, .179] & 14, 26--30 / 32 \\
+CodeLlama & 3,470 & 100 (48) & .819 & .870 & +.051 [$-$.013, .120] & +.073 [.012, .132] & 14--18, 30 / 32 \\
+Qwen & 3,651 & 71 (37) & .841 & .863 & +.021 [$-$.032, .080] & +.037 [$-$.035, .114] & 20--22 / 28 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\paragraph{Known but not used.}
+We take the cross-fitted difference-in-means direction (missing minus existing) at the
+probe's layer and edit it at the position that writes the name, against random directions
+of equal norm. Removing it, by mean ablation or by directional
+ablation~\cite{arditi2024refusal}, changes a real name's log-probability by about zero in
+every model ($|\Delta| < 0.01$; StarCoder2 $-0.06$ under directional ablation), and a wrong
+name's by about zero in DeepSeek, CodeLlama and Llama; in Qwen and StarCoder2 it lowers the
+wrong name slightly ($-0.14$ to $-0.18$ and $-0.36$ to $-0.59$). These are not merely
+non-significant: net of random directions, every interval for real names lies within
+$\pm 0.02$ logits (StarCoder2's directional ablation within $-0.12$), and for wrong names in
+DeepSeek, CodeLlama and Llama within $-0.15$ and $+0.10$, a small fraction of the 2--3-logit
+deficit of \rqi. Amplifying it acts, and in
+the right direction: pushing a real attribute's state two class-gaps toward ``missing''
+lowers its log-probability in every model ($-0.04$ to $-0.47$, all CIs below zero), while
+the same push toward ``existing'' costs less ($-0.32$ to $+0.02$; e.g.\ Llama $-0.16$
+vs.\ $-0.04$). On wrong names, a push toward ``existing'' makes the model switch to a real
+member of the object more often than the opposite push: +5.3 percentage points at two gaps
+(CI [+1.3, +9.1], 437 wrong reads), with 69\% of the switches landing on a real member
+against 64\%. The effect rises from 0.5 gaps (+0.5) to 2, is significant only at 2, and
+disappears at 3, where both directions disrupt the output. It is clearest in Llama (+7 to
++9 points from 1 to 2 gaps), points the same way in Qwen and StarCoder2 (+10 and +7 at two
+gaps, CIs overlapping zero), and is absent in DeepSeek and CodeLlama.
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep}{\textbf{Answer to RQ2.}
+The model knows more than it uses. Read with a faithful lens, wrong tokens settle 6--10\%
+of depth later than correct ones, in every model, but only for token-level mistakes;
+behavioural failures are decided earlier. Information that could correct a wrong name
+enters late (63--79\% of depth), spread across many heads, and rarely overrides the
+output. Mid-network, every model linearly represents that an attribute does not exist
+(AUROC 0.86--0.94; clearly above its own confidence in three models), yet removing that representation changes
+little; amplifying it toward ``exists'' makes some models pick real members slightly more often. A
+late-MLP deficit is common to all five models; CodeLlama instead fails on the context
+route, in the middle of the network. The causal effects are small: they show that the
+representation is meaningful, not that it repairs code.}}

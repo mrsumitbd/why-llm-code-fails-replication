@@ -1,0 +1,26 @@
+{
+ "model": "qwen25-coder-7b",
+ "n": 3651,
+ "n_missing": 71,
+ "layers": [
+  20,
+  22,
+  20,
+  22,
+  20
+ ],
+ "linear_auroc": 0.8625,
+ "mlp_auroc": 0.8391,
+ "mlp_minus_linear": {
+  "diff": -0.0234,
+  "ci95": [
+   -0.0671,
+   0.0211
+  ],
+  "p_one_sided": 0.851
+ },
+ "linear_shuffled_auroc": 0.5408,
+ "mlp_shuffled_auroc": 0.5868,
+ "linear_selectivity": 0.3217,
+ "mlp_selectivity": 0.2523
+}

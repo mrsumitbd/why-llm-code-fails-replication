@@ -1,0 +1,29 @@
+{
+  "split": "test",
+  "seed": 20261112,
+  "quota_per_stratum": 250,
+  "max_per_repo_and_stratum": {
+    "function": 3,
+    "class": 5
+  },
+  "dependency_thresholds": {
+    "function": 2.0,
+    "class": 7.0
+  },
+  "thresholds_from": "test+dev pools",
+  "pool_repos": 150,
+  "pool_repos_with_candidates": 137,
+  "repos_sampled": 124,
+  "targets": 968,
+  "per_stratum": {
+    "function:few": 250,
+    "function:many": 250,
+    "class:few": 236,
+    "class:many": 232
+  },
+  "excluded": 22,
+  "short": {
+    "class:few": 14,
+    "class:many": 18
+  }
+}

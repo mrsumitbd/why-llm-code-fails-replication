@@ -1,0 +1,26 @@
+{
+ "model": "starcoder2-7b",
+ "n": 2935,
+ "n_missing": 125,
+ "layers": [
+  24,
+  22,
+  24,
+  28,
+  26
+ ],
+ "linear_auroc": 0.9359,
+ "mlp_auroc": 0.8841,
+ "mlp_minus_linear": {
+  "diff": -0.0518,
+  "ci95": [
+   -0.0894,
+   -0.015
+  ],
+  "p_one_sided": 0.9955
+ },
+ "linear_shuffled_auroc": 0.5062,
+ "mlp_shuffled_auroc": 0.5512,
+ "linear_selectivity": 0.4297,
+ "mlp_selectivity": 0.3329
+}

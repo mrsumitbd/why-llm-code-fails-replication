@@ -1,0 +1,16 @@
+{
+ "class:0": 188,
+ "class:1": 1227,
+ "class:None": 237,
+ "not_in_completion": 91,
+ "other:None": 40128,
+ "repo_module:0": 62,
+ "repo_module:1": 192,
+ "self:0": 948,
+ "self:1": 28571,
+ "self:None": 1210,
+ "stdlib:0": 6,
+ "stdlib:1": 5472,
+ "stdlib:None": 3,
+ "written": 36575
+}

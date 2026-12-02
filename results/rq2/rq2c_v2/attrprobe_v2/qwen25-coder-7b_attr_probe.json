@@ -1,0 +1,103 @@
+{
+ "model": "qwen25-coder-7b",
+ "n": 3651,
+ "n_missing": 71,
+ "n_repos": 155,
+ "n_repos_with_missing": 37,
+ "first_occurrence_only": true,
+ "logprob_auroc": 0.8412,
+ "layers_chosen": [
+  20,
+  22,
+  20,
+  22,
+  20
+ ],
+ "probe_auroc_nested": 0.8625,
+ "probe_plus_logprob_auroc_nested": 0.8723,
+ "probe_vs_logprob": {
+  "diff": 0.0213,
+  "ci95": [
+   -0.0317,
+   0.0801
+  ],
+  "p_one_sided": 0.2145
+ },
+ "probe_plus_logprob_vs_logprob": {
+  "diff": 0.0311,
+  "ci95": [
+   -0.0157,
+   0.0857
+  ],
+  "p_one_sided": 0.0895
+ },
+ "metadata_auroc": 0.8259,
+ "probe_vs_metadata": {
+  "diff": 0.0366,
+  "ci95": [
+   -0.0353,
+   0.114
+  ],
+  "p_one_sided": 0.1555
+ },
+ "excluded_repos": [],
+ "excluded_targets": [],
+ "per_layer": {
+  "0": {
+   "auroc": 0.6319,
+   "shuffled": 0.52
+  },
+  "2": {
+   "auroc": 0.6346,
+   "shuffled": 0.4821
+  },
+  "4": {
+   "auroc": 0.7351,
+   "shuffled": 0.4869
+  },
+  "6": {
+   "auroc": 0.6796,
+   "shuffled": 0.4358
+  },
+  "8": {
+   "auroc": 0.7408,
+   "shuffled": 0.431
+  },
+  "10": {
+   "auroc": 0.7948,
+   "shuffled": 0.4655
+  },
+  "12": {
+   "auroc": 0.8305,
+   "shuffled": 0.532
+  },
+  "14": {
+   "auroc": 0.8006,
+   "shuffled": 0.5444
+  },
+  "16": {
+   "auroc": 0.8633,
+   "shuffled": 0.525
+  },
+  "18": {
+   "auroc": 0.8725,
+   "shuffled": 0.5051
+  },
+  "20": {
+   "auroc": 0.8655,
+   "shuffled": 0.5874
+  },
+  "22": {
+   "auroc": 0.8755,
+   "shuffled": 0.5627
+  },
+  "24": {
+   "auroc": 0.8619,
+   "shuffled": 0.5254
+  },
+  "26": {
+   "auroc": 0.7806,
+   "shuffled": 0.5079
+  }
+ }
+}
